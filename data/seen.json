@@ -84372,5 +84372,235 @@
     "title": "Holiday Box Office, Leadership In Time of AI",
     "category": "ai_models",
     "score": 45
+  },
+  "0a56a3b2fa51919f": {
+    "title": "One Claude model retires 30 Nov; two Gemini IDs silently change models 1 Dec",
+    "category": "ai_models",
+    "score": 10
+  },
+  "80591b8cbf8ac43b": {
+    "title": "CPU-Eval: Evaluating Large Language Models for CPU Hardware Code Generation",
+    "category": "ai_models",
+    "score": 11
+  },
+  "3109c0b8ae5e5df6": {
+    "title": "Ask HN: What does the future of AI look like?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "2ff4292113ac14aa": {
+    "title": "Show HN: Sibuna \u2013 A FOSS easy clustered load balancer to protect from AI bots",
+    "category": "ai_models",
+    "score": 6
+  },
+  "ca1b5aca157f7974": {
+    "title": "Show HN: Teaching agents your secure development practices over MCP",
+    "category": "ai_models",
+    "score": 11
+  },
+  "e94f19f96a7c4020": {
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "category": "ai_models",
+    "score": 44
+  },
+  "0fc648d2e7799c83": {
+    "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
+    "category": "ai_models",
+    "score": 41
+  },
+  "a2e973da45677f6b": {
+    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+    "category": "ai_models",
+    "score": 48
+  },
+  "94e69932f6053d04": {
+    "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+    "category": "ai_models",
+    "score": 29
+  },
+  "d248d7b70acb8540": {
+    "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+    "category": "ai_models",
+    "score": 32
+  },
+  "4b8e3dd5e10fce6f": {
+    "title": "Native Position Reindexing for Sparse Attention",
+    "category": "ai_models",
+    "score": 43
+  },
+  "51c00065a2131004": {
+    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+    "category": "ai_models",
+    "score": 53
+  },
+  "9edb083594a7a77a": {
+    "title": "Agnostic Online Learning with Reliable Abstention",
+    "category": "ai_models",
+    "score": 28
+  },
+  "18aa24bd0af61828": {
+    "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+    "category": "ai_models",
+    "score": 60
+  },
+  "2e32c9ced1b77b2b": {
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "category": "ai_models",
+    "score": 57
+  },
+  "108b15a5f379268d": {
+    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+    "category": "ai_models",
+    "score": 37
+  },
+  "7722888ae1d33fa1": {
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "category": "ai_models",
+    "score": 41
+  },
+  "3c901d9705d0ce9d": {
+    "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
+    "category": "ai_models",
+    "score": 25
+  },
+  "a1671a5a48a364dd": {
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "category": "ai_models",
+    "score": 46
+  },
+  "6c303a0fddb97a02": {
+    "title": "A Quantum Duality for Grokking Transformers",
+    "category": "ai_models",
+    "score": 29
+  },
+  "5bc4bef84da5ed2e": {
+    "title": "Mundo: Towards Customizable World Models",
+    "category": "ai_models",
+    "score": 48
+  },
+  "b08b9f6e4a174cb6": {
+    "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+    "category": "ai_models",
+    "score": 42
+  },
+  "dde419891fc124dd": {
+    "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+    "category": "ai_models",
+    "score": 44
+  },
+  "c2a742bef87f2ab6": {
+    "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+    "category": "ai_models",
+    "score": 47
+  },
+  "f9362972134264d4": {
+    "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+    "category": "ai_models",
+    "score": 49
+  },
+  "c2fa296a373e2b11": {
+    "title": "Neurosymbolic disaster assessment from satellite imagery",
+    "category": "ai_models",
+    "score": 42
+  },
+  "d621fcecf7c61cc5": {
+    "title": "Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT",
+    "category": "ai_models",
+    "score": 42
+  },
+  "a19ad389b16f893a": {
+    "title": "Generative Ising Models on a Quantum Annealer",
+    "category": "ai_models",
+    "score": 36
+  },
+  "8ca471cfca019f54": {
+    "title": "AnyStitch: Generative Large Parallax Image Stitching",
+    "category": "ai_models",
+    "score": 41
+  },
+  "5a7b1d71f608b3b3": {
+    "title": "InstanceRecon: Instance-Decomposed Scene Reconstruction from Sparse Views",
+    "category": "ai_models",
+    "score": 45
+  },
+  "bcb4e28084d1ebac": {
+    "title": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
+    "category": "ai_models",
+    "score": 19
+  },
+  "c127e9ac72f0ef4d": {
+    "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
+    "category": "ai_models",
+    "score": 17
+  },
+  "9352f01c473142a3": {
+    "title": "Louis-Vincent Gave on the New State of US-China Relations",
+    "category": "ai_models",
+    "score": 12
+  },
+  "4ea1541e191e1ea5": {
+    "title": "Louis Vincent-Gave on the New State of US-China Relations",
+    "category": "ai_models",
+    "score": 35
+  },
+  "bb75dd2335032e83": {
+    "title": "China Halts Real-Time ETF Data That Tracked State Buying",
+    "category": "ai_models",
+    "score": 27
+  },
+  "f2f4fc99f3d50ce7": {
+    "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
+    "category": "ai_models",
+    "score": 22
+  },
+  "0d8dc8c5c6ce0fd1": {
+    "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
+    "category": "ai_models",
+    "score": 19
+  },
+  "f94f12f77d76f520": {
+    "title": "Rheinmetall Completes First German-Made F-35 Center Fuselage",
+    "category": "ai_models",
+    "score": 23
+  },
+  "13b0a722ab661558": {
+    "title": "UK Shares Climb as Global Risk Appetite Returns",
+    "category": "ai_models",
+    "score": 12
+  },
+  "cd638bee273dc9aa": {
+    "title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
+    "category": "ai_models",
+    "score": 17
+  },
+  "7d8424f231e2ba7c": {
+    "title": "JPMorgan\u2019s Batra Sees AI Rally Extending Into 2027",
+    "category": "ai_models",
+    "score": 25
+  },
+  "34020a6286513424": {
+    "title": "China Water Environment Extends Deadline for Loan Restructuring",
+    "category": "ai_models",
+    "score": 25
+  },
+  "14153c8c58bf3cd9": {
+    "title": "Retail Traders Chase APL Apollo-Tata Steel Swings With Leverage",
+    "category": "ai_models",
+    "score": 18
+  },
+  "c41a2aa2732fa66f": {
+    "title": "Asia's AI Stocks Rally in Unison as Tech Trade Roars Back",
+    "category": "ai_models",
+    "score": 31
+  },
+  "bbe6535c557d4029": {
+    "title": "Dangote Refinery\u00a0Raises $2.04 Billion in Africa\u2019s Biggest IPO",
+    "category": "ai_models",
+    "score": 36
+  },
+  "e7f970b8d4db656b": {
+    "title": "FTSE 100 Live Updates: UK Stocks Join Global Rally",
+    "category": "ai_models",
+    "score": 6
   }
 }
