@@ -84902,5 +84902,310 @@
     "title": "Everyone skips ads. Podcast platforms still need accurate metrics.",
     "category": "ai_models",
     "score": 35
+  },
+  "a2b954d2fb51a5d1": {
+    "title": "Show HN: Fast and Fable \u2013 Drifting racing game in half a megabyte",
+    "category": "ai_models",
+    "score": 6
+  },
+  "e6f953b1588bfa21": {
+    "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
+    "category": "ai_models",
+    "score": 11
+  },
+  "6359d3e2f7d53c0d": {
+    "title": "IBM releases free AI models that turn PDFs into clean, structured data",
+    "category": "ai_models",
+    "score": 11
+  },
+  "9eb5bead46314dbd": {
+    "title": "Ask HN: Why are you (still) not running models locally? (Part N)",
+    "category": "ai_models",
+    "score": 9
+  },
+  "d4df248d50f9070c": {
+    "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+    "category": "ai_models",
+    "score": 9
+  },
+  "71cba2eccab19c89": {
+    "title": "Anthropic CEO outlines plan to put 'speed limit' on AI improving itself",
+    "category": "ai_models",
+    "score": 9
+  },
+  "080d2b8478fc942e": {
+    "title": "Show HN: Spoken Reviews \u2013 review businesses via voice note to your AI assistant",
+    "category": "ai_models",
+    "score": 11
+  },
+  "872ffdcbfcfec701": {
+    "title": "Advice buying local AI machine",
+    "category": "ai_models",
+    "score": 7
+  },
+  "909da8c5413d640c": {
+    "title": "Deterministic tools with probabilistic interfaces are the future of AI",
+    "category": "ai_models",
+    "score": 10
+  },
+  "9096e66fbab5fefc": {
+    "title": "(Probably) SOTA AI image detector open weights model",
+    "category": "ai_models",
+    "score": 11
+  },
+  "9c63a09cb659b9f5": {
+    "title": "Show HN: Icey, a Highschooler's FPGA Board",
+    "category": "ai_models",
+    "score": 6
+  },
+  "204d6fa0b0881d05": {
+    "title": "VideoGrid AI \u2013 AI Video Generator from Prompts and Images",
+    "category": "ai_models",
+    "score": 9
+  },
+  "40412d65c4f280ee": {
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "category": "ai_models",
+    "score": 54
+  },
+  "97c8d0c0d6874fbf": {
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "category": "ai_models",
+    "score": 55
+  },
+  "6d81b353c012fe85": {
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "category": "ai_models",
+    "score": 52
+  },
+  "c52e77a0a7130ea9": {
+    "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+    "category": "ai_models",
+    "score": 42
+  },
+  "47eecdf468eb34be": {
+    "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+    "category": "ai_models",
+    "score": 45
+  },
+  "8f8c89c8d3e1a280": {
+    "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+    "category": "ai_models",
+    "score": 47
+  },
+  "5e8153ee6a05ecb6": {
+    "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+    "category": "ai_models",
+    "score": 33
+  },
+  "d2d1809f473a66f4": {
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "category": "ai_models",
+    "score": 61
+  },
+  "dfc01eb12bc89da9": {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "category": "ai_models",
+    "score": 45
+  },
+  "eff8d4826993058d": {
+    "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+    "category": "ai_models",
+    "score": 42
+  },
+  "eda95de1c991a05a": {
+    "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+    "category": "ai_models",
+    "score": 41
+  },
+  "ab252292ce925c3f": {
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "category": "ai_models",
+    "score": 40
+  },
+  "aba82e6cb77870d2": {
+    "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+    "category": "ai_models",
+    "score": 39
+  },
+  "77d63a2291838e3a": {
+    "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+    "category": "ai_models",
+    "score": 27
+  },
+  "e0368beaf19a559b": {
+    "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+    "category": "ai_models",
+    "score": 41
+  },
+  "2d742dbe8fecacf0": {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "category": "ai_models",
+    "score": 59
+  },
+  "7417e960d3aed275": {
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "category": "ai_models",
+    "score": 34
+  },
+  "a3a61bcce9054934": {
+    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+    "category": "ai_models",
+    "score": 38
+  },
+  "797bc3b15be7092a": {
+    "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+    "category": "ai_models",
+    "score": 42
+  },
+  "314be67a7fa9de0f": {
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "category": "ai_models",
+    "score": 47
+  },
+  "97a3e3eef1fc1a32": {
+    "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
+    "category": "ai_models",
+    "score": 45
+  },
+  "a717e878c736ed2f": {
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+    "category": "ai_models",
+    "score": 36
+  },
+  "bdde3bf4030d5dad": {
+    "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+    "category": "ai_models",
+    "score": 36
+  },
+  "30a742ccd2c8aef1": {
+    "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+    "category": "ai_models",
+    "score": 41
+  },
+  "92785ee4427cb83d": {
+    "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+    "category": "ai_models",
+    "score": 42
+  },
+  "13feb7d0d786a33e": {
+    "title": "India leads Soket\u2019s $27M round after VCs balked at its AI model ambitions",
+    "category": "ai_models",
+    "score": 13
+  },
+  "812e6766f5b0989c": {
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "category": "ai_models",
+    "score": 16
+  },
+  "3c3469272e781de0": {
+    "title": "Abu Dhabi\u2019s Lunate Targets at Least $23 Billion in New Fundraise",
+    "category": "ai_models",
+    "score": 23
+  },
+  "e63063a586c8893b": {
+    "title": "Insiders Are Loading Up on Their Companies\u2019 Shares",
+    "category": "ai_models",
+    "score": 9
+  },
+  "262e9cbdd362e90d": {
+    "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+    "category": "ai_models",
+    "score": 25
+  },
+  "c410631147229a32": {
+    "title": "Gold Rises as Traders Weigh Fed Rate Hike Bets, Equities Rally",
+    "category": "ai_models",
+    "score": 17
+  },
+  "0b045475e10aa563": {
+    "title": "Tata Steel to Rework APL Apollo Deal After Investor Backlash",
+    "category": "ai_models",
+    "score": 20
+  },
+  "ec2fb4f7b71ff5b0": {
+    "title": "Trump\u2019s Immigration Crackdown Poised to Shrink US Population for the First Time",
+    "category": "ai_models",
+    "score": 22
+  },
+  "fc56064caadec5ec": {
+    "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
+    "category": "ai_models",
+    "score": 16
+  },
+  "cd2da8e6a6c31c85": {
+    "title": "Trump Administration Warns US Firms Over China Risks",
+    "category": "ai_models",
+    "score": 39
+  },
+  "f773cadfa1159a8b": {
+    "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+    "category": "ai_models",
+    "score": 27
+  },
+  "943ba9627bddeccb": {
+    "title": "Lagarde Set to Take WEF Helm, US Gasoline Drops Below $3.50 Gallon",
+    "category": "ai_models",
+    "score": 44
+  },
+  "141b265b4907b676": {
+    "title": "Ethiopia Moves to Deepen Capital Markets With New Local Bond Directive",
+    "category": "ai_models",
+    "score": 17
+  },
+  "0fd380b9038a6513": {
+    "title": "Memory Selloff Gives Investors a Shot at Market\u2019s High Flyers",
+    "category": "ai_models",
+    "score": 26
+  },
+  "94a9fb3de1dabf1e": {
+    "title": "Options Traders Doubt Dollar\u2019s Rally Will Last Much Longer",
+    "category": "ai_models",
+    "score": 26
+  },
+  "3bf147ea4eb958cb": {
+    "title": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
+    "category": "ai_models",
+    "score": 14
+  },
+  "5b3cbbbc5e01d434": {
+    "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
+    "category": "ai_models",
+    "score": 31
+  },
+  "8e59afe29698d132": {
+    "title": "Eurogroup Optimistic About Europe\u2019s Fiscal Outlook",
+    "category": "ai_models",
+    "score": 26
+  },
+  "a74dbafc36aa97e5": {
+    "title": "Coal India And Seci Weigh Joint Bid for Actis\u2019 Green Venture",
+    "category": "ai_models",
+    "score": 14
+  },
+  "9086e137cba1e8b7": {
+    "title": "Dangote Refinery CEO Bird on IPO Allocations, Secondary Listings",
+    "category": "ai_models",
+    "score": 42
+  },
+  "9398067797b12de1": {
+    "title": "This Year-End Rally Will Be Volatile: 3-Minutes MLIV",
+    "category": "ai_models",
+    "score": 16
+  },
+  "bf7ab2ead8603fb8": {
+    "title": "Just a Designer: Marijana Pavlini\u0107 on Brand, Code and the Things She Collects",
+    "category": "ai_models",
+    "score": 10
+  },
+  "633f811a398cb7da": {
+    "title": "Top 50 Most Subscribed YouTube Channels Worldwide \u2022 Week Of 11/29/2026",
+    "category": "ai_models",
+    "score": 30
+  },
+  "ebd63324d43e0427": {
+    "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 11/29/2026",
+    "category": "ai_models",
+    "score": 29
   }
 }
