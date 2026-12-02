@@ -85207,5 +85207,325 @@
     "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 11/29/2026",
     "category": "ai_models",
     "score": 29
+  },
+  "6fd2ada7ae8187bb": {
+    "title": "Frontier LLMs are native text-to-speech models",
+    "category": "ai_models",
+    "score": 10
+  },
+  "7b3736717733679a": {
+    "title": "A new AI model for plotting bio-assays graph",
+    "category": "ai_models",
+    "score": 5
+  },
+  "d1503f54d1b6c435": {
+    "title": "Show HN: Modern Stunts. Broderbund's Stunts in Godot with Plugins and Mods",
+    "category": "ai_models",
+    "score": 6
+  },
+  "00b29de2672ddd47": {
+    "title": "Show HN: BenchPoll\u2013Set weights for AI benchmarks",
+    "category": "ai_models",
+    "score": 10
+  },
+  "243f9fee7d651ef5": {
+    "title": "Japanese govt talks of possibly restricting open weight models [pdf]",
+    "category": "ai_models",
+    "score": 11
+  },
+  "193cb136c57eb1c9": {
+    "title": "HarnessBoard: A living tracker of AI coding agent and model prices",
+    "category": "ai_models",
+    "score": 13
+  },
+  "f6b4608caad65be0": {
+    "title": "Ask HN: Is anyone using voice for AI prompts?",
+    "category": "ai_models",
+    "score": 7
+  },
+  "37b262c3008a025b": {
+    "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
+    "category": "ai_models",
+    "score": 7
+  },
+  "11282478812cf4f0": {
+    "title": "Show HN: Dial AI Coding Agent",
+    "category": "ai_models",
+    "score": 5
+  },
+  "5d49f7e1f4bbfd4a": {
+    "title": "Google AI mode for privacy aware individuals",
+    "category": "ai_models",
+    "score": 6
+  },
+  "c3c39f02949a6634": {
+    "title": "Why Open-Weight AI Models Are Critical for Freedom \u2013 Journal of Democracy",
+    "category": "ai_models",
+    "score": 10
+  },
+  "27384bbe67963395": {
+    "title": "I challenge AI companies in Brainfuck battle",
+    "category": "ai_models",
+    "score": 8
+  },
+  "3effb85c328ef8b2": {
+    "title": "Show HN: LLM-security-pipeline \u2013 Async, Redis-backed LLM guards for multi-pod",
+    "category": "ai_models",
+    "score": 7
+  },
+  "6c4119f982ecdcf4": {
+    "title": "Beyond the Best Team",
+    "category": "ai_models",
+    "score": 4
+  },
+  "53ff1f9382a2a1f6": {
+    "title": "Flow Video AI \u2013 AI Video Generator for Films, Ads, and Music",
+    "category": "ai_models",
+    "score": 7
+  },
+  "bc67518a56085d76": {
+    "title": "98.7% on Mind2Web. Rust-based browser agent on pure CDP (no playwright/selenium)",
+    "category": "ai_models",
+    "score": 7
+  },
+  "e130736b089f6706": {
+    "title": "Ask HN: Anthropic Persona ID check retention period and same-minute bans?",
+    "category": "ai_models",
+    "score": 9
+  },
+  "0578a492dd719d53": {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "category": "ai_models",
+    "score": 18
+  },
+  "66ddef56c160f8f4": {
+    "title": "VC Math Is All Over the Place. An 11.6x Exit Can Disappoint, and a $400M Exit Can Return 0.1x of the Fund.",
+    "category": "ai_models",
+    "score": 13
+  },
+  "8b2dbd1ccbf8defc": {
+    "title": "Are employees retailers\u2019 best brand ambassadors?",
+    "category": "ai_models",
+    "score": 19
+  },
+  "0884d3703bec7341": {
+    "title": "Skims hires familiar face for first CMO as brand scales globally",
+    "category": "ai_models",
+    "score": 18
+  },
+  "c0f1f7a5488c4e4f": {
+    "title": "BowFlex eyes a rebound with fourth-wall-breaking ad from Maximum Effort",
+    "category": "ai_models",
+    "score": 13
+  },
+  "4085efef439ec80b": {
+    "title": "The best way I use AI as a writer isn\u2019t to write: My year of testing AI-assisted fact-checking",
+    "category": "ai_models",
+    "score": 23
+  },
+  "019b4423fc9b0bdf": {
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "category": "ai_models",
+    "score": 14
+  },
+  "0f0a03a9cc046df3": {
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "category": "ai_models",
+    "score": 11
+  },
+  "a6ccc727bec6311a": {
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "category": "ai_models",
+    "score": 13
+  },
+  "8608788bddf028dd": {
+    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+    "category": "ai_models",
+    "score": 13
+  },
+  "0ca25331429cb073": {
+    "title": "There\u2019s a lot of open-source robotics data all of a sudden",
+    "category": "ai_models",
+    "score": 13
+  },
+  "df997dde80897a41": {
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "category": "ai_models",
+    "score": 10
+  },
+  "dadeae11be2c4e13": {
+    "title": "Meta\u2019s Muse Charm is officially on sale",
+    "category": "ai_models",
+    "score": 9
+  },
+  "0c3d488698036a3d": {
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "category": "ai_models",
+    "score": 29
+  },
+  "6065a881a06355cd": {
+    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
+    "category": "ai_models",
+    "score": 21
+  },
+  "4be39d1effee844f": {
+    "title": "US judge admonishes lawyer who \u2018almost entirely depended\u2019 on real-time AI use in court",
+    "category": "ai_models",
+    "score": 12
+  },
+  "fbdc02e0bded591a": {
+    "title": "Google expands its tools for publishers as search traffic dries up",
+    "category": "ai_models",
+    "score": 19
+  },
+  "284377c1a768d3a0": {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "category": "ai_models",
+    "score": 26
+  },
+  "80d45f56748b03f3": {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "category": "ai_models",
+    "score": 22
+  },
+  "c7200cd9cf32d181": {
+    "title": "What's Behind the Indian Rupee's Comeback?",
+    "category": "ai_models",
+    "score": 19
+  },
+  "073fc66fa5706312": {
+    "title": "Buffett Taught Generations of Fund Managers How to Invest in Stocks",
+    "category": "ai_models",
+    "score": 15
+  },
+  "94f7c5f0252f2fa7": {
+    "title": "Colombians See Security Worsening a Decade After FARC Peace Deal",
+    "category": "ai_models",
+    "score": 13
+  },
+  "81d73286a92ad116": {
+    "title": "US Stocks Drop as Nvidia Falls After Huang Hearing: Markets Wrap",
+    "category": "ai_models",
+    "score": 25
+  },
+  "9c7d219c21983609": {
+    "title": "AA Kenya Plans Nairobi Bourse Trading as Local Listings Pick Up",
+    "category": "ai_models",
+    "score": 20
+  },
+  "2615e95adbde741a": {
+    "title": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market",
+    "category": "ai_models",
+    "score": 19
+  },
+  "2bd3c2ae061eb298": {
+    "title": "South Africa Business Mood Slips to More Than Two-Year Low",
+    "category": "ai_models",
+    "score": 21
+  },
+  "b1898cd61392b19a": {
+    "title": "Dangote Refinery Falls After Africa\u2019s Biggest Trading Debut",
+    "category": "ai_models",
+    "score": 16
+  },
+  "cc9d2365e1aa1d7d": {
+    "title": "Nigeria Finance Minister Cheers Dangote IPO, Plans Eurobond Sale",
+    "category": "ai_models",
+    "score": 15
+  },
+  "b44b567cf1c90a09": {
+    "title": "How Buffett\u2019s European Advisor Helped Him Dodge Enron",
+    "category": "ai_models",
+    "score": 37
+  },
+  "33d9407ec59e9576": {
+    "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
+    "category": "ai_models",
+    "score": 17
+  },
+  "0bd170ba611563b8": {
+    "title": "UK Homebuilder Slump Sends Sector Toward Worst Year in Decades",
+    "category": "ai_models",
+    "score": 19
+  },
+  "f772f56812aff7f2": {
+    "title": "Tereos Scales Back Sugar Trading Amid Slump in Europe",
+    "category": "ai_models",
+    "score": 21
+  },
+  "7022d88d9d4118a6": {
+    "title": "South Africa Central Bank Moves to Unlock Billions for Short-Term Funding",
+    "category": "ai_models",
+    "score": 25
+  },
+  "77a56859d92064f8": {
+    "title": "How Warren Buffett Influenced Chinese Investing",
+    "category": "ai_models",
+    "score": 18
+  },
+  "e93d103f6adec92c": {
+    "title": "Real Yields Near 5.5% an Attractive Starting Point for Portfolios: M&G",
+    "category": "ai_models",
+    "score": 27
+  },
+  "1b53f8f999f44506": {
+    "title": "Kim Jong Un Says China Ties Are Top Foreign Policy Priority",
+    "category": "ai_models",
+    "score": 23
+  },
+  "4bec52e7f1a1c485": {
+    "title": "Latest Oil Market News and Analysis for Dec. 2",
+    "category": "ai_models",
+    "score": 25
+  },
+  "23977219eae4da22": {
+    "title": "Finma Flags Autonomous AI as New Risk to Swiss Finance",
+    "category": "ai_models",
+    "score": 24
+  },
+  "496ebde09a0325d4": {
+    "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
+    "category": "ai_models",
+    "score": 21
+  },
+  "6130f7aa5bb55b53": {
+    "title": "Fate Likes Repetitions: Turning Borges into Short Archive Films with an AI Agent",
+    "category": "ai_models",
+    "score": 11
+  },
+  "8ad9cc678d9ea857": {
+    "title": "alpha()",
+    "category": "ai_models",
+    "score": 16
+  },
+  "2897415c36c5a29a": {
+    "title": "Somebody Still Has to Say \u201cCut!\u201d",
+    "category": "ai_models",
+    "score": 16
+  },
+  "436500582097e7c9": {
+    "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+    "category": "ai_models",
+    "score": 24
+  },
+  "a43033d07e247815": {
+    "title": "Are creator BFFs a boon for brands?",
+    "category": "ai_models",
+    "score": 24
+  },
+  "9199c3945fc3d8de": {
+    "title": "A new holiday campaign argues that even coal is a good gift on Patreon",
+    "category": "ai_models",
+    "score": 29
+  },
+  "cafb070dc0cd438f": {
+    "title": "The Dallas Cowboys have named their first official content creator: Dude Perfect",
+    "category": "ai_models",
+    "score": 24
+  },
+  "f81eb84e9c549aab": {
+    "title": "YouTube Recap is back with a scratch-off quiz and a nostalgic \u201cscrapbook\u201d",
+    "category": "ai_models",
+    "score": 26
   }
 }
