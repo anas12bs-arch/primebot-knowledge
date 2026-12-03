@@ -85527,5 +85527,490 @@
     "title": "YouTube Recap is back with a scratch-off quiz and a nostalgic \u201cscrapbook\u201d",
     "category": "ai_models",
     "score": 26
+  },
+  "ce0b2ab2ae2c0be7": {
+    "title": "Tencent Hy4 Flash Scores 24 on Artificial Analysis, the Cheapest on Pareto Line",
+    "category": "ai_models",
+    "score": 12
+  },
+  "3d88d5facd7ecd88": {
+    "title": "Linear Statechart Notation: State machine modeling for the AI era",
+    "category": "ai_models",
+    "score": 8
+  },
+  "dc98252237f1bf70": {
+    "title": "Ask HN: Are software services businesses dead?",
+    "category": "ai_models",
+    "score": 8
+  },
+  "6576f8822230a4ff": {
+    "title": "MCP for AI Agents: Why your instructions probably never reach the model",
+    "category": "ai_models",
+    "score": 11
+  },
+  "4259180270f637cd": {
+    "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+    "category": "ai_models",
+    "score": 8
+  },
+  "04b7bf6191290fe4": {
+    "title": "Amazon Ergo AI Model",
+    "category": "ai_models",
+    "score": 5
+  },
+  "a223df3640ea7e25": {
+    "title": "13 Years' Data Fuels NASA's Prithvi AI Model",
+    "category": "ai_models",
+    "score": 6
+  },
+  "05a7ed11c9c7653f": {
+    "title": "Show HN: Resident \u2013 another Local LLM app (that tries not to suck)",
+    "category": "ai_models",
+    "score": 7
+  },
+  "7f006054e4be7769": {
+    "title": "Gemini 4 Live and Gemini 4 Live Translate",
+    "category": "ai_models",
+    "score": 4
+  },
+  "e0caaf765a25c690": {
+    "title": "Show HN: Pine \u2013 AI agents that react to events, not just chat",
+    "category": "ai_models",
+    "score": 8
+  },
+  "044b1332586cd0c6": {
+    "title": "SubQ Savant, an Ultra-Long Context Reasoning Model",
+    "category": "ai_models",
+    "score": 8
+  },
+  "f2857b190cfaf621": {
+    "title": "Show HN: Constellation, least-permissioned MCP for 100+ services",
+    "category": "ai_models",
+    "score": 8
+  },
+  "8b5647f421ca2d27": {
+    "title": "Show HN: Regentis \u2013 A self-learning process mining model",
+    "category": "ai_models",
+    "score": 8
+  },
+  "82b10eeb5c359139": {
+    "title": "Ask HN: What are some of your favorite AI unlocks?",
+    "category": "ai_models",
+    "score": 7
+  },
+  "2e2af672f3d91da9": {
+    "title": "Selling the source code of a 200k$ AI video generation company",
+    "category": "ai_models",
+    "score": 13
+  },
+  "f65fca7328a40faa": {
+    "title": "Using Python and nanocode Agent to automate playing NDS",
+    "category": "ai_models",
+    "score": 7
+  },
+  "f169f6a64b5f54ea": {
+    "title": "Show HN: Pump Up \u2013 Build agentic workflows to grow your startup",
+    "category": "ai_models",
+    "score": 11
+  },
+  "91bad52b91d85aae": {
+    "title": "Show HN: Desktop app where my coding agents sort it out without me",
+    "category": "ai_models",
+    "score": 8
+  },
+  "4af4f8c006c4f2b0": {
+    "title": "Scary pace of AI needs more intelligent oversight, less self-policing",
+    "category": "ai_models",
+    "score": 8
+  },
+  "d80f81fca10ce0e1": {
+    "title": "Show HN: Keyfern \u2013 Flat-rate licensing API with Ed25519 offline leases",
+    "category": "ai_models",
+    "score": 5
+  },
+  "5541a621f5b71ea6": {
+    "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+    "category": "ai_models",
+    "score": 46
+  },
+  "557ee73757444a39": {
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "category": "ai_models",
+    "score": 47
+  },
+  "fe58f11fea4a77f8": {
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "category": "ai_models",
+    "score": 39
+  },
+  "312f05ec56ef2595": {
+    "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+    "category": "ai_models",
+    "score": 40
+  },
+  "ef52fd1583e8ffa1": {
+    "title": "Rover: Interaction-Preserving Video Reshooting",
+    "category": "ai_models",
+    "score": 48
+  },
+  "4ce21582845ae3a9": {
+    "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+    "category": "ai_models",
+    "score": 37
+  },
+  "998634a1e0713a72": {
+    "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
+    "category": "ai_models",
+    "score": 42
+  },
+  "d16421e4d55f49b6": {
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "category": "ai_models",
+    "score": 45
+  },
+  "6958ad6224fc4427": {
+    "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+    "category": "ai_models",
+    "score": 46
+  },
+  "885ab73751dc70df": {
+    "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+    "category": "ai_models",
+    "score": 49
+  },
+  "c03f84bfde6ce526": {
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "category": "ai_models",
+    "score": 39
+  },
+  "39adb85e9a53cec6": {
+    "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+    "category": "ai_models",
+    "score": 38
+  },
+  "dc588d308ccc7398": {
+    "title": "Native Autoregressive Few-step Video Diffusion Model",
+    "category": "ai_models",
+    "score": 45
+  },
+  "9c8dffb683743d8d": {
+    "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+    "category": "ai_models",
+    "score": 36
+  },
+  "3c0430f571d3bdf3": {
+    "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+    "category": "ai_models",
+    "score": 39
+  },
+  "7fbae57f8a7e6876": {
+    "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+    "category": "ai_models",
+    "score": 30
+  },
+  "6569e188bc0b64c5": {
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "category": "ai_models",
+    "score": 43
+  },
+  "86c2c4c085e6acd0": {
+    "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+    "category": "ai_models",
+    "score": 38
+  },
+  "ae315d4cc0437faf": {
+    "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+    "category": "ai_models",
+    "score": 43
+  },
+  "98e688c58aac69e3": {
+    "title": "Generative Curriculum Learning",
+    "category": "ai_models",
+    "score": 36
+  },
+  "e3c295caf7386f5d": {
+    "title": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
+    "category": "ai_models",
+    "score": 41
+  },
+  "26328306bb32ba69": {
+    "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+    "category": "ai_models",
+    "score": 47
+  },
+  "5739b76150a7367a": {
+    "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+    "category": "ai_models",
+    "score": 39
+  },
+  "b65b8bd3184c639c": {
+    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+    "category": "ai_models",
+    "score": 39
+  },
+  "72147662b3c443a8": {
+    "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+    "category": "ai_models",
+    "score": 49
+  },
+  "b29cd02dde08de01": {
+    "title": "The demand for frontier intelligence",
+    "category": "ai_models",
+    "score": 20
+  },
+  "cb268dfcb2ffdabc": {
+    "title": "How Leave a Nest\u2019s CIO caught an outdated slide with his dot",
+    "category": "ai_models",
+    "score": 10
+  },
+  "5bd1befd09e03063": {
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "category": "ai_models",
+    "score": 25
+  },
+  "5aec3fd6b358bb39": {
+    "title": "We Built Our Own Outbound Tool in a Weekend, Our Agents Picked a Vendor We\u2019d Never Heard Of, and They Closed a Sponsorship on Their Own: The Agents #019",
+    "category": "ai_models",
+    "score": 32
+  },
+  "96e4a5b713ea276d": {
+    "title": "Agents Will Finally Kill Email Marketing as We Know It",
+    "category": "ai_models",
+    "score": 34
+  },
+  "e3ed1cc49fe280cb": {
+    "title": "5 Interesting Learnings from 6sense\u2019s 2026 B2B Buyer Experience Report: 92% of Winners Were on the Day 1 Shortlist, 82% of Buyers Picked Their Pre-Contact Favorite, and LLM Use Fell to 81%",
+    "category": "ai_models",
+    "score": 40
+  },
+  "597571e8653241a9": {
+    "title": "AI can make retail media smarter, but it can\u2019t make customers care",
+    "category": "ai_models",
+    "score": 17
+  },
+  "2a63e3d913a6c17c": {
+    "title": "Don Julio, DoorDash tap Lil Jon and Big Sean to assist last-minute gift-givers",
+    "category": "ai_models",
+    "score": 16
+  },
+  "3822475d8da32a4d": {
+    "title": "With Super Bowl 61, Disney builds new template for tentpole advertising",
+    "category": "ai_models",
+    "score": 10
+  },
+  "e77fabcd2b804a33": {
+    "title": "Ally\u2019s CMO on women\u2019s sports and marketing that moves at the speed of bots",
+    "category": "ai_models",
+    "score": 19
+  },
+  "2c34532e9da7c857": {
+    "title": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
+    "category": "ai_models",
+    "score": 30
+  },
+  "f74e7a22ea0f39a1": {
+    "title": "How to install and use Claude Skills right away [2026]",
+    "category": "ai_models",
+    "score": 26
+  },
+  "2fdb8801506241a9": {
+    "title": "Conversational ads: What they are and how they work",
+    "category": "ai_models",
+    "score": 29
+  },
+  "9746be8b0f77c362": {
+    "title": "How to plan a marketing campaign with AI: Step by step",
+    "category": "ai_models",
+    "score": 21
+  },
+  "98225834297b63c0": {
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "category": "ai_models",
+    "score": 15
+  },
+  "92c8a776335a37be": {
+    "title": "Bernie Sanders declares AI a \u2018national emergency\u2019 and calls upon Congress to \u2018prevent a catastrophe for humanity\u2019",
+    "category": "ai_models",
+    "score": 18
+  },
+  "d2fdc11d0eb5e025": {
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "category": "ai_models",
+    "score": 15
+  },
+  "11c889721f6161ad": {
+    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+    "category": "ai_models",
+    "score": 14
+  },
+  "f171c9b3b361ab4d": {
+    "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+    "category": "ai_models",
+    "score": 11
+  },
+  "cc755601990bba4c": {
+    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "category": "ai_models",
+    "score": 17
+  },
+  "b2e297b851d6969d": {
+    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+    "category": "ai_models",
+    "score": 7
+  },
+  "48e73841b742e248": {
+    "title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "category": "ai_models",
+    "score": 23
+  },
+  "eb890834b9db8071": {
+    "title": "Ambani\u2019s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+    "category": "ai_models",
+    "score": 15
+  },
+  "50927a770eb83096": {
+    "title": "Motional goes driverless in Las Vegas",
+    "category": "ai_models",
+    "score": 14
+  },
+  "155d82526fe9c0d3": {
+    "title": "Sequoia, Index, and Bessemer back Ora\u2019s $75M bet to make the web ready for AI agents",
+    "category": "ai_models",
+    "score": 16
+  },
+  "0b12bd3088caf3ab": {
+    "title": "European Power Tops \u20ac900 as Lack of Wind Draws on Gas Stockpiles",
+    "category": "ai_models",
+    "score": 31
+  },
+  "53202b52e54e34f5": {
+    "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
+    "category": "ai_models",
+    "score": 17
+  },
+  "3e27a65f8a7f1d00": {
+    "title": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
+    "category": "ai_models",
+    "score": 18
+  },
+  "691b19483c34ccdb": {
+    "title": "Turkey to Drop Immunity for Banks Handling Fund Liquidations",
+    "category": "ai_models",
+    "score": 16
+  },
+  "52183a7efc6ec886": {
+    "title": "Bitcoin Fear Gauge Hits Post-FTX High as Traders Eye $40,000",
+    "category": "ai_models",
+    "score": 18
+  },
+  "dc7aa4ece530eb09": {
+    "title": "Tata Sons Creates a Taskforce to List in the Second Half of 2027",
+    "category": "ai_models",
+    "score": 23
+  },
+  "90610b09fd9b5a4c": {
+    "title": "French Bond Rally Spurred by Lisnard Polls Draws Skepticism",
+    "category": "ai_models",
+    "score": 18
+  },
+  "690f390a4447d438": {
+    "title": "US Backs Wynn, Ross in Challenge to NY Pied-a-Terre Tax",
+    "category": "ai_models",
+    "score": 14
+  },
+  "11a32ddc17b10c2c": {
+    "title": "The Fed Isn\u2019t Coming to Save This Market, Amoroso Says",
+    "category": "ai_models",
+    "score": 23
+  },
+  "7d04988056756d5f": {
+    "title": "US Data Center Trade 'Very Late Stage:' Orchard Global",
+    "category": "ai_models",
+    "score": 29
+  },
+  "7a7a392b3af38ee9": {
+    "title": "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens",
+    "category": "ai_models",
+    "score": 27
+  },
+  "2f43101305814cee": {
+    "title": "Economist Sahm Sees \u2018Good\u2019 US Jobs Picture, Fed Tension on Rate Path",
+    "category": "ai_models",
+    "score": 30
+  },
+  "9c48f77c50c83b1e": {
+    "title": "CVC Credit Closes \u20ac1 Billion Private Debt Continuation Fund",
+    "category": "ai_models",
+    "score": 21
+  },
+  "403568ee66a414de": {
+    "title": "Sweden Suspends Approval of New Data Center Grid Connections",
+    "category": "ai_models",
+    "score": 22
+  },
+  "6773f2638818c790": {
+    "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+    "category": "ai_models",
+    "score": 25
+  },
+  "ebc913e9e5997351": {
+    "title": "Copper Gives Up Gains as Risk-Off Mood Sweeps Through Markets",
+    "category": "ai_models",
+    "score": 23
+  },
+  "2a04ca8f292d6485": {
+    "title": "London Stock Picker Vikram Kumar Plans Hedge Fund Relaunch in Dubai",
+    "category": "ai_models",
+    "score": 32
+  },
+  "12c0329349d9192a": {
+    "title": "Dangote\u2019s Share Slump Pushes Ghana to Top Africa\u2019s Stock Markets",
+    "category": "ai_models",
+    "score": 21
+  },
+  "5bd72270c3e4eae9": {
+    "title": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+    "category": "ai_models",
+    "score": 13
+  },
+  "a876eda52939352b": {
+    "title": "Japan\u2019s Waning Power to Defend Yen Raises Intervention Bar",
+    "category": "ai_models",
+    "score": 26
+  },
+  "0025b6ada29c61bc": {
+    "title": "Building a Procedural & Organic Texture Shader with Three.js and TSL",
+    "category": "ai_models",
+    "score": 15
+  },
+  "abc17bb6b9d0c341": {
+    "title": "What the Rain Saw: A City Frozen in a Single Second, Painted Live in the Browser",
+    "category": "ai_models",
+    "score": 9
+  },
+  "d85caa34baa53d37": {
+    "title": "Expanded Font Fallbacks",
+    "category": "ai_models",
+    "score": 17
+  },
+  "a895f3a4b621cca7": {
+    "title": "Impressions fell 48% on TikTok in 2026. It still beat out every other platform.",
+    "category": "ai_models",
+    "score": 29
+  },
+  "07e31b220ca75037": {
+    "title": "A YouTube Kids icon is selling out U.S. concert halls",
+    "category": "ai_models",
+    "score": 22
+  },
+  "6105db363369a2f6": {
+    "title": "Dan Clancy is leaving Twitch",
+    "category": "ai_models",
+    "score": 23
+  },
+  "f8f1f07817404e8c": {
+    "title": "Come with us for a deep dive into the strategy behind Spotify\u2019s 2026 Wrapped for Creators",
+    "category": "ai_models",
+    "score": 28
   }
 }
