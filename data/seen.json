@@ -86012,5 +86012,430 @@
     "title": "Come with us for a deep dive into the strategy behind Spotify\u2019s 2026 Wrapped for Creators",
     "category": "ai_models",
     "score": 28
+  },
+  "be656c5defb2f5dd": {
+    "title": "People spot AI-gen. images from recent models 54% of the time, close to chance",
+    "category": "ai_models",
+    "score": 11
+  },
+  "f7e40d4c639152bb": {
+    "title": "Show HN: AI Model Calendar \u2013 Official deprecation dates across 5 providers",
+    "category": "ai_models",
+    "score": 10
+  },
+  "11c8115997064226": {
+    "title": "Structural Whole Cell Models",
+    "category": "ai_models",
+    "score": 7
+  },
+  "04dea8291a796a61": {
+    "title": "Tell HN: The next frontier in AI is making it sound like a normal person",
+    "category": "ai_models",
+    "score": 9
+  },
+  "5d46cf2d87d02f90": {
+    "title": "DeepSeek may keep its most powerful AI models closed-source for safety",
+    "category": "ai_models",
+    "score": 12
+  },
+  "df4a77aba53a2e25": {
+    "title": "Haru-122B-A10B-Preview, a 122B-parameter full-duplex speech-to-speech model",
+    "category": "ai_models",
+    "score": 10
+  },
+  "30118ee84c4fee02": {
+    "title": "Designs by Gestalt, the AI model that beat professional designers",
+    "category": "ai_models",
+    "score": 7
+  },
+  "de470b700e72e70d": {
+    "title": "Qwen4 35B A3B \u2013 Artificial Analysis",
+    "category": "ai_models",
+    "score": 5
+  },
+  "dde71b2b998076db": {
+    "title": "Qwen4-35B-A3B",
+    "category": "ai_models",
+    "score": 3
+  },
+  "02944aeeb8296656": {
+    "title": "Ask HN: Novel Cryptography",
+    "category": "ai_models",
+    "score": 6
+  },
+  "0562cc716e5c6430": {
+    "title": "Show HN: A game I made to practice the word of the day in a sentence",
+    "category": "ai_models",
+    "score": 4
+  },
+  "7e2258c27f963b23": {
+    "title": "I quit big tech to build with AI",
+    "category": "ai_models",
+    "score": 4
+  },
+  "753f69889d2e4e57": {
+    "title": "Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed",
+    "category": "ai_models",
+    "score": 7
+  },
+  "59fef247870ec081": {
+    "title": "Mistral to release crash prediction AI model",
+    "category": "ai_models",
+    "score": 9
+  },
+  "f5a3e4d9d54b740e": {
+    "title": "Ask HN: What are you using for an IDE these days?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "094a6372772ddabc": {
+    "title": "Agentic Geometric Perception",
+    "category": "ai_models",
+    "score": 49
+  },
+  "152f5f15c4ffb21c": {
+    "title": "Linear? Representation? Hypothesis?",
+    "category": "ai_models",
+    "score": 28
+  },
+  "333f440a0ad6eac0": {
+    "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+    "category": "ai_models",
+    "score": 41
+  },
+  "1b3ec70938080f27": {
+    "title": "Learning to Learn Experiential Knowledge",
+    "category": "ai_models",
+    "score": 46
+  },
+  "5b67530e82a7c3d8": {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "category": "ai_models",
+    "score": 47
+  },
+  "7e5cd03a0e1e35bd": {
+    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "category": "ai_models",
+    "score": 46
+  },
+  "4bb3ccda07ea87c9": {
+    "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+    "category": "ai_models",
+    "score": 52
+  },
+  "f24286f1cea0f1c8": {
+    "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+    "category": "ai_models",
+    "score": 53
+  },
+  "118a0c2d2cbf1c05": {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "category": "ai_models",
+    "score": 45
+  },
+  "900113d79cb67199": {
+    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+    "category": "ai_models",
+    "score": 44
+  },
+  "0d314b2396146449": {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "category": "ai_models",
+    "score": 40
+  },
+  "b03f831c5dd10aec": {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "category": "ai_models",
+    "score": 57
+  },
+  "6467cdc6d8cce07c": {
+    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "category": "ai_models",
+    "score": 30
+  },
+  "5f469b4779b3b1fb": {
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "category": "ai_models",
+    "score": 41
+  },
+  "fab0c1e7fbd6906c": {
+    "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+    "category": "ai_models",
+    "score": 41
+  },
+  "b8bb2411f936db36": {
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "category": "ai_models",
+    "score": 43
+  },
+  "287e5195ad7aa96a": {
+    "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+    "category": "ai_models",
+    "score": 45
+  },
+  "559b5c0c42eed1af": {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "2fbe248c1da0e25a": {
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "category": "ai_models",
+    "score": 47
+  },
+  "a25b88ac27378a5a": {
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "category": "ai_models",
+    "score": 47
+  },
+  "9cb37599be93b792": {
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "category": "ai_models",
+    "score": 36
+  },
+  "5c845060490db5cd": {
+    "title": "RulerEdit: Quantitative Image Editing via 3D Rulers",
+    "category": "ai_models",
+    "score": 32
+  },
+  "d7b4e03fd0764253": {
+    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "category": "ai_models",
+    "score": 50
+  },
+  "99d69a96ce7d00ca": {
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "category": "ai_models",
+    "score": 54
+  },
+  "3a1737384ce430c7": {
+    "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+    "category": "ai_models",
+    "score": 40
+  },
+  "945434b71ed25cba": {
+    "title": "How we measure alignment",
+    "category": "ai_models",
+    "score": 21
+  },
+  "4cb875fa8c036c79": {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "category": "ai_models",
+    "score": 17
+  },
+  "3e66faa090f5761e": {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "category": "ai_models",
+    "score": 21
+  },
+  "20056e8452fcd1c3": {
+    "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
+    "category": "ai_models",
+    "score": 19
+  },
+  "33422dbb7c43b3e9": {
+    "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
+    "category": "ai_models",
+    "score": 21
+  },
+  "869b0f7e2c61db0a": {
+    "title": "AI agents obscure advertisers\u2019 view into customer journey data: report",
+    "category": "ai_models",
+    "score": 21
+  },
+  "10950d6bba7f19dd": {
+    "title": "Abercrombie & Fitch casts real-life \u2018Off Campus\u2019 couple for holiday campaign",
+    "category": "ai_models",
+    "score": 16
+  },
+  "c7a94e52cd3f396d": {
+    "title": "Reese\u2019s reimagines Christmas traditions with Peanut Butter Tree farm",
+    "category": "ai_models",
+    "score": 20
+  },
+  "458d16cbba8b2a9d": {
+    "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+    "category": "ai_models",
+    "score": 18
+  },
+  "e8cc8d69a1654c13": {
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "category": "ai_models",
+    "score": 10
+  },
+  "b13ba83398a69013": {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "category": "ai_models",
+    "score": 25
+  },
+  "d2473b0fef1d2773": {
+    "title": "The most important indicator in AI hasn\u2019t turned red yet",
+    "category": "ai_models",
+    "score": 14
+  },
+  "6c88cc0705e85188": {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+    "category": "ai_models",
+    "score": 13
+  },
+  "99b5421dfae28939": {
+    "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+    "category": "ai_models",
+    "score": 13
+  },
+  "a874373c84227709": {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "category": "ai_models",
+    "score": 27
+  },
+  "84c0f1c5bed17988": {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+    "category": "ai_models",
+    "score": 15
+  },
+  "c3acc5dacdc840ae": {
+    "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
+    "category": "ai_models",
+    "score": 14
+  },
+  "1e09a476ae1eea9e": {
+    "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
+    "category": "ai_models",
+    "score": 11
+  },
+  "ab588bf038e29935": {
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "category": "ai_models",
+    "score": 7
+  },
+  "e677260e5ad53a98": {
+    "title": "Latest Oil Market News and Analysis for Dec. 4",
+    "category": "ai_models",
+    "score": 15
+  },
+  "a666e8d1f5766f99": {
+    "title": "Swiss Re Announces Weaker Profit Target on Margin Pressure",
+    "category": "ai_models",
+    "score": 14
+  },
+  "d7384d910860f7b6": {
+    "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
+    "category": "ai_models",
+    "score": 19
+  },
+  "d6d7f21ca65a1b5f": {
+    "title": "Oil Glut Seen by Macquarie After Year of \u2018Head-Spinning\u2019 Twists",
+    "category": "ai_models",
+    "score": 17
+  },
+  "ea2e8f029db30f93": {
+    "title": "UK Pound Below $1.30 Points to Unusually Weak December",
+    "category": "ai_models",
+    "score": 11
+  },
+  "de12307f22a1c25e": {
+    "title": "Singaravelu: Nvidia\u2019s Governance Overshadow Fundamentals",
+    "category": "ai_models",
+    "score": 35
+  },
+  "47f673407b547288": {
+    "title": "Huang\u2019s Knowledge of Chip Diversion Concerning",
+    "category": "ai_models",
+    "score": 42
+  },
+  "b54f9471ac6538c6": {
+    "title": "Korea Finfluencer Jang Discusses Investor Appetite for ETFs",
+    "category": "ai_models",
+    "score": 27
+  },
+  "d3c7b60c79a743f6": {
+    "title": "India to Let Banks Sell New Bonds to Ease Funding Strain",
+    "category": "ai_models",
+    "score": 22
+  },
+  "8d7802da8f1a4932": {
+    "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
+    "category": "ai_models",
+    "score": 26
+  },
+  "d92bb38ecd53e2a1": {
+    "title": "Gold Drops Along With Stocks After Crypto-Driven Haven Rally",
+    "category": "ai_models",
+    "score": 15
+  },
+  "141b91f1c9370fe4": {
+    "title": "Japan\u2019s $2 Trillion GPIF Debates Plan to Open Foreign Offices",
+    "category": "ai_models",
+    "score": 15
+  },
+  "04b1f49dac6a29f1": {
+    "title": "US Job Market Is in Rude Health, LBBW's Kraemer Says",
+    "category": "ai_models",
+    "score": 30
+  },
+  "e8ac3f0b545797a7": {
+    "title": "Europe\u2019s Autos Stocks Near Turning Point After \u20ac220 Billion Rout",
+    "category": "ai_models",
+    "score": 18
+  },
+  "0009683971b4085c": {
+    "title": "Gulftainer Plans $500 Million Investment in Indonesia",
+    "category": "ai_models",
+    "score": 22
+  },
+  "ea489db213f618b7": {
+    "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+    "category": "ai_models",
+    "score": 34
+  },
+  "7084e0620d843e11": {
+    "title": "Copper Slumps as Fresh Tech Selloff Spoils the Week\u2019s Advance",
+    "category": "ai_models",
+    "score": 25
+  },
+  "73f5b400cd51185f": {
+    "title": "FTSE 100 Live: UK Stocks Rise to Burnish Anti-AI Trade Credentials",
+    "category": "ai_models",
+    "score": 3
+  },
+  "a26a17a9f3d0b494": {
+    "title": "Oil Falls on Expectations of Supply Glut Rest",
+    "category": "ai_models",
+    "score": 26
+  },
+  "f15ededaa4530e6e": {
+    "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
+    "category": "ai_models",
+    "score": 26
+  },
+  "47edfee7f27cfb3e": {
+    "title": "translate3d()",
+    "category": "ai_models",
+    "score": 16
+  },
+  "51000b1a4e40b3fd": {
+    "title": "Moving the curve: why the new MacBook Pro is more than a faster laptop",
+    "category": "ai_models",
+    "score": 20
+  },
+  "d7e519df17ac8684": {
+    "title": "MrBeast takes the stand for burger lawsuit",
+    "category": "ai_models",
+    "score": 29
+  },
+  "fe14c7707910bce9": {
+    "title": "Critical Role is rolling the dice on a live-action movie",
+    "category": "ai_models",
+    "score": 26
+  },
+  "fd488ba8e16b4511": {
+    "title": "The March\u00e9 du Film at Cannes is launching its first Creator Economy Forum",
+    "category": "ai_models",
+    "score": 26
+  },
+  "751fa94ffa03da88": {
+    "title": "Advertisers underestimated the value of creators by $50 billion this year",
+    "category": "ai_models",
+    "score": 31
   }
 }
