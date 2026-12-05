@@ -86657,5 +86657,155 @@
     "title": "Zehao (Tara) Hou | The 70 Deadly Sins of the 21st Century",
     "category": "ai_models",
     "score": 8
+  },
+  "8a8810cb63e6699b": {
+    "title": "AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model",
+    "category": "ai_models",
+    "score": 8
+  },
+  "2f3dc03ae25a09e8": {
+    "title": "Finding and fixing regressions inside a model's weights",
+    "category": "ai_models",
+    "score": 11
+  },
+  "8686768e00075fc1": {
+    "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+    "category": "ai_models",
+    "score": 11
+  },
+  "784f9ea172e08fd9": {
+    "title": "Show HN: Attic \u2013 Dynamic model routing to reduce AI API costs by 45%",
+    "category": "ai_models",
+    "score": 8
+  },
+  "582131a7fe8952fe": {
+    "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+    "category": "ai_models",
+    "score": 7
+  },
+  "b48e79ea5894210c": {
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "category": "ai_models",
+    "score": 10
+  },
+  "c208912a165d457b": {
+    "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+    "category": "ai_models",
+    "score": 14
+  },
+  "d5586bff1aad9fb6": {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "category": "ai_models",
+    "score": 17
+  },
+  "8070e13f8298167d": {
+    "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+    "category": "ai_models",
+    "score": 14
+  },
+  "805c523ed4bf278e": {
+    "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+    "category": "ai_models",
+    "score": 12
+  },
+  "01d91e532b58ddf3": {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "category": "ai_models",
+    "score": 12
+  },
+  "d62c8719f3858e8c": {
+    "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+    "category": "ai_models",
+    "score": 6
+  },
+  "3c4328dc428bd9cb": {
+    "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+    "category": "ai_models",
+    "score": 50
+  },
+  "a4322d686d388691": {
+    "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+    "category": "ai_models",
+    "score": 27
+  },
+  "31ee954e594a3e61": {
+    "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+    "category": "ai_models",
+    "score": 38
+  },
+  "a4758ff34e9ac456": {
+    "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses",
+    "category": "ai_models",
+    "score": 27
+  },
+  "f7b312009ae25fc0": {
+    "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+    "category": "ai_models",
+    "score": 26
+  },
+  "fd45d93b69a1f665": {
+    "title": "Hungary\u2019s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+    "category": "ai_models",
+    "score": 23
+  },
+  "bccdfbb254e2ffed": {
+    "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
+    "category": "ai_models",
+    "score": 25
+  },
+  "069f4b026dd43e5f": {
+    "title": "Wall Street inicia operaciones nocturnas: qu\u00e9 cambia y qu\u00e9 riesgos hay",
+    "category": "ai_models",
+    "score": 8
+  },
+  "b02ee3ee4426ed8c": {
+    "title": "Bitcoin Plunge Puts Trump Media\u2019s $200 Million Loan in Focus",
+    "category": "ai_models",
+    "score": 20
+  },
+  "45bd1124d5310153": {
+    "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+    "category": "ai_models",
+    "score": 20
+  },
+  "f73a19495a19e3d4": {
+    "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+    "category": "ai_models",
+    "score": 18
+  },
+  "343e3cd886d5ddba": {
+    "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
+    "category": "ai_models",
+    "score": 26
+  },
+  "752bd90ab730168f": {
+    "title": "You Want to Be a Buyer in This Market, Tengler Says",
+    "category": "ai_models",
+    "score": 18
+  },
+  "1ef5c3a4e555ae1b": {
+    "title": "Peru Boosts Cash Aid as El Ni\u00f1o and Fuel Shock Squeeze Families",
+    "category": "ai_models",
+    "score": 9
+  },
+  "722e9be5f70905df": {
+    "title": "US to Allow Chinese Critical Minerals Despite Trump Ban",
+    "category": "ai_models",
+    "score": 39
+  },
+  "54b481d338ad981b": {
+    "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
+    "category": "ai_models",
+    "score": 26
+  },
+  "c37991e8b4bb7665": {
+    "title": "TikTok just revealed the songs, artists, and videos that defined its platform in 2026",
+    "category": "ai_models",
+    "score": 26
+  },
+  "12ec25afca537366": {
+    "title": "Google might start letting other companies sell YouTube ad space",
+    "category": "ai_models",
+    "score": 34
   }
 }
