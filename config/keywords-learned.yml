@@ -15,6 +15,7 @@ ai_models:
 - accelerating
 - acceleration
 - accelerator
+- accelerators
 - accenture
 - access
 - accessible
@@ -51,6 +52,7 @@ ai_models:
 - additional
 - additive
 - address
+- adjustment
 - adjustments
 - admits
 - adobe
@@ -69,6 +71,7 @@ ai_models:
 - advice
 - adviser
 - advisers
+- advisor
 - advisory
 - affair
 - affect
@@ -134,6 +137,7 @@ ai_models:
 - alliance
 - allies
 - allocation
+- allocations
 - allow
 - allowed
 - allows
@@ -141,6 +145,7 @@ ai_models:
 - allure
 - almost
 - alone
+- along
 - alongside
 - alpha
 - alphabet
@@ -183,6 +188,7 @@ ai_models:
 - angst
 - animals
 - animate
+- animated
 - animation
 - ankur
 - annotation
@@ -198,6 +204,7 @@ ai_models:
 - answers
 - anthony
 - anthropic
+- anti-ai
 - antigravity
 - antitrust
 - anwar
@@ -248,6 +255,7 @@ ai_models:
 - arrives
 - artifacts
 - artificial
+- artists
 - ashley
 - asian
 - asked
@@ -266,12 +274,14 @@ ai_models:
 - assurance
 - astra
 - asymmetric
+- asymmetry
 - asynchronous
 - atlantic
 - atlas
 - atlassian
 - atmospheric
 - attack
+- attacked
 - attacking
 - attacks
 - attempt
@@ -295,6 +305,7 @@ ai_models:
 - australia
 - australian
 - author
+- authorship
 - autoencoder
 - autoencoders
 - automate
@@ -303,10 +314,12 @@ ai_models:
 - automating
 - automation
 - automations
+- automattic
 - autonomous
 - autonomously
 - autopilot
 - autoregressive
+- autos
 - available
 - avatar
 - avatars
@@ -316,6 +329,7 @@ ai_models:
 - await
 - awaits
 - awards
+- aware
 - awareness
 - b-parameter
 - backdoor
@@ -344,6 +358,7 @@ ai_models:
 - barrick
 - based
 - bases
+- basic
 - basis
 - bathla
 - battered
@@ -385,12 +400,15 @@ ai_models:
 - bernstein
 - berro
 - berry
+- bessemer
 - bessent
 - better
 - betting
 - beyond
 - bharat
+- biased
 - biases
+- bidder
 - bidding
 - bidirectional
 - bigger
@@ -437,6 +455,7 @@ ai_models:
 - bolster
 - bolstering
 - bond-market
+- bondholders
 - bonds
 - bonus
 - booking
@@ -594,6 +613,7 @@ ai_models:
 - carlyle
 - carney
 - carry
+- carrying
 - cartoon
 - cascaded
 - cases
@@ -602,6 +622,7 @@ ai_models:
 - casts
 - catalog
 - catalyst
+- catastrophe
 - catch
 - catches
 - catching
@@ -733,6 +754,7 @@ ai_models:
 - cloning
 - close
 - closed
+- closed-loop
 - closer
 - closes
 - closing
@@ -831,6 +853,7 @@ ai_models:
 - comprehensive
 - compression
 - compromise
+- computation
 - computational
 - compute
 - computer
@@ -895,6 +918,7 @@ ai_models:
 - contextual
 - contextualized
 - continual
+- continuation
 - continue
 - continues
 - continuous
@@ -906,6 +930,7 @@ ai_models:
 - controlled
 - controlling
 - controls
+- controversial
 - convenes
 - convergence
 - conversation
@@ -960,6 +985,7 @@ ai_models:
 - cowork
 - crack
 - crackdown
+- cracked
 - cracks
 - craft
 - crash
@@ -974,6 +1000,7 @@ ai_models:
 - creator
 - creator-led
 - creators
+- credentials
 - credibility
 - credit
 - creditor
@@ -1000,6 +1027,7 @@ ai_models:
 - crushing
 - crusoe
 - crypto
+- cryptography
 - css-tricks
 - cultural
 - culture
@@ -1038,6 +1066,7 @@ ai_models:
 - database
 - databricks
 - dataset
+- dates
 - dating
 - david
 - daybreak
@@ -1051,6 +1080,7 @@ ai_models:
 - deaths
 - debasement
 - debate
+- debates
 - debut
 - debuts
 - decade
@@ -1062,12 +1092,14 @@ ai_models:
 - deceptive
 - decide
 - decided
+- decides
 - decision
 - decision-making
 - decisions
 - declares
 - decline
 - declines
+- decode
 - decoder
 - decoding
 - decomposing
@@ -1096,6 +1128,7 @@ ai_models:
 - delay
 - delayed
 - delays
+- delegation
 - deleveraging
 - delhi
 - deliver
@@ -1106,10 +1139,12 @@ ai_models:
 - deluge
 - demand
 - demands
+- democracy
 - democrat
 - democratic
 - democrats
 - demographic
+- demonstrations
 - denies
 - denoising
 - dense
@@ -1128,6 +1163,7 @@ ai_models:
 - describe
 - design
 - designed
+- designers
 - designing
 - designs
 - desktop
@@ -1184,6 +1220,7 @@ ai_models:
 - direction
 - directly
 - director
+- disappoint
 - disappoints
 - disaster
 - discloses
@@ -1285,6 +1322,7 @@ ai_models:
 - during
 - dutch
 - dynamic
+- dynamical
 - dynamics
 - eagle
 - earlier
@@ -1338,6 +1376,7 @@ ai_models:
 - ellison
 - elusive
 - email
+- emails
 - embedded
 - embedding
 - embeddings
@@ -1346,6 +1385,7 @@ ai_models:
 - embraces
 - embracing
 - emerge
+- emergence
 - emergency
 - emergent
 - emerges
@@ -1365,6 +1405,7 @@ ai_models:
 - encoder
 - encoders
 - encoding
+- encryption
 - end-to-end
 - endgame
 - endpoint
@@ -1428,6 +1469,7 @@ ai_models:
 - ethiopia
 - euforia
 - euphoria
+- eurobond
 - europe
 - european
 - evals
@@ -1436,6 +1478,7 @@ ai_models:
 - evaluations
 - evaluators
 - event
+- event-based
 - events
 - evergrande
 - every
@@ -1518,6 +1561,7 @@ ai_models:
 - extension
 - external
 - extinction
+- extra
 - extraction
 - extreme
 - extremely
@@ -1540,6 +1584,7 @@ ai_models:
 - fairness
 - faith
 - faithful
+- fallbacks
 - falling
 - fallout
 - falls
@@ -1574,6 +1619,7 @@ ai_models:
 - feeds
 - feels
 - few-shot
+- few-step
 - fewer
 - ffmpeg
 - fiber
@@ -1613,6 +1659,8 @@ ai_models:
 - first
 - first-half
 - fiscal
+- fisher
+- fitch
 - five-year
 - fixed
 - fixes
@@ -1705,8 +1753,10 @@ ai_models:
 - fundamentals
 - funded
 - funding
+- fundraise
 - fundraising
 - funds
+- furniture
 - further
 - fusion
 - future
@@ -1766,6 +1816,7 @@ ai_models:
 - globalization
 - globally
 - goals
+- godot
 - going
 - golden
 - goldman
@@ -1823,6 +1874,7 @@ ai_models:
 - guiding
 - guilty
 - hacked
+- hacker
 - hackers
 - hacking
 - hacks
@@ -1838,6 +1890,7 @@ ai_models:
 - hammers
 - handle
 - handling
+- handmade
 - hands
 - hands-on
 - happen
@@ -1855,6 +1908,7 @@ ai_models:
 - hassett
 - haunted
 - haven
+- havens
 - having
 - hawkish
 - hazard
@@ -1862,6 +1916,7 @@ ai_models:
 - headed
 - heading
 - headlines
+- headphones
 - heads
 - headwinds
 - healey
@@ -1934,6 +1989,7 @@ ai_models:
 - houston
 - houthi
 - houthis
+- hovers
 - huang
 - hubspot
 - hugging
@@ -1958,10 +2014,12 @@ ai_models:
 - icons
 - ideas
 - ideation
+- identifiability
 - identification
 - identify
 - identifying
 - identity
+- ignored
 - ignoring
 - illegal
 - illusion
@@ -2035,6 +2093,7 @@ ai_models:
 - influencers
 - information
 - information-theoretic
+- infra
 - infrastructure
 - initiative
 - inject
@@ -2044,11 +2103,13 @@ ai_models:
 - input
 - inside
 - insider
+- insiders
 - insight
 - insights
 - inspired
 - instacart
 - instagram
+- instance
 - instead
 - instinct
 - institute
@@ -2057,6 +2118,7 @@ ai_models:
 - insurance
 - insurer
 - insurers
+- integer
 - integrated
 - integrating
 - integration
@@ -2069,6 +2131,7 @@ ai_models:
 - intent
 - interact
 - interaction
+- interaction-aware
 - interactive
 - interest
 - interesting
@@ -2108,6 +2171,7 @@ ai_models:
 - investor
 - investors
 - invests
+- invisible
 - invoices
 - involved
 - iphone
@@ -2152,6 +2216,7 @@ ai_models:
 - jones
 - jordan
 - journalism
+- journey
 - jpmorgan
 - judge
 - judges
@@ -2211,6 +2276,7 @@ ai_models:
 - lauder
 - launch
 - launches
+- launching
 - launderers
 - lawmaker
 - lawmakers
@@ -2305,6 +2371,7 @@ ai_models:
 - location
 - locks
 - loco-manipulation
+- lofty
 - logic
 - logistics
 - london
@@ -2348,6 +2415,7 @@ ai_models:
 - macos
 - macquarie
 - macro
+- magi-2
 - magic
 - mailchimp
 - mainstream
@@ -2495,6 +2563,7 @@ ai_models:
 - mining
 - minister
 - minority
+- minus
 - minute
 - minutes
 - mirror
@@ -2567,8 +2636,10 @@ ai_models:
 - mrbeast
 - mubadala
 - mulls
+- multi
 - multi-agent
 - multi-hop
+- multi-horizon
 - multi-modal
 - multi-model
 - multi-task
@@ -2595,9 +2666,11 @@ ai_models:
 - muted
 - mutual
 - mysterious
+- mystery
 - mythos
 - méxico
 - nadella
+- nairobi
 - named
 - names
 - narrative
@@ -2634,11 +2707,13 @@ ai_models:
 - networks
 - neural
 - neuro-symbolic
+- neurosymbolic
 - neutral
 - neutrality
 - never
 - newer
 - newest
+- next-gen
 - nickel
 - nidec
 - nifty
@@ -2697,6 +2772,7 @@ ai_models:
 - officer
 - offices
 - official
+- officially
 - officials
 - offline
 - offloads
@@ -2772,6 +2848,7 @@ ai_models:
 - outbreak
 - outcomes
 - outflow
+- outlines
 - outlook
 - outperform
 - outperforms
@@ -2865,6 +2942,7 @@ ai_models:
 - perception
 - perfect
 - performance
+- period
 - perks
 - perpetual
 - perplexity
@@ -2887,6 +2965,7 @@ ai_models:
 - philippine
 - philippines
 - phone
+- phones
 - photo
 - photos
 - photoshop
@@ -2895,11 +2974,13 @@ ai_models:
 - physics
 - physics-informed
 - picked
+- picker
 - pickier
 - picking
 - picks
 - picture
 - piece
+- pilot
 - pilots
 - pimco
 - pinterest
@@ -2940,6 +3021,7 @@ ai_models:
 - pledge
 - pledges
 - plots
+- plug-in
 - plugin
 - plugins
 - plunge
@@ -2960,6 +3042,7 @@ ai_models:
 - political
 - politics
 - polls
+- pollution
 - polymarket
 - poppi
 - popular
@@ -3011,6 +3094,7 @@ ai_models:
 - premium
 - prepare
 - prepares
+- preparing
 - preps
 - presence
 - preservation
@@ -3036,6 +3120,7 @@ ai_models:
 - print
 - prior
 - priorities
+- priority
 - priors
 - prison
 - privacy
@@ -3061,6 +3146,7 @@ ai_models:
 - production
 - productivity
 - products
+- professional
 - profiles
 - profit
 - profitability
@@ -3087,6 +3173,7 @@ ai_models:
 - proposal
 - proposed
 - proposes
+- prosecutors
 - prospective
 - prospects
 - protect
@@ -3152,6 +3239,7 @@ ai_models:
 - radar
 - radiant
 - radiology
+- rains
 - raise
 - raised
 - raises
@@ -3215,7 +3303,9 @@ ai_models:
 - record-breaking
 - records
 - recover
+- recovers
 - recovery
+- recruiting
 - recruitment
 - recurrent
 - recursive
@@ -3229,6 +3319,7 @@ ai_models:
 - redux
 - reeling
 - reels
+- reese
 - reference
 - references
 - refinance
@@ -3327,7 +3418,9 @@ ai_models:
 - reset
 - reshape
 - reshapes
+- reshaping
 - reshuffle
+- resident
 - residents
 - residual
 - resigns
@@ -3427,6 +3520,7 @@ ai_models:
 - robots
 - robust
 - robustness
+- rocket
 - rodríguez
 - rogue
 - rolling
@@ -3451,6 +3545,7 @@ ai_models:
 - rules
 - ruling
 - rumored
+- run-rate
 - running
 - runoff
 - runtime
@@ -3472,7 +3567,9 @@ ai_models:
 - safety
 - sales
 - salesforce
+- salish
 - salvador
+- sampler
 - sampling
 - samsung
 - sanctions
@@ -3494,6 +3591,7 @@ ai_models:
 - scanner
 - scans
 - scarcity
+- scary
 - scenario
 - scene
 - scenes
@@ -3520,6 +3618,7 @@ ai_models:
 - screening
 - screenshots
 - scripts
+- scroll
 - scrunch
 - scrutiny
 - search
@@ -3573,6 +3672,7 @@ ai_models:
 - sensitive
 - sensitivity
 - sensor
+- sentence
 - sentences
 - sentiment
 - separating
@@ -3655,6 +3755,7 @@ ai_models:
 - shuts
 - shutting
 - sides
+- sierra
 - sight
 - sigma
 - signal
@@ -3663,6 +3764,7 @@ ai_models:
 - significant
 - signs
 - silent
+- silently
 - silicon
 - silver
 - similarity
@@ -3679,6 +3781,7 @@ ai_models:
 - sites
 - situational
 - six-month
+- six-week
 - six-year
 - skepticism
 - skeptics
@@ -3709,8 +3812,10 @@ ai_models:
 - smarter
 - smartphone
 - smith
+- smuggling
 - snack
 - snapchat
+- snowflake
 - soaring
 - soars
 - soccer
@@ -3730,6 +3835,7 @@ ai_models:
 - solver
 - solvers
 - something
+- songs
 - sonnet
 - sought
 - sound
@@ -3785,8 +3891,10 @@ ai_models:
 - spotify
 - spotlight
 - spotlights
+- spots
 - spread
 - spreads
+- spreadsheet
 - spree
 - spring
 - spurns
@@ -3815,6 +3923,7 @@ ai_models:
 - stalling
 - stalls
 - stance
+- stand
 - standard
 - standards
 - standoff
@@ -3934,6 +4043,7 @@ ai_models:
 - success
 - succession
 - successor
+- sudden
 - suffer
 - sugar
 - suite
@@ -4065,6 +4175,7 @@ ai_models:
 - test-time
 - tested
 - testers
+- testimony
 - testing
 - tests
 - texas
@@ -4122,6 +4233,7 @@ ai_models:
 - timeline
 - times
 - tinto
+- titles
 - tobacco
 - today
 - together
@@ -4219,6 +4331,7 @@ ai_models:
 - trump-xi
 - trust
 - trusted
+- trustworthy
 - truth
 - trying
 - tumble
@@ -4235,6 +4348,7 @@ ai_models:
 - turned
 - turning
 - turns
+- tutor
 - tutorial
 - twice
 - twist
@@ -4269,6 +4383,7 @@ ai_models:
 - unicorn
 - unicredit
 - unified
+- uniform
 - unifying
 - union
 - unions
@@ -4283,6 +4398,7 @@ ai_models:
 - unlikely
 - unlock
 - unlocking
+- unlocks
 - unprecedented
 - unravels
 - unreleased
@@ -4293,6 +4409,7 @@ ai_models:
 - unsupervised
 - until
 - unusual
+- unusually
 - unveil
 - unveils
 - unwind
@@ -4302,9 +4419,11 @@ ai_models:
 - upgrade
 - upgrades
 - upload
+- uploads
 - upset
 - upside
 - upward
+- urban
 - urges
 - uruguay
 - us-canada
@@ -4329,6 +4448,7 @@ ai_models:
 - variance
 - variational
 - vector
+- vegas
 - vehicle
 - vendor
 - vendors
@@ -4383,6 +4503,7 @@ ai_models:
 - voter
 - voters
 - votes
+- vuitton
 - vulnerabilities
 - vulnerability
 - vulnerable
@@ -4404,6 +4525,7 @@ ai_models:
 - warning
 - warnings
 - warns
+- warren
 - warsh
 - washington
 - wasserstein
@@ -4443,6 +4565,7 @@ ai_models:
 - weird
 - welch
 - welcome
+- welcomes
 - welfare
 - wellness
 - wells
@@ -4478,6 +4601,7 @@ ai_models:
 - without
 - women
 - wonder
+- wordpress
 - words
 - worker
 - workers
