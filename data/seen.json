@@ -87262,5 +87262,225 @@
     "title": "Bracing for Round-the-Clock Trading, CIA Director on Nvidia Scandal",
     "category": "ai_models",
     "score": 35
+  },
+  "b8c023f51741fed5": {
+    "title": "Googsrc=AI-UK: Google AI traffic is finally trackable (and it's breaking caches)",
+    "category": "ai_models",
+    "score": 11
+  },
+  "55f168726b34818f": {
+    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+    "category": "ai_models",
+    "score": 46
+  },
+  "dfc4322178a47869": {
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "category": "ai_models",
+    "score": 41
+  },
+  "66dd87cd9166244c": {
+    "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+    "category": "ai_models",
+    "score": 57
+  },
+  "21ece1cb6fd3753b": {
+    "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+    "category": "ai_models",
+    "score": 44
+  },
+  "7bdbdfac60f5fee4": {
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "category": "ai_models",
+    "score": 47
+  },
+  "efeec5baab4f18a0": {
+    "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+    "category": "ai_models",
+    "score": 40
+  },
+  "6eff5a15d1f3002c": {
+    "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+    "category": "ai_models",
+    "score": 39
+  },
+  "246bd88b44bf362d": {
+    "title": "A Simple World Action Model",
+    "category": "ai_models",
+    "score": 38
+  },
+  "3bae9ec48c4a4c66": {
+    "title": "Manifold-Weighted Neural Networks",
+    "category": "ai_models",
+    "score": 37
+  },
+  "e02e33feffb02c59": {
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "category": "ai_models",
+    "score": 37
+  },
+  "bbddc3e05bb8b00b": {
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "category": "ai_models",
+    "score": 49
+  },
+  "c8964d895d4995cc": {
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "category": "ai_models",
+    "score": 43
+  },
+  "1088dd9134ff1215": {
+    "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+    "category": "ai_models",
+    "score": 49
+  },
+  "46d86a21ae3a661a": {
+    "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+    "category": "ai_models",
+    "score": 42
+  },
+  "2dd6aa01aff215ee": {
+    "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+    "category": "ai_models",
+    "score": 48
+  },
+  "46f47ef1d52de0ec": {
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "category": "ai_models",
+    "score": 46
+  },
+  "431a213bd99872c3": {
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "category": "ai_models",
+    "score": 48
+  },
+  "2d083f33834fac1d": {
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "category": "ai_models",
+    "score": 51
+  },
+  "0131b8a5479280d5": {
+    "title": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+    "category": "ai_models",
+    "score": 49
+  },
+  "1b43ebc217efac49": {
+    "title": "SDFer: A Feed Forward Signed Distance Function Model",
+    "category": "ai_models",
+    "score": 43
+  },
+  "44939ba14fc0ba6e": {
+    "title": "AI Agents Can Self-Govern",
+    "category": "ai_models",
+    "score": 38
+  },
+  "876e089fd41d7a4a": {
+    "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+    "category": "ai_models",
+    "score": 53
+  },
+  "0518f88abe1a0eb8": {
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "category": "ai_models",
+    "score": 46
+  },
+  "6661fd57801e7fec": {
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "category": "ai_models",
+    "score": 58
+  },
+  "85cb0d428065900c": {
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "category": "ai_models",
+    "score": 41
+  },
+  "9b73fa6aba6f4114": {
+    "title": "India Puts Revamped Stock Closing Auction Rules to the Test",
+    "category": "ai_models",
+    "score": 24
+  },
+  "f26ebaed4a2db6f5": {
+    "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
+    "category": "ai_models",
+    "score": 25
+  },
+  "134855227c8ddb28": {
+    "title": "ChinaAMC and iFAST CEOs on New Singapore-Listed ETFs",
+    "category": "ai_models",
+    "score": 19
+  },
+  "9fae000580bb18d4": {
+    "title": "Wall Street\u2019s New 23-Hour Trading Day Gets Underway in Asia",
+    "category": "ai_models",
+    "score": 26
+  },
+  "0447e58199488c12": {
+    "title": "NYSE President on 23-Hour Trading Day",
+    "category": "ai_models",
+    "score": 41
+  },
+  "4ebebb7288686644": {
+    "title": "Malaysia Resumes Search for Flight MH370 Missing Since 2014",
+    "category": "ai_models",
+    "score": 14
+  },
+  "03277e31ec053bec": {
+    "title": "Latest Oil Market News and Analysis for Dec. 7",
+    "category": "ai_models",
+    "score": 13
+  },
+  "52de3a9f4258be92": {
+    "title": "Wall Street Starts 23-hour trading, 5 Days a Week",
+    "category": "ai_models",
+    "score": 46
+  },
+  "c964110ccf273459": {
+    "title": "India's Stock Market Bulls Retain Upper Hand After Rate Hike",
+    "category": "ai_models",
+    "score": 26
+  },
+  "b69cf0395b914f57": {
+    "title": "'Strong for Australia and Strong for China': Fortescue Founder on China Iron Ore Dispute",
+    "category": "ai_models",
+    "score": 28
+  },
+  "1a7113833bc83b5c": {
+    "title": "India Private Banks Narrow Gap With State Lenders as Rates Rise",
+    "category": "ai_models",
+    "score": 17
+  },
+  "01c41f0de6ec9d35": {
+    "title": "Gold Declines as Traders Assess Fed\u2019s Appetite for Rate Hikes",
+    "category": "ai_models",
+    "score": 26
+  },
+  "95c27a742653bdf6": {
+    "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+    "category": "ai_models",
+    "score": 13
+  },
+  "574c25512f4ca653": {
+    "title": "Ringgit Seen Extending Drop as Chip Curbs, Fed Worries Mount",
+    "category": "ai_models",
+    "score": 23
+  },
+  "bb3650c66820c725": {
+    "title": "Oxford Economics\u2019 Loo Sees Quarter-Point Fed Rate Hike",
+    "category": "ai_models",
+    "score": 35
+  },
+  "69ff1f94dff53e73": {
+    "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+    "category": "ai_models",
+    "score": 12
+  },
+  "f901779c2ce8b24e": {
+    "title": "Monex Group CEO on Opportunities in Crypto, AI",
+    "category": "ai_models",
+    "score": 28
+  },
+  "bcf6dcbabbf6d85f": {
+    "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+    "category": "ai_models",
+    "score": 23
   }
 }
