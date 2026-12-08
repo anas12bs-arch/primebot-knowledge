@@ -88002,5 +88002,380 @@
     "title": "Despite resistance from broadcasters and regulators, YouTube dominates Europe\u2019s biggest markets",
     "category": "ai_models",
     "score": 43
+  },
+  "27ce1697ffd873f2": {
+    "title": "Nano Banana 3",
+    "category": "ai_models",
+    "score": 4
+  },
+  "60b6c04203804a48": {
+    "title": "Gemini Nano Banana 3 Available in Google AI Studio",
+    "category": "ai_models",
+    "score": 8
+  },
+  "6367139700fc38bf": {
+    "title": "Models have different opinions on pacing AI when asked in English vs. Chinese",
+    "category": "ai_models",
+    "score": 11
+  },
+  "8879c066f32c0f32": {
+    "title": "Show HN: Raxis \u2013 I rebuilt PyTorch's core to understand how it works",
+    "category": "ai_models",
+    "score": 8
+  },
+  "25e77d21b6863d46": {
+    "title": "Ask HN: What's the craziest way you've used an AI model?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "9c0851c31e4731ef": {
+    "title": "Introducing Theta, the first foundation model of neural networks",
+    "category": "ai_models",
+    "score": 12
+  },
+  "0c36070583a4b7da": {
+    "title": "Testing 47 language models on four unseen tests (open data and paper)",
+    "category": "ai_models",
+    "score": 9
+  },
+  "940f9053915fe271": {
+    "title": "Has AI changed how much you enjoy building software?",
+    "category": "ai_models",
+    "score": 8
+  },
+  "dd3328d3d7bf3dee": {
+    "title": "Ask HN: I'm Burned Out",
+    "category": "ai_models",
+    "score": 3
+  },
+  "cd5342e94856ae87": {
+    "title": "Killing the model call doesn't kill the agent",
+    "category": "ai_models",
+    "score": 7
+  },
+  "f36bcf08a3791180": {
+    "title": "Benchmarking AI pentesting: ARTEX vs. a 450-line Python script",
+    "category": "ai_models",
+    "score": 8
+  },
+  "d41cf6f493c765af": {
+    "title": "Show HN: Minimail \u2013 A Gmail client for multiple accounts and AI agents",
+    "category": "ai_models",
+    "score": 12
+  },
+  "f6cbc554f48ce996": {
+    "title": "Show HN: StackX \u2013 Local CLI to audit, fix, and sync AI coding configs",
+    "category": "ai_models",
+    "score": 7
+  },
+  "671122f3fcabf2de": {
+    "title": "Wiring a model into your own backtest loop",
+    "category": "ai_models",
+    "score": 4
+  },
+  "7adec24a5f674cdc": {
+    "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+    "category": "ai_models",
+    "score": 43
+  },
+  "cab7a17da0a7e08b": {
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "category": "ai_models",
+    "score": 54
+  },
+  "883247ea4b991963": {
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "category": "ai_models",
+    "score": 44
+  },
+  "5adbe37da24ac31b": {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "category": "ai_models",
+    "score": 52
+  },
+  "c135bf806bc85e48": {
+    "title": "Action Decision Models for Computer Use",
+    "category": "ai_models",
+    "score": 52
+  },
+  "c97d73020ec6c09f": {
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "category": "ai_models",
+    "score": 41
+  },
+  "0b64a8088edab3d2": {
+    "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+    "category": "ai_models",
+    "score": 58
+  },
+  "4a60d101898158b4": {
+    "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+    "category": "ai_models",
+    "score": 54
+  },
+  "5823336dad6e7925": {
+    "title": "Data-Aware Inductive Miner (Extended Version)",
+    "category": "ai_models",
+    "score": 44
+  },
+  "677e6b7c392a3fd6": {
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "category": "ai_models",
+    "score": 55
+  },
+  "d9ac00abddbacf48": {
+    "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+    "category": "ai_models",
+    "score": 55
+  },
+  "61ef9f6fb46aa2ff": {
+    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+    "category": "ai_models",
+    "score": 38
+  },
+  "ff1d12592b29ee66": {
+    "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "category": "ai_models",
+    "score": 55
+  },
+  "2120915ecfabf929": {
+    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+    "category": "ai_models",
+    "score": 45
+  },
+  "a70f019f612ebe36": {
+    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "category": "ai_models",
+    "score": 41
+  },
+  "aba72206c179d3aa": {
+    "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+    "category": "ai_models",
+    "score": 44
+  },
+  "5be722894d784bf8": {
+    "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+    "category": "ai_models",
+    "score": 44
+  },
+  "b876180075ef48ce": {
+    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "category": "ai_models",
+    "score": 30
+  },
+  "f44edd343a1e64d6": {
+    "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+    "category": "ai_models",
+    "score": 35
+  },
+  "70bdf8c58ca55757": {
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "category": "ai_models",
+    "score": 60
+  },
+  "e77d06b44a400af5": {
+    "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+    "category": "ai_models",
+    "score": 28
+  },
+  "edd85729aefa3979": {
+    "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
+    "category": "ai_models",
+    "score": 50
+  },
+  "b83ef5a8ec3bd0ff": {
+    "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+    "category": "ai_models",
+    "score": 49
+  },
+  "50f1d8d5316f8cc8": {
+    "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+    "category": "ai_models",
+    "score": 47
+  },
+  "18f8d55101db42df": {
+    "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+    "category": "ai_models",
+    "score": 44
+  },
+  "9d9823e93f22dcd6": {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "category": "ai_models",
+    "score": 23
+  },
+  "2038fd3bcee99ec4": {
+    "title": "The Incredibly Shrinking Headcount: Microsoft, Meta, Cloudflare and More",
+    "category": "ai_models",
+    "score": 24
+  },
+  "5024fac49d3d6902": {
+    "title": "Genesys Hits $3B in Cloud ARR, and $500M+ in AI ARR Still Didn\u2019t Stop Growth Slowing From 35% to 25%",
+    "category": "ai_models",
+    "score": 27
+  },
+  "a0cf8eab88c90a54": {
+    "title": "Expedia helps \u2018Emily in Paris\u2019 tour Europe in whimsical new ads",
+    "category": "ai_models",
+    "score": 15
+  },
+  "88062a2b8640452c": {
+    "title": "The best campaigns of 2026 show how brands are listening to consumers",
+    "category": "ai_models",
+    "score": 18
+  },
+  "369a032db75441bf": {
+    "title": "Taco Bell\u2019s CMO on turning customer obsessions into marketing gold",
+    "category": "ai_models",
+    "score": 20
+  },
+  "c5d1b93b0eb3d284": {
+    "title": "How to fix negative brand sentiment in AI: A playbook",
+    "category": "ai_models",
+    "score": 20
+  },
+  "c4b8f21d7862f15d": {
+    "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+    "category": "ai_models",
+    "score": 16
+  },
+  "8fefdde18e271abd": {
+    "title": "Google\u2019s new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+    "category": "ai_models",
+    "score": 20
+  },
+  "3467c8ef0b541331": {
+    "title": "Nothing\u2019s $199 notetaking earbuds is the company\u2019s first bet at AI productivity",
+    "category": "ai_models",
+    "score": 14
+  },
+  "ce34a5ed73c71f66": {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "category": "ai_models",
+    "score": 16
+  },
+  "67b290abbf9bd3da": {
+    "title": "Nvidia keeps finding out about chip diversion from journalists",
+    "category": "ai_models",
+    "score": 16
+  },
+  "8a866b97ebd47b05": {
+    "title": "Roblox brings its AI game creation tool Build to the US",
+    "category": "ai_models",
+    "score": 12
+  },
+  "846bd283e62fe1d9": {
+    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+    "category": "ai_models",
+    "score": 18
+  },
+  "50454235b460d28e": {
+    "title": "Grubhub co-founder\u2019s AI-native food ordering startup Bites raises $6 million",
+    "category": "ai_models",
+    "score": 36
+  },
+  "e197f2b6f671a6ab": {
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "category": "ai_models",
+    "score": 30
+  },
+  "fc882bd7d38f2fff": {
+    "title": "Consumer Demand Drives Strong Cargo Volumes into the Holidays",
+    "category": "ai_models",
+    "score": 22
+  },
+  "c38b1580aef3fb6f": {
+    "title": "Forecast Errors Throw European Power Markets Into Turmoil",
+    "category": "ai_models",
+    "score": 32
+  },
+  "547b2d3f9b35f751": {
+    "title": "Bessent Warns Iran of 'Devastating Response' If Tehran Attacks",
+    "category": "ai_models",
+    "score": 24
+  },
+  "f4a86397214ed122": {
+    "title": "CVC and Poland\u2019s Modivo to Team up in Off-Price Retail Push",
+    "category": "ai_models",
+    "score": 16
+  },
+  "3b03a29554b99025": {
+    "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+    "category": "ai_models",
+    "score": 20
+  },
+  "e64cc9c3d460a490": {
+    "title": "Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992",
+    "category": "ai_models",
+    "score": 22
+  },
+  "5bbc08b41f75745b": {
+    "title": "US Stocks Pare Gains as Nvidia, JPMorgan Shares Push Lower",
+    "category": "ai_models",
+    "score": 13
+  },
+  "7014991fe4cce608": {
+    "title": "AI Agents Nearing Super-Forecaster Accuracy, Says Mauboussin",
+    "category": "ai_models",
+    "score": 30
+  },
+  "5af0141a63e13040": {
+    "title": "AT&T Slips on Q4 Subscriber Numbers; Toll Brothers Falls on Home Demand | Stock Movers",
+    "category": "ai_models",
+    "score": 44
+  },
+  "366cb829c66340fd": {
+    "title": "Polygon\u2019s UK Units Enter Insolvency After Split From Core Group",
+    "category": "ai_models",
+    "score": 9
+  },
+  "4a3a4d1e8d97626f": {
+    "title": "JPMorgan Shares Quickly Fall to Session Low, Leading Banks Down",
+    "category": "ai_models",
+    "score": 12
+  },
+  "12053eaca2641ef9": {
+    "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
+    "category": "ai_models",
+    "score": 23
+  },
+  "ffe7a8a59203146a": {
+    "title": "Dollar Tree Evolves at 40",
+    "category": "ai_models",
+    "score": 46
+  },
+  "988ff349dcdada1f": {
+    "title": "Un magnate en Venezuela quiere convertirse en el petrolero estrella de Trump",
+    "category": "ai_models",
+    "score": 6
+  },
+  "5e1d41d1041bec61": {
+    "title": "Debt Ceiling Seen Jolting US Funding Markets in Coming Year",
+    "category": "ai_models",
+    "score": 25
+  },
+  "7334625b55cf0c1d": {
+    "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports",
+    "category": "ai_models",
+    "score": 22
+  },
+  "c0fbf43c85fb0940": {
+    "title": "Private Markets Gain More Access to 401(k) Retirement Plans",
+    "category": "ai_models",
+    "score": 42
+  },
+  "21683c63054ca4a0": {
+    "title": "Sebastian Marek | The Sweet Performance of Bubblegum Plant",
+    "category": "ai_models",
+    "score": 7
+  },
+  "3c7201042042c42b": {
+    "title": "How To Make Your Design System Documentation AI-Ready",
+    "category": "ai_models",
+    "score": 12
+  },
+  "233d6a0db19c48fa": {
+    "title": "Twitch\u2019s 2026 Recap has arrived\u2014and GTA VI is front and center",
+    "category": "ai_models",
+    "score": 25
   }
 }
