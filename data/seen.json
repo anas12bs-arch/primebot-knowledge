@@ -87672,5 +87672,335 @@
     "title": "PRAND | Love In The Air",
     "category": "ai_models",
     "score": 7
+  },
+  "67c302d91e1e9171": {
+    "title": "Show HN: Mouthfle \u2013 Guess the spelling of AI-pronounced nonsense words",
+    "category": "ai_models",
+    "score": 7
+  },
+  "6b4a5e9aeb866695": {
+    "title": "Wazza OS \u2013 Talk to your agents. Watch them work in real apps (Linux)",
+    "category": "ai_models",
+    "score": 7
+  },
+  "a4924deefbd9b828": {
+    "title": "Show HN: Texo \u2013 Terminal AI-assisted editor and manager for LaTeX resumes",
+    "category": "ai_models",
+    "score": 10
+  },
+  "292bb6045a3bc77a": {
+    "title": "Huawei Ascend 950DT Matches Nvidia GB300 on MiniMax M4, Which Caches KV on SSDs",
+    "category": "ai_models",
+    "score": 8
+  },
+  "9ef6113106a364f1": {
+    "title": "Tell HN: Mux is now unsuitable for most video, no AI training opt-out",
+    "category": "ai_models",
+    "score": 7
+  },
+  "e002f1466b6542b4": {
+    "title": "Span-03: The First Model with Real-Time Vision and Unlimited Memory",
+    "category": "ai_models",
+    "score": 10
+  },
+  "4cacc4eb23e31e84": {
+    "title": "AI slop is the new AI hallucination but then what?",
+    "category": "ai_models",
+    "score": 5
+  },
+  "6be30fa251dd4bd7": {
+    "title": "Show HN: Privacy friendly gaussian splatting for Mac and iPhone",
+    "category": "ai_models",
+    "score": 8
+  },
+  "b2d6305c222b4df8": {
+    "title": "99.84% browser agent accuracy on WebVoyager (highest to date)",
+    "category": "ai_models",
+    "score": 7
+  },
+  "b02bb0ef50b228de": {
+    "title": "Show HN: Automation, chat, code and now design in Pine",
+    "category": "ai_models",
+    "score": 5
+  },
+  "93198c5b57095e89": {
+    "title": "CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement",
+    "category": "ai_models",
+    "score": 37
+  },
+  "2b47a370f955884e": {
+    "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+    "category": "ai_models",
+    "score": 47
+  },
+  "93a2777097c158d2": {
+    "title": "Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks",
+    "category": "ai_models",
+    "score": 50
+  },
+  "e9239ab028b4a4ec": {
+    "title": "PGR-CEUS: Phase-Grounded Reasoning for Contrast-Enhanced Ultrasound Video Diagnosis",
+    "category": "ai_models",
+    "score": 41
+  },
+  "5f66d90edd28f517": {
+    "title": "How Few Labels Suffice for Prompt Alignment? An SNR Analysis with Legal Domain Validation",
+    "category": "ai_models",
+    "score": 44
+  },
+  "a7583e3d91f57bf7": {
+    "title": "Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting",
+    "category": "ai_models",
+    "score": 51
+  },
+  "550c881e7b2893d0": {
+    "title": "FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration",
+    "category": "ai_models",
+    "score": 37
+  },
+  "7bc2c0760bdcf022": {
+    "title": "From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs",
+    "category": "ai_models",
+    "score": 48
+  },
+  "2cf030fb418f7c9c": {
+    "title": "ROI-First Progressive Packetization and Transmission for Learned Image Codecs over Erasure Channels",
+    "category": "ai_models",
+    "score": 38
+  },
+  "2a109ea27240c93e": {
+    "title": "Longitudinal Structural MRI in Alzheimer's Disease: Bridging Measurement, Progression Modeling, and Prediction",
+    "category": "ai_models",
+    "score": 44
+  },
+  "64dda95256593868": {
+    "title": "Past the Plateau: Offline Optimization of Already-Strong Prompts",
+    "category": "ai_models",
+    "score": 51
+  },
+  "e07d6d0245b93fce": {
+    "title": "Learning to Select Nodes in Branch-and-Bound via Tree-Aware Contrastive Learning",
+    "category": "ai_models",
+    "score": 36
+  },
+  "e94da13cc69bac01": {
+    "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+    "category": "ai_models",
+    "score": 38
+  },
+  "012ba649c40645d0": {
+    "title": "Learning What to Measure: Cost-Aware RL-Guided Readout Selection for Hybrid Quantum Neural Networks",
+    "category": "ai_models",
+    "score": 44
+  },
+  "cd733038ef727126": {
+    "title": "Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds",
+    "category": "ai_models",
+    "score": 54
+  },
+  "c25aceb169b3fde4": {
+    "title": "TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification",
+    "category": "ai_models",
+    "score": 46
+  },
+  "cbdf389a5ed34e37": {
+    "title": "OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents",
+    "category": "ai_models",
+    "score": 48
+  },
+  "40b78501cb019d0f": {
+    "title": "Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "af83e98768954112": {
+    "title": "Sparse Scene Encoding with Foveated View Set Transformers",
+    "category": "ai_models",
+    "score": 52
+  },
+  "ab7d4fb7194f8fd9": {
+    "title": "Equip, Don't Replace: Query-Time Memory Organisation with Retrieval as a Tool",
+    "category": "ai_models",
+    "score": 45
+  },
+  "6e490450b0d95b6d": {
+    "title": "ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders",
+    "category": "ai_models",
+    "score": 48
+  },
+  "06bfce4347bfa644": {
+    "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+    "category": "ai_models",
+    "score": 51
+  },
+  "47b1afa9fe3da6b5": {
+    "title": "Generalizable Physics Simulation through Compositional Energy Minimization",
+    "category": "ai_models",
+    "score": 55
+  },
+  "96b47251a108a147": {
+    "title": "Linear Contextual Bandits with Quasi-Optimism",
+    "category": "ai_models",
+    "score": 40
+  },
+  "04f7fb3a19efa1af": {
+    "title": "Tag Entropy: A Structure-Agnostic Curriculum Learning Framework for Graph Neural Networks",
+    "category": "ai_models",
+    "score": 52
+  },
+  "c56145292608c7f6": {
+    "title": "I\u2019m Done Investing in AI That Just Steals Software Budget. Show Me Deals 2x Bigger Than the Pre-AI Incumbents\u2019",
+    "category": "ai_models",
+    "score": 25
+  },
+  "592a9893f71fb2c4": {
+    "title": "Email won\u2019t tell you when it breaks. But your missed targets will.",
+    "category": "ai_models",
+    "score": 11
+  },
+  "41b8b6f6512d267f": {
+    "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
+    "category": "ai_models",
+    "score": 15
+  },
+  "913d3da9ba8ae099": {
+    "title": "AI agent integrations: How to connect, sync, and monitor",
+    "category": "ai_models",
+    "score": 26
+  },
+  "f4bbeef1469b43de": {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "category": "ai_models",
+    "score": 15
+  },
+  "25e08989eeb469a0": {
+    "title": "Nvidia\u2019s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "category": "ai_models",
+    "score": 14
+  },
+  "99aa42efd920fcb4": {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "category": "ai_models",
+    "score": 12
+  },
+  "d50f8b6684666cd6": {
+    "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade",
+    "category": "ai_models",
+    "score": 14
+  },
+  "43de44acb6ec65ba": {
+    "title": "RBA Holds Cash Rate at 18-Year High of 4.85%",
+    "category": "ai_models",
+    "score": 42
+  },
+  "cfc9a11f1362ebc7": {
+    "title": "Australia's Economy Weakens as RBA Battles Inflation",
+    "category": "ai_models",
+    "score": 42
+  },
+  "9554143944351719": {
+    "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+    "category": "ai_models",
+    "score": 29
+  },
+  "30dac2721f99f381": {
+    "title": "Hong Kong Adds New Liquidity Tool to Aid Yuan\u2019s Offshore Appeal",
+    "category": "ai_models",
+    "score": 18
+  },
+  "9cb2f20a5d9b6b15": {
+    "title": "Cholamandalam Is Said to Plan $540 Million Share Sale Next Week",
+    "category": "ai_models",
+    "score": 23
+  },
+  "ddad81dac83ec497": {
+    "title": "Japan 30-Year Bond Sale Draws Firm Demand as Markets Stabilize",
+    "category": "ai_models",
+    "score": 19
+  },
+  "7cdd5c35cc74b3f3": {
+    "title": "Latest Oil Market News and Analysis for Dec. 8",
+    "category": "ai_models",
+    "score": 17
+  },
+  "422212a45bb2c02e": {
+    "title": "China Copper Imports Jumped in November as Arbitrage Window Open",
+    "category": "ai_models",
+    "score": 28
+  },
+  "4f5f52741f49dfb7": {
+    "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
+    "category": "ai_models",
+    "score": 24
+  },
+  "4fdee63a72e40f64": {
+    "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
+    "category": "ai_models",
+    "score": 18
+  },
+  "7456bba90f8a16cb": {
+    "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
+    "category": "ai_models",
+    "score": 24
+  },
+  "87734a58d2af4ac1": {
+    "title": "Gold Steadies as Focus Turns to Federal Reserve\u2019s Rate-Hike Path",
+    "category": "ai_models",
+    "score": 17
+  },
+  "acc07970531db550": {
+    "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+    "category": "ai_models",
+    "score": 20
+  },
+  "ada7a6422bc0389d": {
+    "title": "China\u2019s Cheap Money Draws Iron Ore Giant to Panda Bond Market",
+    "category": "ai_models",
+    "score": 19
+  },
+  "c5ad57f09c83a923": {
+    "title": "TPG, Canada Pension Fund Buy ParetoHealth in $6.5 Billion Deal",
+    "category": "ai_models",
+    "score": 17
+  },
+  "0f9c4a178be09786": {
+    "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
+    "category": "ai_models",
+    "score": 25
+  },
+  "d378345dcd8158f2": {
+    "title": "Japan\u2019s Revised Data Show Deeper Contraction on Weaker Exports",
+    "category": "ai_models",
+    "score": 22
+  },
+  "bf1f1f5b76c5f4ff": {
+    "title": "China Repeats Vow to Support Stocks, Real Estate",
+    "category": "ai_models",
+    "score": 19
+  },
+  "dd5dd1e562104396": {
+    "title": "Yuan Borrowing Booms Even as Foreign Demand Wanes, BIS Says",
+    "category": "ai_models",
+    "score": 30
+  },
+  "4c096a64d434b35c": {
+    "title": "Top 50 Most Subscribed YouTube Channels Worldwide \u2022 Week Of 12/06/2026",
+    "category": "ai_models",
+    "score": 36
+  },
+  "7e3766b770a99399": {
+    "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 12/06/2026",
+    "category": "ai_models",
+    "score": 30
+  },
+  "d3e94b23c81822e0": {
+    "title": "YouTube wants people to stop uploading AI music slop\u2014but it won\u2019t ban generated tracks",
+    "category": "ai_models",
+    "score": 33
+  },
+  "ddcb59bcb0964a11": {
+    "title": "Despite resistance from broadcasters and regulators, YouTube dominates Europe\u2019s biggest markets",
+    "category": "ai_models",
+    "score": 43
   }
 }
