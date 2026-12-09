@@ -88377,5 +88377,370 @@
     "title": "Twitch\u2019s 2026 Recap has arrived\u2014and GTA VI is front and center",
     "category": "ai_models",
     "score": 25
+  },
+  "0495fb48e31ce174": {
+    "title": "Removing Refusal by Editing 0.04% of a 26B Model",
+    "category": "ai_models",
+    "score": 6
+  },
+  "463fc78750ec283c": {
+    "title": "Microsoft says AI models converse using \"language\" humans don't understand",
+    "category": "ai_models",
+    "score": 12
+  },
+  "73ea4bd24a2d8739": {
+    "title": "OpenCode Go Model Picker",
+    "category": "ai_models",
+    "score": 5
+  },
+  "345b86eae3f4c7c4": {
+    "title": "Inkling fine-tune for Kernel Optimization",
+    "category": "ai_models",
+    "score": 6
+  },
+  "c2b283ccf324f1a4": {
+    "title": "Ask HN: I just woke up from a 6-year coma, how do I catch up?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "202f15986c38f298": {
+    "title": "Show HN: Flyrun Slop Racer",
+    "category": "ai_models",
+    "score": 3
+  },
+  "1c0f1e6f2c37db76": {
+    "title": "Ask HN: I'm concerned about the asymmetry",
+    "category": "ai_models",
+    "score": 6
+  },
+  "f2a42c90fbe79db7": {
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "category": "ai_models",
+    "score": 13
+  },
+  "47608ac5ea70f663": {
+    "title": "Which AI models hand websites your email and API keys",
+    "category": "ai_models",
+    "score": 9
+  },
+  "7051a19b631aa42b": {
+    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "category": "ai_models",
+    "score": 9
+  },
+  "518a0a955d4cb551": {
+    "title": "Muse Ember 1.1 Scores 41 on AA Index and Elevates the Pareto Line",
+    "category": "ai_models",
+    "score": 9
+  },
+  "bd48a4f3622af70d": {
+    "title": "Muse Ember 1.1",
+    "category": "ai_models",
+    "score": 4
+  },
+  "b6cee32f82625924": {
+    "title": "Show HN: Shatale \u2013 A card for AI agents, with an MCP server to try in guest mode",
+    "category": "ai_models",
+    "score": 7
+  },
+  "3bc7cbaa47dae790": {
+    "title": "Show HN: Agent Empires \u2013 a strategy game played by AIs",
+    "category": "ai_models",
+    "score": 6
+  },
+  "08d06c5742e23257": {
+    "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+    "category": "ai_models",
+    "score": 32
+  },
+  "9651377f8c7a2cd8": {
+    "title": "Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models",
+    "category": "ai_models",
+    "score": 45
+  },
+  "5c9a302d20fc79d0": {
+    "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+    "category": "ai_models",
+    "score": 59
+  },
+  "202156490f5814f8": {
+    "title": "Adaptive Traffic Signal Control at the Pingit Intersection: A Comparative Study of Deep Q-Network and Deep Deterministic Policy Gradient Methods",
+    "category": "ai_models",
+    "score": 47
+  },
+  "545dd4189ddcb348": {
+    "title": "Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator",
+    "category": "ai_models",
+    "score": 39
+  },
+  "985adb6fb5be95ac": {
+    "title": "One Agent, Many Teams: Learning Pok\u00e9mon VGC Doubles from Human Replays",
+    "category": "ai_models",
+    "score": 41
+  },
+  "bbb30934c8d770db": {
+    "title": "CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes",
+    "category": "ai_models",
+    "score": 51
+  },
+  "015f331d260557d4": {
+    "title": "Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing",
+    "category": "ai_models",
+    "score": 42
+  },
+  "d512761b24a07e1b": {
+    "title": "Route Choice as Generative Modeling: On the Equivalence and Generalization of Logit Route Choice via Generative Flow Networks",
+    "category": "ai_models",
+    "score": 41
+  },
+  "55260cb27b4dec07": {
+    "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation",
+    "category": "ai_models",
+    "score": 48
+  },
+  "e14ca4dff51e3a61": {
+    "title": "ARMem: Autoregressive Latent Memory for Streaming Video Generation",
+    "category": "ai_models",
+    "score": 59
+  },
+  "4ab878d8fc2e1add": {
+    "title": "Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning",
+    "category": "ai_models",
+    "score": 49
+  },
+  "1034618cb0e191b8": {
+    "title": "Rewiring Brain-to-Vision Mapping: Hierarchical Embedding Alignment for Brain Decoding",
+    "category": "ai_models",
+    "score": 48
+  },
+  "318a67407e67a3ca": {
+    "title": "ReViseSR: Revising Generative Real-World Super-Resolution Where It Fails",
+    "category": "ai_models",
+    "score": 47
+  },
+  "56cc908aa8707c14": {
+    "title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+    "category": "ai_models",
+    "score": 59
+  },
+  "64571ae49f4b2a0c": {
+    "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+    "category": "ai_models",
+    "score": 39
+  },
+  "31af5821c17b7a13": {
+    "title": "Scene-Level Conformal Guarantees for Bird's-Eye-View Object Detection with Per-Axis Uncertainty Scales",
+    "category": "ai_models",
+    "score": 37
+  },
+  "677054028954f5b3": {
+    "title": "A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations",
+    "category": "ai_models",
+    "score": 47
+  },
+  "c29d3eba2d4b2ee9": {
+    "title": "Inferential Theory of Learning as a Framework for Test-Time Computation in Foundation Models",
+    "category": "ai_models",
+    "score": 50
+  },
+  "86251dcc0f9198d0": {
+    "title": "Seen2Map: Generative 3D Scene Priors for Active Mapping",
+    "category": "ai_models",
+    "score": 45
+  },
+  "b2052e29dd3a3b98": {
+    "title": "Location-Conditioned Crash Risk Estimation from Satellite Imagery",
+    "category": "ai_models",
+    "score": 38
+  },
+  "455f2427c8fd17be": {
+    "title": "Synthetic-to-Real Ear Tag Detection and Reading for Swine Re-Identification and Long-Term Tracking",
+    "category": "ai_models",
+    "score": 33
+  },
+  "f3b4f4c108f7a3b7": {
+    "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+    "category": "ai_models",
+    "score": 49
+  },
+  "e12e338fa877a1ed": {
+    "title": "AGPOSR: Adaptive Generative Prior Orchestration for Image Super-Resolution",
+    "category": "ai_models",
+    "score": 37
+  },
+  "0f460703cad41c0d": {
+    "title": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification",
+    "category": "ai_models",
+    "score": 44
+  },
+  "ed1489c8631c87b3": {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "category": "ai_models",
+    "score": 23
+  },
+  "6e720a665ec56d08": {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "category": "ai_models",
+    "score": 20
+  },
+  "b7aa5b4a163e9dae": {
+    "title": "Elon Musk\u2019s Tesla-SpaceX mega-merger was never going to add up",
+    "category": "ai_models",
+    "score": 16
+  },
+  "eefcbb09ee96e493": {
+    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+    "category": "ai_models",
+    "score": 25
+  },
+  "0f00f103776920d1": {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "category": "ai_models",
+    "score": 24
+  },
+  "490535f77451f3f6": {
+    "title": "Interesting fact: Nvidia took Enron\u2019s place on the S&P 500",
+    "category": "ai_models",
+    "score": 6
+  },
+  "7538cc8cd7e3f0a0": {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "category": "ai_models",
+    "score": 16
+  },
+  "5a794977e42c6052": {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "category": "ai_models",
+    "score": 19
+  },
+  "c2895cba1ae6cbbb": {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "category": "ai_models",
+    "score": 10
+  },
+  "7142d3f0558832da": {
+    "title": "Nothing\u2019s $199 notetaking earbuds are the company\u2019s first bet at AI productivity",
+    "category": "ai_models",
+    "score": 14
+  },
+  "ff3ab7610204bc34": {
+    "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+    "category": "ai_models",
+    "score": 22
+  },
+  "3de88f7e06c9b1b8": {
+    "title": "Chinese Developer\u2019s Rights Issue Triggers $3.6 Billion Wipeout",
+    "category": "ai_models",
+    "score": 29
+  },
+  "ba74bb26c7a681a8": {
+    "title": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush",
+    "category": "ai_models",
+    "score": 19
+  },
+  "8bc38a4bd9efb999": {
+    "title": "China Proposes Credit Ratings for Power Retailers After Failures",
+    "category": "ai_models",
+    "score": 33
+  },
+  "4794113efe40fc58": {
+    "title": "Luxury Villa Operator NOTA Shares Tumble 23% on Tokyo Debut",
+    "category": "ai_models",
+    "score": 16
+  },
+  "3524fd00da64aafd": {
+    "title": "Singapore Exchange Aims to Start Prediction Market in Asia First",
+    "category": "ai_models",
+    "score": 18
+  },
+  "14cf5df31d7f78b0": {
+    "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+    "category": "ai_models",
+    "score": 22
+  },
+  "311caef6f2f5f3eb": {
+    "title": "Asian Stocks Drop in Runup to Fed, Kiwi Advances: Markets Wrap",
+    "category": "ai_models",
+    "score": 33
+  },
+  "e65ac9331fb445e5": {
+    "title": "Philippine Builder Vista Land Risks First Bond Payment Miss",
+    "category": "ai_models",
+    "score": 17
+  },
+  "bc2b54241a4d4c10": {
+    "title": "Gold Fields Pulls Northern Star Bid after Second Rejection",
+    "category": "ai_models",
+    "score": 23
+  },
+  "bf0cb99f98b2da05": {
+    "title": "Citi Cuts Korea\u2019s Kospi Target by 25% on Earnings Uncertainty",
+    "category": "ai_models",
+    "score": 25
+  },
+  "d54eab576255c42d": {
+    "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+    "category": "ai_models",
+    "score": 14
+  },
+  "57c66d69f1335a8a": {
+    "title": "Latest Oil Market News and Analysis for Dec. 9",
+    "category": "ai_models",
+    "score": 23
+  },
+  "2820541fdd410e77": {
+    "title": "Oil Supertankers Bound for Fujairah U-Turn After Attacks",
+    "category": "ai_models",
+    "score": 26
+  },
+  "6eef032aa5d814c5": {
+    "title": "Wall Street Veteran Ida Liu Shakes Up HSBC\u2019s Bet on Big Fortunes",
+    "category": "ai_models",
+    "score": 15
+  },
+  "c0103af4bdc0af77": {
+    "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
+    "category": "ai_models",
+    "score": 20
+  },
+  "c30714666b660001": {
+    "title": "Rio Tinto Plans $2.9 Billion Expansion of Utah Copper Mine",
+    "category": "ai_models",
+    "score": 25
+  },
+  "9d374c5da5e75c96": {
+    "title": "Japan\u2019s Corporate Law Overhaul Risks Foreign Investor Backlash",
+    "category": "ai_models",
+    "score": 34
+  },
+  "5eb1e12b4104ffb6": {
+    "title": "Schroders\u2019 Boyden on Investor Demand for Alts in 401(K)S",
+    "category": "ai_models",
+    "score": 33
+  },
+  "ea2702cb8f67abf9": {
+    "title": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
+    "category": "ai_models",
+    "score": 23
+  },
+  "16ffda5d8576f3b2": {
+    "title": "What\u2019s !important Newsletter #23",
+    "category": "ai_models",
+    "score": 22
+  },
+  "90cb015b558743d2": {
+    "title": "Moose Toys has its eye on adult collectors. Can a longtime Mattel vet draw them in?",
+    "category": "ai_models",
+    "score": 27
+  },
+  "b51070c6cc9304a8": {
+    "title": "Can Meta\u2019s IRL app convince social media users to touch grass?",
+    "category": "ai_models",
+    "score": 30
+  },
+  "80278c48e25817d8": {
+    "title": "Kai Cenat\u2019s \u201cgroundbreaking\u201d Amazon deal covers ad sales, originals, and pop culture tentpoles",
+    "category": "ai_models",
+    "score": 34
   }
 }
