@@ -88742,5 +88742,330 @@
     "title": "Kai Cenat\u2019s \u201cgroundbreaking\u201d Amazon deal covers ad sales, originals, and pop culture tentpoles",
     "category": "ai_models",
     "score": 34
+  },
+  "d1d3157f955b7a6f": {
+    "title": "Ask HN: Where are all the AI Games?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "db9f3e34b6a28288": {
+    "title": "Bringing a Google quantum computer to MIT's campus",
+    "category": "ai_models",
+    "score": 11
+  },
+  "4c9717fb4e94a661": {
+    "title": "Open-Source Chinese AI Matches Advanced US Models for Cyber Attacks, Says AISI",
+    "category": "ai_models",
+    "score": 15
+  },
+  "de5d140ef745d8cb": {
+    "title": "Ask HN: Am I doing this right (SaaS)?",
+    "category": "ai_models",
+    "score": 5
+  },
+  "5beefb5fb61bd90a": {
+    "title": "Show HN: Brevier \u2013 a reading browser without JavaScript",
+    "category": "ai_models",
+    "score": 7
+  },
+  "767a80a73d54e154": {
+    "title": "Mental Models for Building with AI",
+    "category": "ai_models",
+    "score": 8
+  },
+  "12251556c4c817ae": {
+    "title": "NerfCheck \u2013 Downdetector for AI model nerfs and CLI releases",
+    "category": "ai_models",
+    "score": 10
+  },
+  "8e15161b61c38113": {
+    "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+    "category": "ai_models",
+    "score": 12
+  },
+  "7f6cf35a631d8aa6": {
+    "title": "I added skills to my local Ollama assistant, and made them work on a 4B model",
+    "category": "ai_models",
+    "score": 10
+  },
+  "2cb22a7cf6858230": {
+    "title": "RealWorkDecision: Evaluating AI models' ability in real-world workplace settings",
+    "category": "ai_models",
+    "score": 13
+  },
+  "1355c8eaabc716fa": {
+    "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+    "category": "ai_models",
+    "score": 44
+  },
+  "45bc9ed7f378f7df": {
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "category": "ai_models",
+    "score": 35
+  },
+  "f21f7972b35a9051": {
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "category": "ai_models",
+    "score": 51
+  },
+  "82a68fbf45247c7a": {
+    "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+    "category": "ai_models",
+    "score": 47
+  },
+  "18fdf5af8ce62240": {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "category": "ai_models",
+    "score": 39
+  },
+  "12c964793bfcd047": {
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "category": "ai_models",
+    "score": 48
+  },
+  "8763e3368282e329": {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "category": "ai_models",
+    "score": 50
+  },
+  "b11fa51ba0ba921f": {
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "category": "ai_models",
+    "score": 47
+  },
+  "144fa2006e30ae67": {
+    "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+    "category": "ai_models",
+    "score": 33
+  },
+  "a21ad037fcdcd9db": {
+    "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+    "category": "ai_models",
+    "score": 31
+  },
+  "54fe6956c5e44f4d": {
+    "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+    "category": "ai_models",
+    "score": 46
+  },
+  "074a8332a9850d8b": {
+    "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+    "category": "ai_models",
+    "score": 46
+  },
+  "2df4d23e877f90a4": {
+    "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "8d8f8ccb0ace4502": {
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+    "category": "ai_models",
+    "score": 61
+  },
+  "ffd2c7bda169acdb": {
+    "title": "The $G$--Equivariant Gromov--Wasserstein distance",
+    "category": "ai_models",
+    "score": 28
+  },
+  "68a2ef920d8f6b52": {
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "category": "ai_models",
+    "score": 53
+  },
+  "266957ad6af3a02c": {
+    "title": "Safe Deployment-Time Learning from Untrusted Users",
+    "category": "ai_models",
+    "score": 41
+  },
+  "23eb105dedf4f35e": {
+    "title": "Noise Schedule Tuning for Flow Matching",
+    "category": "ai_models",
+    "score": 32
+  },
+  "48cbe5e4911f17fc": {
+    "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
+    "category": "ai_models",
+    "score": 46
+  },
+  "0d3cd7db43ae0bf8": {
+    "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+    "category": "ai_models",
+    "score": 50
+  },
+  "836c3551d5921c35": {
+    "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+    "category": "ai_models",
+    "score": 53
+  },
+  "098a6749fb037c01": {
+    "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+    "category": "ai_models",
+    "score": 42
+  },
+  "9897a9a990211e10": {
+    "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+    "category": "ai_models",
+    "score": 41
+  },
+  "e1718e4113126319": {
+    "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "category": "ai_models",
+    "score": 36
+  },
+  "9aaf86917077b300": {
+    "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+    "category": "ai_models",
+    "score": 45
+  },
+  "8e6b1c07d0ac437b": {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "category": "ai_models",
+    "score": 20
+  },
+  "26d5baaf116852c0": {
+    "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+    "category": "ai_models",
+    "score": 23
+  },
+  "025c6f6d3d00dc8a": {
+    "title": "The Farmer\u2019s Dog doubles down on sports marketing with WNBA\u2019s A\u2019ja Wilson",
+    "category": "ai_models",
+    "score": 21
+  },
+  "1d6d97387a99dea4": {
+    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+    "category": "ai_models",
+    "score": 20
+  },
+  "6a18944593d38a7e": {
+    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+    "category": "ai_models",
+    "score": 7
+  },
+  "2711fa10022c73a4": {
+    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else\u2019s, too",
+    "category": "ai_models",
+    "score": 15
+  },
+  "3f211fa93f58155b": {
+    "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing",
+    "category": "ai_models",
+    "score": 26
+  },
+  "6908649926cded24": {
+    "title": "Chewy Up on Guidance; Lululemon Lower on 'Reset Year' Warning | Stock Movers",
+    "category": "ai_models",
+    "score": 42
+  },
+  "10398434515aadb3": {
+    "title": "Citadel Securities Warns Credit \u2018Regime Shift\u2019 to Widen Spreads",
+    "category": "ai_models",
+    "score": 37
+  },
+  "f81feae13acf2017": {
+    "title": "Global Watchdogs Make Fresh Bid to Scrutinize AI Insurance Risks",
+    "category": "ai_models",
+    "score": 13
+  },
+  "3bc27b694efa56b5": {
+    "title": "Nasdaq Takes Stock of a Blockbuster Year for IPOs",
+    "category": "ai_models",
+    "score": 34
+  },
+  "9ae340e7ffc4ec7b": {
+    "title": "Konecta, Lenders Discuss \u20ac130 Million New Money to Stay Afloat",
+    "category": "ai_models",
+    "score": 14
+  },
+  "3949471137df2424": {
+    "title": "Extended Market Hours Mean Opportunity for Nasdaq",
+    "category": "ai_models",
+    "score": 41
+  },
+  "354e3d4a656e57f2": {
+    "title": "Defense Policy Bill Cuts Warren-Proposed Shares Buyback Limit",
+    "category": "ai_models",
+    "score": 15
+  },
+  "17756f786cc98124": {
+    "title": "UK Presses JCB on Report Diggers Shipped to Russia for War Use",
+    "category": "ai_models",
+    "score": 18
+  },
+  "b5952a072934b288": {
+    "title": "Stocks Climb in Toronto After \u2018Dovish Hike\u2019 From Bank of Canada",
+    "category": "ai_models",
+    "score": 13
+  },
+  "1766e27f54889748": {
+    "title": "US Existing Home Sales Fall to Lowest Since 2010",
+    "category": "ai_models",
+    "score": 22
+  },
+  "6dfeb9d7c3904a19": {
+    "title": "Treasuries Gain as Traders Eye AI Risks Before Fed Decision",
+    "category": "ai_models",
+    "score": 24
+  },
+  "86a89597bde51dac": {
+    "title": "Women's Sports Hit a Pitch, Not a Fever Pitch: Lavielle",
+    "category": "ai_models",
+    "score": 21
+  },
+  "7a126a066121c8ec": {
+    "title": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
+    "category": "ai_models",
+    "score": 27
+  },
+  "4ad9918f466acf75": {
+    "title": "Wheat Falls to Nine-Month Low as Dollar Strength Hurts Demand",
+    "category": "ai_models",
+    "score": 22
+  },
+  "b11e0ff2bce693a8": {
+    "title": "EU Set to Keep Brazilian Poultry Import Ban After Vote Fails",
+    "category": "ai_models",
+    "score": 30
+  },
+  "403211c9ae120917": {
+    "title": "Denmark\u2019s Creative Bond Strategy Set to Save $490 Million a Year",
+    "category": "ai_models",
+    "score": 23
+  },
+  "fbb08e59d5d44ed6": {
+    "title": "Banks Sweeten Terms on $6.25 Billion of Debt to Fund ADT Buyout",
+    "category": "ai_models",
+    "score": 14
+  },
+  "0b3c7509e12f4cc4": {
+    "title": "Fed Hikes Are All About Credibility, Says Citi\u2019s Clark",
+    "category": "ai_models",
+    "score": 26
+  },
+  "1f6a6afd449e69e1": {
+    "title": "7 CSS Features I Use For Writing Concise Code",
+    "category": "ai_models",
+    "score": 21
+  },
+  "c36f55d8cbe744d0": {
+    "title": "Nexus Studios | Arsenal State of Mind",
+    "category": "ai_models",
+    "score": 11
+  },
+  "cb6d56bee4e31eda": {
+    "title": "*UNSUNG HEROES* Zelig Sound: only the work matters",
+    "category": "ai_models",
+    "score": 17
+  },
+  "9d9f549a4f8e415b": {
+    "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+    "category": "ai_models",
+    "score": 20
+  },
+  "ded3d4e3a33ee17f": {
+    "title": "YouTube\u2019s CEO says creators should qualify for the same tax breaks film & TV production studios get. There\u2019s just one problem\u2026",
+    "category": "ai_models",
+    "score": 36
   }
 }
