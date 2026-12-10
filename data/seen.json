@@ -89067,5 +89067,435 @@
     "title": "YouTube\u2019s CEO says creators should qualify for the same tax breaks film & TV production studios get. There\u2019s just one problem\u2026",
     "category": "ai_models",
     "score": 36
+  },
+  "75076cdfc78305f5": {
+    "title": "Bipartisan duo wants to trace local AI model use",
+    "category": "ai_models",
+    "score": 7
+  },
+  "3c022d38f09fc83d": {
+    "title": "Who owns my AI data",
+    "category": "ai_models",
+    "score": 3
+  },
+  "8f147ba9fed4a2f6": {
+    "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+    "category": "ai_models",
+    "score": 11
+  },
+  "4c75b82226e7c5bf": {
+    "title": "Bipartisan duo wants to trace AI model use",
+    "category": "ai_models",
+    "score": 6
+  },
+  "72557999d078a5d9": {
+    "title": "Show HN: A 2.4M lipsync model that runs in the browser",
+    "category": "ai_models",
+    "score": 5
+  },
+  "e988075881f7b44a": {
+    "title": "How to cut AI agent costs without switching models",
+    "category": "ai_models",
+    "score": 10
+  },
+  "24a8381377628b85": {
+    "title": "Trace Act Brings KYC Requirements for Open-Weight Models",
+    "category": "ai_models",
+    "score": 12
+  },
+  "45a57fb55ed44707": {
+    "title": "Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026",
+    "category": "ai_models",
+    "score": 12
+  },
+  "2c9c8bed13f26fb4": {
+    "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+    "category": "ai_models",
+    "score": 11
+  },
+  "c05bf82f363d6526": {
+    "title": "Model Routing Alone Won't Fix AI Margins",
+    "category": "ai_models",
+    "score": 8
+  },
+  "4c734829f4eb6520": {
+    "title": "Can we solve coding on local hardware yet with the correct harness and model?",
+    "category": "ai_models",
+    "score": 10
+  },
+  "e3155b1bc9b3f624": {
+    "title": "Show HN: Extry, independent newsletters, blogs and webcomics sorted by topic",
+    "category": "ai_models",
+    "score": 4
+  },
+  "d1cf4a1084ca45fb": {
+    "title": "Ask HN: How would you handle bimodal token spend in a small org?",
+    "category": "ai_models",
+    "score": 8
+  },
+  "9ba4226bb2c19443": {
+    "title": "Handling captcha turnstiles with browser automation for agents",
+    "category": "ai_models",
+    "score": 9
+  },
+  "b1e8d20527e7bf63": {
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "category": "ai_models",
+    "score": 44
+  },
+  "c4cc22c617877ef3": {
+    "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "category": "ai_models",
+    "score": 46
+  },
+  "67b1d0ba700eeb5c": {
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "category": "ai_models",
+    "score": 48
+  },
+  "0291ed29c58ea13d": {
+    "title": "On the science of autonomous research and discovery I",
+    "category": "ai_models",
+    "score": 42
+  },
+  "ac3110168ef4ca46": {
+    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "category": "ai_models",
+    "score": 38
+  },
+  "e10ce6c5536a134c": {
+    "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+    "category": "ai_models",
+    "score": 51
+  },
+  "5d6be20a296e8ca1": {
+    "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+    "category": "ai_models",
+    "score": 41
+  },
+  "01b38ac7a1f0baf3": {
+    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+    "category": "ai_models",
+    "score": 57
+  },
+  "55fcef5673ca8ccd": {
+    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+    "category": "ai_models",
+    "score": 53
+  },
+  "a9304469ed895a70": {
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "category": "ai_models",
+    "score": 62
+  },
+  "e36a6f5ac6bb0b52": {
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "category": "ai_models",
+    "score": 55
+  },
+  "eedb0040096f6679": {
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "category": "ai_models",
+    "score": 40
+  },
+  "dd76c36ab72873a5": {
+    "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+    "category": "ai_models",
+    "score": 44
+  },
+  "92b64af378342b85": {
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "category": "ai_models",
+    "score": 35
+  },
+  "dafcc771a1edd8af": {
+    "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+    "category": "ai_models",
+    "score": 41
+  },
+  "0582b5f072fe3239": {
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+    "category": "ai_models",
+    "score": 47
+  },
+  "7b281c529a32239d": {
+    "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+    "category": "ai_models",
+    "score": 53
+  },
+  "f44e47f42574d797": {
+    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+    "category": "ai_models",
+    "score": 39
+  },
+  "f18c84ad69fddad0": {
+    "title": "Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization",
+    "category": "ai_models",
+    "score": 47
+  },
+  "2b04ac96d9a239dc": {
+    "title": "Can Language Models Learn from Failures Alone at Test Time?",
+    "category": "ai_models",
+    "score": 46
+  },
+  "6a3d482c6ac9a2cb": {
+    "title": "$\u03c0^2$-Flow: Analyzing and Improving $\u03c0$-Flow",
+    "category": "ai_models",
+    "score": 38
+  },
+  "d1d47fa39ab2bd63": {
+    "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+    "category": "ai_models",
+    "score": 54
+  },
+  "afd6c928be52094b": {
+    "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+    "category": "ai_models",
+    "score": 51
+  },
+  "f7dada5697f60f59": {
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "category": "ai_models",
+    "score": 48
+  },
+  "429add0939524280": {
+    "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+    "category": "ai_models",
+    "score": 34
+  },
+  "9aaa3714ce73d712": {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "category": "ai_models",
+    "score": 24
+  },
+  "d07834eb3d561c92": {
+    "title": "How much water and electricity does AI use?",
+    "category": "ai_models",
+    "score": 19
+  },
+  "6e1eb1b908091804": {
+    "title": "HubSpot Charges $10 a Meeting. Ours Cost $514. And 10K Took 1,600 Hours to Build: The Agents #020",
+    "category": "ai_models",
+    "score": 29
+  },
+  "4f2274937324e1fa": {
+    "title": "How Agents Churn Differently Than Humans: They Pick Before Anyone Shops, Leave Without Telling You, and Rarely Come Back",
+    "category": "ai_models",
+    "score": 33
+  },
+  "29ea7528fd3c7b2e": {
+    "title": "Tokens Up 52\u00d7, Spend Up Just 8.4\u00d7: 5 Big Learnings From The Latest OpenRouter AI Report",
+    "category": "ai_models",
+    "score": 43
+  },
+  "9926bd540c78664e": {
+    "title": "How Lowe\u2019s is uniting loyalty, retail media and more to spur growth",
+    "category": "ai_models",
+    "score": 16
+  },
+  "785a62ccb0f087b5": {
+    "title": "Lead generation challenges in the age of AI search",
+    "category": "ai_models",
+    "score": 25
+  },
+  "210608002776918c": {
+    "title": "ChatGPT Ads explained: Targeting, budgeting, and creative",
+    "category": "ai_models",
+    "score": 30
+  },
+  "a0767ad9c94f0229": {
+    "title": "What is an AI workflow builder, and how do you use one?",
+    "category": "ai_models",
+    "score": 25
+  },
+  "964dc9a74fd1065c": {
+    "title": "How to repurpose existing content for AEO",
+    "category": "ai_models",
+    "score": 19
+  },
+  "aca9324069f97c06": {
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "category": "ai_models",
+    "score": 13
+  },
+  "157522e8de9b10b3": {
+    "title": "Nvidia just issued a slew of new warnings about problems with its business",
+    "category": "ai_models",
+    "score": 16
+  },
+  "5bbdcb7ea144f6eb": {
+    "title": "Former product chief at X launches trust infrastructure startup called Foil",
+    "category": "ai_models",
+    "score": 22
+  },
+  "f2944333fc3d4fb9": {
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "category": "ai_models",
+    "score": 22
+  },
+  "f077a696d1648fe9": {
+    "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+    "category": "ai_models",
+    "score": 12
+  },
+  "943c5e21e1fbae6d": {
+    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+    "category": "ai_models",
+    "score": 17
+  },
+  "a4c5559d526e7bc4": {
+    "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+    "category": "ai_models",
+    "score": 21
+  },
+  "0c95bfcf4aa2cada": {
+    "title": "AI\u2019s Jevons paradox may be losing steam",
+    "category": "ai_models",
+    "score": 20
+  },
+  "0d72d815dfe4a531": {
+    "title": "Claude\u2019s new explore page will let you find artifacts created by your colleagues",
+    "category": "ai_models",
+    "score": 11
+  },
+  "e4763cf45753e046": {
+    "title": "As Google launches its AI agent \u2018minis,\u2019 Meta\u2019s Muse comes to Messenger",
+    "category": "ai_models",
+    "score": 18
+  },
+  "a57efec6a1e75b08": {
+    "title": "ChatGPT is once again Apple\u2019s most downloaded free iPhone app in the US",
+    "category": "ai_models",
+    "score": 14
+  },
+  "8c2df18285f95a8d": {
+    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+    "category": "ai_models",
+    "score": 21
+  },
+  "32194aa0a1ed5ec5": {
+    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "category": "ai_models",
+    "score": 30
+  },
+  "3679b525f7654a86": {
+    "title": "India Stock Fund Inflows Sink to Multi-Year Low in November",
+    "category": "ai_models",
+    "score": 25
+  },
+  "acbebe7f822fdb3b": {
+    "title": "Europe\u2019s Faltering Defense Stocks Rally Needs a New Year Spark",
+    "category": "ai_models",
+    "score": 21
+  },
+  "2d1ff323b51c1ca8": {
+    "title": "EBRD Weighs Romania Bet on Energy Storage and AI Infrastructure",
+    "category": "ai_models",
+    "score": 30
+  },
+  "c9c38ec2dbf6f409": {
+    "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+    "category": "ai_models",
+    "score": 28
+  },
+  "117212682f2d8d47": {
+    "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+    "category": "ai_models",
+    "score": 18
+  },
+  "51c3ce120270bcf9": {
+    "title": "Indonesian Tofu Makers Cancel Strike After Soybean Price Pledge",
+    "category": "ai_models",
+    "score": 16
+  },
+  "481d6e6ac6e1b554": {
+    "title": "Billionaire Villar\u2019s Vista Land Faces Default Contagion Risk",
+    "category": "ai_models",
+    "score": 26
+  },
+  "1cb2bd8cc18abb87": {
+    "title": "BOJ Risks Fueling Yen Weakness as Intervention Worries Grow",
+    "category": "ai_models",
+    "score": 19
+  },
+  "981e19a0ea2ffd3c": {
+    "title": "Nvidia Files Delayed 10-Q Report, Cuts Huang\u2019s Salary to $1",
+    "category": "ai_models",
+    "score": 35
+  },
+  "fb086e1e7c35c388": {
+    "title": "Latest Oil Market News and Analysis for Dec. 10",
+    "category": "ai_models",
+    "score": 14
+  },
+  "a66a064c5260c6b6": {
+    "title": "Wheat Jumps Most in a Week on Dip-Buying Ahead of USDA Report",
+    "category": "ai_models",
+    "score": 21
+  },
+  "0b8f488c2f1d7662": {
+    "title": "China Aims for Chip Self-Sufficiency: Goldman's Si Fu",
+    "category": "ai_models",
+    "score": 21
+  },
+  "c569435795fb2475": {
+    "title": "Longer Tokyo Trading May Thin Liquidity, Strategists Say",
+    "category": "ai_models",
+    "score": 29
+  },
+  "9467c28632a39089": {
+    "title": "Hong Kong Follows Fed Rate Hike, Testing Property Rebound",
+    "category": "ai_models",
+    "score": 22
+  },
+  "d0467ccb4737eead": {
+    "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
+    "category": "ai_models",
+    "score": 28
+  },
+  "809f44381c090098": {
+    "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
+    "category": "ai_models",
+    "score": 23
+  },
+  "8af23a755a8599b1": {
+    "title": "Japan 5-Year Bond Sale Sees Tepid Demand Ahead of BOJ Decision",
+    "category": "ai_models",
+    "score": 14
+  },
+  "197644e0df0e24ce": {
+    "title": "Samurai Bond Sales Hit Seven-Year High in Global Funding Race",
+    "category": "ai_models",
+    "score": 24
+  },
+  "ce3bd458401ebead": {
+    "title": "Australian Coal Magnate Latimore Wins Race for Whyalla Plant",
+    "category": "ai_models",
+    "score": 18
+  },
+  "4a7e5ce6ba098889": {
+    "title": "Forecasters Improve India Rupee Outlook to 94 Per Dollar by End-March",
+    "category": "ai_models",
+    "score": 17
+  },
+  "fbc835a064af26c9": {
+    "title": "Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026",
+    "category": "ai_models",
+    "score": 8
+  },
+  "68422d7c89063816": {
+    "title": "Twitch wants Chat to be absolutely epic with Legendary Emotes",
+    "category": "ai_models",
+    "score": 26
+  },
+  "feb385981345d5dd": {
+    "title": "Social media ban updates: Australia moves forward with TikTok fine while U.K. enacts its law",
+    "category": "ai_models",
+    "score": 28
+  },
+  "289bd9debc99cf81": {
+    "title": "As Vevo shuts down, labels are working with YouTube to secure music video distribution",
+    "category": "ai_models",
+    "score": 33
   }
 }
