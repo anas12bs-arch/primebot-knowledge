@@ -89792,5 +89792,315 @@
     "title": "YouTube is doubling down on BookTube with a dedicated destination page",
     "category": "ai_models",
     "score": 25
+  },
+  "3e9d5d7dceceebc1": {
+    "title": "AI models collapse when trained on recursively generated data",
+    "category": "ai_models",
+    "score": 11
+  },
+  "09f075f2dc02749c": {
+    "title": "Atlantic 1.0: Open models from a small Maine lab that search before they guess",
+    "category": "ai_models",
+    "score": 9
+  },
+  "000803b7f2309619": {
+    "title": "MiniMax restricts AI model after unexpected strength in cryptography",
+    "category": "ai_models",
+    "score": 13
+  },
+  "aadd54951392e42a": {
+    "title": "OpenFace \u2013 a permanent archive for open-source AI models",
+    "category": "ai_models",
+    "score": 8
+  },
+  "c93b3395cef5569d": {
+    "title": "Ask HN: Annoying my team with PRs all day",
+    "category": "ai_models",
+    "score": 3
+  },
+  "2e2e6542a58da26e": {
+    "title": "TensorFlow is being put into maintenance mode",
+    "category": "ai_models",
+    "score": 5
+  },
+  "ff5432ff1ab8b4d6": {
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "category": "ai_models",
+    "score": 10
+  },
+  "1d566140d95f90c2": {
+    "title": "Show HN: GoshCoder bring your own agent and get it supervised",
+    "category": "ai_models",
+    "score": 7
+  },
+  "aa6e768dbbc93cb3": {
+    "title": "KYC for Open-Source AI Models: Trace Act in US Congress",
+    "category": "ai_models",
+    "score": 9
+  },
+  "0d1a5204922aaa8d": {
+    "title": "Latent-X3, a frontier AI model for the challenges that stall drug programs",
+    "category": "ai_models",
+    "score": 13
+  },
+  "43c383cab8c5043a": {
+    "title": "Linear Statechart Notation \u2013 state diagrams for the AI era",
+    "category": "ai_models",
+    "score": 6
+  },
+  "8cabe6e3083e0b30": {
+    "title": "A World Model Generator for Enterprise Computer Use",
+    "category": "ai_models",
+    "score": 10
+  },
+  "132158cc24080ea7": {
+    "title": "Real-Time Video Generation on a Single Laptop",
+    "category": "ai_models",
+    "score": 13
+  },
+  "70c9dd4a58bd9010": {
+    "title": "Show HN: Meridian, my personal software factory",
+    "category": "ai_models",
+    "score": 9
+  },
+  "65b5c945ef50aef8": {
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "category": "ai_models",
+    "score": 50
+  },
+  "1589ee3b08c65870": {
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "category": "ai_models",
+    "score": 54
+  },
+  "fa749d1553a09628": {
+    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+    "category": "ai_models",
+    "score": 32
+  },
+  "2095f3b25c0e37cb": {
+    "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+    "category": "ai_models",
+    "score": 62
+  },
+  "f34cfb74e69bce4f": {
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "category": "ai_models",
+    "score": 51
+  },
+  "8fcaa4cff29728e7": {
+    "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+    "category": "ai_models",
+    "score": 48
+  },
+  "31c14ffef4d4e263": {
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "category": "ai_models",
+    "score": 51
+  },
+  "b585ffcd7370935c": {
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "category": "ai_models",
+    "score": 52
+  },
+  "6e2fccf3d2f8e70f": {
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "category": "ai_models",
+    "score": 47
+  },
+  "6665c010f00a3747": {
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "category": "ai_models",
+    "score": 56
+  },
+  "d12975a2dff38f0a": {
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "category": "ai_models",
+    "score": 45
+  },
+  "1cb8889d442473e6": {
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "category": "ai_models",
+    "score": 35
+  },
+  "1809e32554e801c7": {
+    "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+    "category": "ai_models",
+    "score": 49
+  },
+  "6b16973666876ecd": {
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "category": "ai_models",
+    "score": 37
+  },
+  "c490c6f533a65eec": {
+    "title": "A reliable AI-powered Kaplan-Meier estimator",
+    "category": "ai_models",
+    "score": 33
+  },
+  "e73322ae733a8406": {
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "category": "ai_models",
+    "score": 45
+  },
+  "b3cc4e6379409556": {
+    "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+    "category": "ai_models",
+    "score": 54
+  },
+  "a86a921c4a696ee8": {
+    "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+    "category": "ai_models",
+    "score": 48
+  },
+  "f25272d002524a0a": {
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "category": "ai_models",
+    "score": 34
+  },
+  "a1e0077128f781c5": {
+    "title": "Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation",
+    "category": "ai_models",
+    "score": 26
+  },
+  "ed2896cbadf4babd": {
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "category": "ai_models",
+    "score": 42
+  },
+  "2d91ff0bf3477f07": {
+    "title": "Random Splits Overstate Knowledge Tracing",
+    "category": "ai_models",
+    "score": 47
+  },
+  "1c2688e2aa22de69": {
+    "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+    "category": "ai_models",
+    "score": 47
+  },
+  "1fb5573919841ae9": {
+    "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+    "category": "ai_models",
+    "score": 41
+  },
+  "39f9136023fb3e38": {
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "category": "ai_models",
+    "score": 35
+  },
+  "614cdcfa2c6d4773": {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "category": "ai_models",
+    "score": 8
+  },
+  "011107cbb7b9664c": {
+    "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+    "category": "ai_models",
+    "score": 12
+  },
+  "aa45727caddbfbff": {
+    "title": "China\u2019s Solar Power Industry Learns to Live With Supply Glut",
+    "category": "ai_models",
+    "score": 10
+  },
+  "3f49e543ffc12c71": {
+    "title": "Global Bond Rally Loses Steam as Stocks Pare Losses",
+    "category": "ai_models",
+    "score": 18
+  },
+  "89dc5e9643f90a09": {
+    "title": "Nvidia\u2019s $952 Billion Rally Fades as Markets Turn",
+    "category": "ai_models",
+    "score": 11
+  },
+  "50384ad9b0d3166c": {
+    "title": "India IPO Fundraising Hits Record for Third Straight Year",
+    "category": "ai_models",
+    "score": 26
+  },
+  "1d9d48819a6360db": {
+    "title": "AT1 Bond Investors Are Underpricing Risk of Skipped Repayments",
+    "category": "ai_models",
+    "score": 17
+  },
+  "149502f662a41466": {
+    "title": "US Dollar More Likely to Peak in Q1 2027, SocGen\u2019s Juckes Says",
+    "category": "ai_models",
+    "score": 26
+  },
+  "a59624aa086848d6": {
+    "title": "EM Stocks Slump on AI Fears; Currencies Pare Losses",
+    "category": "ai_models",
+    "score": 24
+  },
+  "55c59121bc5d654c": {
+    "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
+    "category": "ai_models",
+    "score": 23
+  },
+  "112759f57d55d655": {
+    "title": "BofA\u2019s Hartnett Staying Risk-Off Until Policymakers Flip to Cuts",
+    "category": "ai_models",
+    "score": 21
+  },
+  "2136f7cb26cceef9": {
+    "title": "Bras\u00edlia em Off",
+    "category": "ai_models",
+    "score": 3
+  },
+  "6dab060616d634b7": {
+    "title": "Why America's Biggest Law Firms Keep Collapsing",
+    "category": "ai_models",
+    "score": 20
+  },
+  "b00bdc99804c0fe0": {
+    "title": "Tech Rout Rolls On as Selling Sweeps Across Assets",
+    "category": "ai_models",
+    "score": 49
+  },
+  "5d15e4d619e0db92": {
+    "title": "US Stock Futures Erase Losses Amid Technical Support, Lower Oil",
+    "category": "ai_models",
+    "score": 21
+  },
+  "3258b7e7fad1cea4": {
+    "title": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
+    "category": "ai_models",
+    "score": 19
+  },
+  "c39a666ae1c29416": {
+    "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
+    "category": "ai_models",
+    "score": 17
+  },
+  "461bc55da179169f": {
+    "title": "Continental Seeks Botswana Bourse Waiver After Below-Target IPO",
+    "category": "ai_models",
+    "score": 15
+  },
+  "8126423968ecebbc": {
+    "title": "European Stocks Fall Most Since March on Mounting Fed, AI Fears",
+    "category": "ai_models",
+    "score": 21
+  },
+  "687d022607c27054": {
+    "title": "Gold Rebounds as Tech Stocks Rout Sends Dollar, Yields Sliding",
+    "category": "ai_models",
+    "score": 22
+  },
+  "8530dd6ba4d9d7f3": {
+    "title": "YouTube is officially rolling out dynamic thumbnails. Their arrival is years in the making.",
+    "category": "ai_models",
+    "score": 30
+  },
+  "ba4c932bb935cd26": {
+    "title": "Canon\u2019s second First Cut contest saw an 83% jump in creator submissions. Here are the 4 winners walking away with $25,000.",
+    "category": "ai_models",
+    "score": 27
+  },
+  "4c87f2a83e183ef1": {
+    "title": "53% of creators say their fans are more engaged during charity events \u2014 just ask Jacksepticeye",
+    "category": "ai_models",
+    "score": 35
   }
 }
