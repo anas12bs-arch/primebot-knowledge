@@ -90102,5 +90102,280 @@
     "title": "53% of creators say their fans are more engaged during charity events \u2014 just ask Jacksepticeye",
     "category": "ai_models",
     "score": 35
+  },
+  "6783c36a6d72c03c": {
+    "title": "Open-weight models are now dominating OpenRouter",
+    "category": "ai_models",
+    "score": 11
+  },
+  "09e210714a0cd22a": {
+    "title": "OpenAI financials show its dependence on new model launches",
+    "category": "ai_models",
+    "score": 8
+  },
+  "4b41faf15a919583": {
+    "title": "No-GPU: Train and serve your own models, pay per token",
+    "category": "ai_models",
+    "score": 8
+  },
+  "a9b248f4433ad4ef": {
+    "title": "Building the FFmpeg for AI-generated media",
+    "category": "ai_models",
+    "score": 10
+  },
+  "cbde062acd31551c": {
+    "title": "Show HN: Plug \u2013 a coordination primitive for AI that adapts to you",
+    "category": "ai_models",
+    "score": 6
+  },
+  "bfb06b990f71ec19": {
+    "title": "Show HN: Local agent memory that learns from agent trajectories, in Rust",
+    "category": "ai_models",
+    "score": 9
+  },
+  "d6046f61b500aad5": {
+    "title": "Frontier models need only one text to unmask its human or AI author",
+    "category": "ai_models",
+    "score": 9
+  },
+  "925037e20f855f4c": {
+    "title": "Show HN: Allhands.fun \u2013 casual games for remote team breaks (no signup)",
+    "category": "ai_models",
+    "score": 8
+  },
+  "52519c432ec4e881": {
+    "title": "Show HN: Sublock: Concept-Pair Activation Steering for Deception Reduction in AI",
+    "category": "ai_models",
+    "score": 9
+  },
+  "c8565d3a612a2495": {
+    "title": "Show HN: Pandra \u2013 Declarative, portable, and reproducible AI agents",
+    "category": "ai_models",
+    "score": 6
+  },
+  "3545971f30911d51": {
+    "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+    "category": "ai_models",
+    "score": 6
+  },
+  "be4db30ac4ee9be4": {
+    "title": "Show HN: I built a better search for used mountain bikes on eBay UK",
+    "category": "ai_models",
+    "score": 7
+  },
+  "3cefc34b08278111": {
+    "title": "Pleione: AI playground for comparing AI models with multi-agent mode",
+    "category": "ai_models",
+    "score": 10
+  },
+  "98ce3f42b9a6ce3e": {
+    "title": "Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?",
+    "category": "ai_models",
+    "score": 6
+  },
+  "dd600d41b23be1b7": {
+    "title": "Show HN: Qeep \u2013 I built an AI framework in Go and spent 75% of it testing",
+    "category": "ai_models",
+    "score": 8
+  },
+  "1462987109d70915": {
+    "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+    "category": "ai_models",
+    "score": 10
+  },
+  "c530ccf1893932c2": {
+    "title": "Introducing GPT\u20116.3 Astra",
+    "category": "ai_models",
+    "score": 5
+  },
+  "e81222d1930030d5": {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "category": "ai_models",
+    "score": 16
+  },
+  "0b9ef90607604266": {
+    "title": "Our AI Agents Closed Our Fiscal Year Books in One Day. It Used to Take Two Months. (And Yes, Humans Were Still in the Loop.)",
+    "category": "ai_models",
+    "score": 30
+  },
+  "c54820352c9d8c0d": {
+    "title": "20VC x SaaStr: Jensen Under Oath, AI Labs vs. Encryption, and Cognition at $78B in Our Growth IC",
+    "category": "ai_models",
+    "score": 20
+  },
+  "039592c355471135": {
+    "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
+    "category": "ai_models",
+    "score": 28
+  },
+  "3f471e3645f0178b": {
+    "title": "Campaign Trail: Dunkin\u2019 brings funky flavor to at-home coffee category",
+    "category": "ai_models",
+    "score": 12
+  },
+  "39464a653bbecb19": {
+    "title": "What is query fan-out? A marketer's guide to how AI search picks sources",
+    "category": "ai_models",
+    "score": 30
+  },
+  "ee7d387337e106a7": {
+    "title": "SMS marketing strategy: From consent to conversion [2026]",
+    "category": "ai_models",
+    "score": 17
+  },
+  "6913132630c2d337": {
+    "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+    "category": "ai_models",
+    "score": 17
+  },
+  "a2eb26cd40fb67a7": {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "category": "ai_models",
+    "score": 19
+  },
+  "b827c50a7456b365": {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "category": "ai_models",
+    "score": 17
+  },
+  "3ba506ed22e3b9ba": {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "category": "ai_models",
+    "score": 21
+  },
+  "e35f5455754c4721": {
+    "title": "Jensen Huang had another bad day in Congress",
+    "category": "ai_models",
+    "score": 9
+  },
+  "5899a592fb2ba8bf": {
+    "title": "China Orders State Firms to Back Property, Push Reforms",
+    "category": "ai_models",
+    "score": 17
+  },
+  "b169b2673b897822": {
+    "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
+    "category": "ai_models",
+    "score": 23
+  },
+  "4d2b9e2ed2c9569f": {
+    "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+    "category": "ai_models",
+    "score": 23
+  },
+  "79bdaeaaac01f766": {
+    "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+    "category": "ai_models",
+    "score": 16
+  },
+  "8cffba9956959608": {
+    "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+    "category": "ai_models",
+    "score": 49
+  },
+  "f7b1d45b94064613": {
+    "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+    "category": "ai_models",
+    "score": 17
+  },
+  "38c12029628351c1": {
+    "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+    "category": "ai_models",
+    "score": 21
+  },
+  "982f5b36a76ad6ba": {
+    "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+    "category": "ai_models",
+    "score": 42
+  },
+  "5d790b469bcb98c0": {
+    "title": "Inside Nike\u2019s Basketball Strategy With Karie Conner",
+    "category": "ai_models",
+    "score": 13
+  },
+  "bbef3620d52ac04c": {
+    "title": "Diameter, Redwood Among Quick Winners of Legoland Trade",
+    "category": "ai_models",
+    "score": 18
+  },
+  "4c874a7ba09a44db": {
+    "title": "Inside Trump\u2019s White House as Covid-19 Took Hold",
+    "category": "ai_models",
+    "score": 34
+  },
+  "1ad03ffb29760457": {
+    "title": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+    "category": "ai_models",
+    "score": 23
+  },
+  "e20ec791c0431b25": {
+    "title": "Airlines Surge, Energy Stocks Slide as Oil Prices Fall",
+    "category": "ai_models",
+    "score": 24
+  },
+  "6eb426a439941bd2": {
+    "title": "Must-Read Coffee Table Books",
+    "category": "ai_models",
+    "score": 12
+  },
+  "ea09b1774c10faee": {
+    "title": "Sahm: Fed Can't Wait for Inflation to Fix Itself",
+    "category": "ai_models",
+    "score": 38
+  },
+  "841d577a3e2a745b": {
+    "title": "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws",
+    "category": "ai_models",
+    "score": 11
+  },
+  "f2c34a92132c74cf": {
+    "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+    "category": "ai_models",
+    "score": 18
+  },
+  "8f0443cb0fddfc7e": {
+    "title": "Derek Henry: Connecting the Physical and Digital Through Design",
+    "category": "ai_models",
+    "score": 11
+  },
+  "f065ab79ad1fe46c": {
+    "title": "Styling <audio> and <video> with CSS",
+    "category": "ai_models",
+    "score": 15
+  },
+  "59995b2ce2532715": {
+    "title": "Chris Nichols on 3D Gaussian splats and more",
+    "category": "ai_models",
+    "score": 14
+  },
+  "d88bd9437df01b36": {
+    "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+    "category": "ai_models",
+    "score": 28
+  },
+  "c17e44b2064f6e2a": {
+    "title": "Have you heard? Ninja\u2019s last stream, YouTube\u2019s new font, and GloZell\u2019s \u2018Christmas Story\u2019",
+    "category": "ai_models",
+    "score": 34
+  },
+  "6859715acee30bb7": {
+    "title": "Sorry, Google: Gen Z is searching for Christmas gifts on TikTok this year",
+    "category": "ai_models",
+    "score": 27
+  },
+  "17e57a49ac5ce310": {
+    "title": "It was another banner Black Friday on TikTok Shop. So why do some sellers lose money?",
+    "category": "ai_models",
+    "score": 30
+  },
+  "89cc6587041bf9fe": {
+    "title": "YouTube Shopping is going global. Here\u2019s how creators can use localized affiliate marketing to capitalize on its growth.",
+    "category": "ai_models",
+    "score": 30
+  },
+  "5fb3a27aa1e54d1e": {
+    "title": "At the 2027 FIFA Women\u2019s World Cup, TikTok will show off its soccer skills",
+    "category": "ai_models",
+    "score": 30
   }
 }
