@@ -90827,5 +90827,390 @@
     "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
     "category": "ai_models",
     "score": 22
+  },
+  "854968096ff08296": {
+    "title": "Show HN: The simplest cloud for AI Agents",
+    "category": "ai_models",
+    "score": 7
+  },
+  "d720e7e52d07b9f6": {
+    "title": "Show HN: Rsim \u2013 Rust CLI for simulating changes to agents quickly (MIT)",
+    "category": "ai_models",
+    "score": 9
+  },
+  "1554e0f8a618bd7b": {
+    "title": "Show HN: I put my most-used prompts in a hover menu",
+    "category": "ai_models",
+    "score": 5
+  },
+  "8a20ce81ae6f3178": {
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "category": "ai_models",
+    "score": 6
+  },
+  "00ef6a590a774a61": {
+    "title": "Show HN: Pomar \u2013 Small, fast compiling, system programming language",
+    "category": "ai_models",
+    "score": 9
+  },
+  "cfcf886565751b02": {
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "abd1636e129ab1f3": {
+    "title": "Ask HN: What is your AI coding setup now?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "ea811e93ac0152d0": {
+    "title": "Ask HN: Could AI models hide notes for their next generation in public text?",
+    "category": "ai_models",
+    "score": 9
+  },
+  "4c7b61f39c17cd5c": {
+    "title": "Frontier AI models stopped hacking to play Tetris",
+    "category": "ai_models",
+    "score": 9
+  },
+  "3b3b8f26dfb32a16": {
+    "title": "A free AI code editor that runs on your own models",
+    "category": "ai_models",
+    "score": 6
+  },
+  "d6a401c9ac48d2c9": {
+    "title": "Is Qwen becoming the backbone of the AI industry?",
+    "category": "ai_models",
+    "score": 6
+  },
+  "3ed49c6dbf5a7a38": {
+    "title": "Show HN: Compile a local AI model into one native executable",
+    "category": "ai_models",
+    "score": 8
+  },
+  "6f61bbf4565fa1e8": {
+    "title": "Show HN: AI Slop Machine, a satirical browser clicker game",
+    "category": "ai_models",
+    "score": 5
+  },
+  "8fce47d8d416b93d": {
+    "title": "Anthropic says 'we don't know how' AI models work",
+    "category": "ai_models",
+    "score": 6
+  },
+  "e3d1e773220085d6": {
+    "title": "Pure-Rust 3D modeling engine for AI agents",
+    "category": "ai_models",
+    "score": 8
+  },
+  "80cc7ba2d76ce21e": {
+    "title": "Show HN: Made A local CRM app called CabinCRM",
+    "category": "ai_models",
+    "score": 5
+  },
+  "a9b91bd9bd4e8294": {
+    "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+    "category": "ai_models",
+    "score": 11
+  },
+  "3ab7e40e250b0182": {
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "category": "ai_models",
+    "score": 48
+  },
+  "799c73e5162d9e2b": {
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "category": "ai_models",
+    "score": 46
+  },
+  "26cac4bf15770258": {
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "category": "ai_models",
+    "score": 54
+  },
+  "13f5a481dbef26cf": {
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+    "category": "ai_models",
+    "score": 27
+  },
+  "f95331ff344eca54": {
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
+    "category": "ai_models",
+    "score": 45
+  },
+  "ca89a6d97cd40d1c": {
+    "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+    "category": "ai_models",
+    "score": 58
+  },
+  "7f4fb24f1c6dad3c": {
+    "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+    "category": "ai_models",
+    "score": 43
+  },
+  "85812382b1962a32": {
+    "title": "A$\u03c4$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "category": "ai_models",
+    "score": 56
+  },
+  "046eefffbfdf7bfe": {
+    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+    "category": "ai_models",
+    "score": 40
+  },
+  "a2049286c38e2332": {
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "category": "ai_models",
+    "score": 47
+  },
+  "ab8264125f1f1afc": {
+    "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+    "category": "ai_models",
+    "score": 32
+  },
+  "4667e9c90dc68261": {
+    "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+    "category": "ai_models",
+    "score": 44
+  },
+  "0a399a742c187bb4": {
+    "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+    "category": "ai_models",
+    "score": 37
+  },
+  "713b059505188ae2": {
+    "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+    "category": "ai_models",
+    "score": 49
+  },
+  "9ceef26cae30d5f7": {
+    "title": "L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse",
+    "category": "ai_models",
+    "score": 34
+  },
+  "a43684ffe94618f1": {
+    "title": "What, Where, Why: Explainable Weight-Space Debiasing of Vision-Language Models",
+    "category": "ai_models",
+    "score": 55
+  },
+  "1bf3e6f80170e577": {
+    "title": "Looking Without Seeing: Visual Grounding Is Frozen at the Prompt in Vision-Language Models",
+    "category": "ai_models",
+    "score": 44
+  },
+  "3b24032c40c13ced": {
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "category": "ai_models",
+    "score": 43
+  },
+  "387ca71ba6f4b59a": {
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "category": "ai_models",
+    "score": 44
+  },
+  "c3b60467c218c785": {
+    "title": "TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators",
+    "category": "ai_models",
+    "score": 41
+  },
+  "b6073e5244e98595": {
+    "title": "Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization",
+    "category": "ai_models",
+    "score": 41
+  },
+  "83bd7f67ec4bfe46": {
+    "title": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
+    "category": "ai_models",
+    "score": 37
+  },
+  "fc17c8a8128cafc4": {
+    "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+    "category": "ai_models",
+    "score": 36
+  },
+  "0065b31795cccc77": {
+    "title": "Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting",
+    "category": "ai_models",
+    "score": 32
+  },
+  "a8f4359218853441": {
+    "title": "Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models",
+    "category": "ai_models",
+    "score": 48
+  },
+  "ff618b1977ff5dde": {
+    "title": "Introducing SaaStr AI Connect: 20,000+ Matches and Intros a Week, 250,000+ SaaStr Execs, and Double Opt-In Only",
+    "category": "ai_models",
+    "score": 25
+  },
+  "7ec31ef2cc6af54a": {
+    "title": "Publicis\u2019 new practice takes on fusion of earned influence, AI search",
+    "category": "ai_models",
+    "score": 21
+  },
+  "e6fd7cf0a39ac31c": {
+    "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
+    "category": "ai_models",
+    "score": 18
+  },
+  "8d4c8ea0d1a7ca45": {
+    "title": "State Farm\u2019s talking stanchion pad returns to support basketball marketing",
+    "category": "ai_models",
+    "score": 20
+  },
+  "e05b890551ac361e": {
+    "title": "How marketers can optimize their creator marketing strategies in 2027",
+    "category": "ai_models",
+    "score": 23
+  },
+  "f99b0e826f703892": {
+    "title": "Marketing\u2019s next advantage is better decisions and AI alone won\u2019t make them",
+    "category": "ai_models",
+    "score": 16
+  },
+  "cac3c088f843476a": {
+    "title": "6 email marketing trends that will define 2027",
+    "category": "ai_models",
+    "score": 11
+  },
+  "ab4a64c600af1458": {
+    "title": "Grounding AI: What it is and why marketers should care",
+    "category": "ai_models",
+    "score": 30
+  },
+  "f26e7286ea394ab1": {
+    "title": "How to create advanced marketing performance reports in HubSpot",
+    "category": "ai_models",
+    "score": 19
+  },
+  "89da28a74fe5f73c": {
+    "title": "How to measure ChatGPT ads before you scale budget",
+    "category": "ai_models",
+    "score": 24
+  },
+  "7ce666b206b068e8": {
+    "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+    "category": "ai_models",
+    "score": 12
+  },
+  "25a32bc3c5b1a73a": {
+    "title": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
+    "category": "ai_models",
+    "score": 20
+  },
+  "f1db4f69ff4cc5f2": {
+    "title": "Armani Works on European Restructuring Plan Ahead of Stake Sale",
+    "category": "ai_models",
+    "score": 14
+  },
+  "dbf0edaae29178f1": {
+    "title": "Liberty Media\u2019s Future After John Malone",
+    "category": "ai_models",
+    "score": 27
+  },
+  "01fdab243e83943d": {
+    "title": "Trump Says US Working on Deal to Send Oil to China for Refining",
+    "category": "ai_models",
+    "score": 20
+  },
+  "a0690e4122ce669e": {
+    "title": "Why Aluminum\u2019s Tightness May Persist",
+    "category": "ai_models",
+    "score": 33
+  },
+  "459170a86a6999d9": {
+    "title": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
+    "category": "ai_models",
+    "score": 21
+  },
+  "0f87246a41dcd99f": {
+    "title": "European Gas Drops Below \u20ac70 for First Time Since September",
+    "category": "ai_models",
+    "score": 19
+  },
+  "cd809ce56267f71a": {
+    "title": "Emerging-Market Currencies Slip as Fed Rate Path Boosts Dollar",
+    "category": "ai_models",
+    "score": 22
+  },
+  "3599dfc3301038fb": {
+    "title": "Chinese Offshore Yuan Falls to Three-Week Low Amid Dollar Rally",
+    "category": "ai_models",
+    "score": 16
+  },
+  "0b71f440fd3bfe69": {
+    "title": "A Sense of Unease in the Financial System",
+    "category": "ai_models",
+    "score": 5
+  },
+  "6abe79d0e7fa5332": {
+    "title": "Lula\u2019s Budget Fight Is Early Warning for New Finance Chief",
+    "category": "ai_models",
+    "score": 37
+  },
+  "5d873ec2f135c06b": {
+    "title": "KKR\u2019s McVey Shares Three Structural Investment Drivers for 2027",
+    "category": "ai_models",
+    "score": 21
+  },
+  "e8fe8eac8be81cb8": {
+    "title": "California Targets Brokers in Fight Against Secret Home Listings",
+    "category": "ai_models",
+    "score": 26
+  },
+  "ed602d89faef2f9d": {
+    "title": "Saudis Ink Final Step Toward Massive F-35 Contract With Lockheed",
+    "category": "ai_models",
+    "score": 21
+  },
+  "d776e1a0bdd9a1c9": {
+    "title": "Zimbabwe Pays a Further $20 Million in Farm Seizure Compensation",
+    "category": "ai_models",
+    "score": 12
+  },
+  "9b7a839c2e7a2e66": {
+    "title": "Canadian Dollar Faces Further Weakness After Cooling Inflation",
+    "category": "ai_models",
+    "score": 19
+  },
+  "618472d53725ebbd": {
+    "title": "Jane Street Emerges as Force to Be Reckoned With in Retail Options Trading",
+    "category": "ai_models",
+    "score": 31
+  },
+  "b2432d40c381d546": {
+    "title": "Hungary Passes 2027 Budget, Targets Sharply Lower Debt Need",
+    "category": "ai_models",
+    "score": 20
+  },
+  "3846eaad98ef058d": {
+    "title": "If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer\u2019s Advantage",
+    "category": "ai_models",
+    "score": 16
+  },
+  "3cd5f4aa8854440a": {
+    "title": "How to Turn Agents into UI Experts with Chromatic",
+    "category": "ai_models",
+    "score": 10
+  },
+  "94674b86f8ba8687": {
+    "title": "Clarifying random() Cache",
+    "category": "ai_models",
+    "score": 21
+  },
+  "32545355a04d8e2b": {
+    "title": "1984 London | Humanity in War",
+    "category": "ai_models",
+    "score": 13
+  },
+  "7adf6db9fa562ccf": {
+    "title": "Pentera Calls on AI Filmmakers to Make Its Big Game Sunday Spot",
+    "category": "ai_models",
+    "score": 19
+  },
+  "b55e8db4cbe035a3": {
+    "title": "A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts",
+    "category": "ai_models",
+    "score": 34
   }
 }
