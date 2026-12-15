@@ -91212,5 +91212,405 @@
     "title": "A lawsuit alleges creators get less than half of what fans pay for Super Chats, after YouTube and Apple take their cuts",
     "category": "ai_models",
     "score": 34
+  },
+  "14b574ca0e6decd4": {
+    "title": "Show HN: Koi \u2013 Open-source Profound alternative, self-hostable",
+    "category": "ai_models",
+    "score": 11
+  },
+  "fdd5f0687e9b970f": {
+    "title": "clef-2",
+    "category": "ai_models",
+    "score": 3
+  },
+  "ce7a1d10de8cf135": {
+    "title": "Show HN: CADground \u2013 open-source 3D agent harness for real world scans",
+    "category": "ai_models",
+    "score": 11
+  },
+  "57f0832a8ceb05a2": {
+    "title": "Ask HN: If DeepSeek released a model that's better than Claude would you swap?",
+    "category": "ai_models",
+    "score": 9
+  },
+  "fd8a81d23331fc93": {
+    "title": "Show HN: SrcWranglr v1.8 \u2013 Reliable/Fast Vuln Discovery",
+    "category": "ai_models",
+    "score": 8
+  },
+  "7907399bd6a9beb1": {
+    "title": "Distilling 45k AI-detector scans to a 294MB CPU ONNX model (and an INT8 bug)",
+    "category": "ai_models",
+    "score": 10
+  },
+  "6e5b89da57da3509": {
+    "title": "Open-weight models are a powerful check on market leaders",
+    "category": "ai_models",
+    "score": 14
+  },
+  "aba4fa464e94aafe": {
+    "title": "How difficult is it to make AI video gen more realistic for frontier models?",
+    "category": "ai_models",
+    "score": 10
+  },
+  "0a028b53660c7072": {
+    "title": "Clef 2: our most accurate decision model, now on Workers AI",
+    "category": "ai_models",
+    "score": 8
+  },
+  "8634682d8cf2a8ba": {
+    "title": "Put different AI models in a Mayday cockpit",
+    "category": "ai_models",
+    "score": 6
+  },
+  "b13bd5d87aaee7b9": {
+    "title": "Is Python the best decision model?",
+    "category": "ai_models",
+    "score": 6
+  },
+  "66882a2dbb5f3043": {
+    "title": "Show Me Your Papers: The Trace Act, Microsoft's KYC Plan, and the War on Open AI",
+    "category": "ai_models",
+    "score": 7
+  },
+  "17ff8860d9481c24": {
+    "title": "Chinese AI Models Refuse, Distort Falun Gong Information, Spread CCP Censorship",
+    "category": "ai_models",
+    "score": 9
+  },
+  "4c994fe9549b9c63": {
+    "title": "One AI model can now reconstruct 3D worlds from sparse views",
+    "category": "ai_models",
+    "score": 8
+  },
+  "004a5a5aa1cc78ac": {
+    "title": "Show HN: Unc \u2013 Moving coding agents to a web app works surprisingly well",
+    "category": "ai_models",
+    "score": 10
+  },
+  "8c0ff1dfcfa710c8": {
+    "title": "Show HN: LedaChat \u2013 Open-source ManyChat alt with MCP",
+    "category": "ai_models",
+    "score": 5
+  },
+  "3bc5210ba09873b9": {
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "category": "ai_models",
+    "score": 43
+  },
+  "c0db02e78be57331": {
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "category": "ai_models",
+    "score": 41
+  },
+  "2023b8a5fef360d3": {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "category": "ai_models",
+    "score": 43
+  },
+  "04104e6324efc8b1": {
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "category": "ai_models",
+    "score": 43
+  },
+  "c82d8108ac36f628": {
+    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+    "category": "ai_models",
+    "score": 36
+  },
+  "721cc3a57538774e": {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "category": "ai_models",
+    "score": 44
+  },
+  "63517efc07eb7511": {
+    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "category": "ai_models",
+    "score": 45
+  },
+  "d452f525d8fc8f67": {
+    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+    "category": "ai_models",
+    "score": 42
+  },
+  "06bafbdbe3a95353": {
+    "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+    "category": "ai_models",
+    "score": 46
+  },
+  "d8a49f53a7927a1f": {
+    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+    "category": "ai_models",
+    "score": 53
+  },
+  "bfa149c785025c73": {
+    "title": "The minimax regret of convex bandits on an interval",
+    "category": "ai_models",
+    "score": 39
+  },
+  "f56c9c591a457f8c": {
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+    "category": "ai_models",
+    "score": 69
+  },
+  "291299624d586fd2": {
+    "title": "Surround: Camera-Controllable 360\u00b0 Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "category": "ai_models",
+    "score": 58
+  },
+  "4a090b778b6a5ebe": {
+    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "category": "ai_models",
+    "score": 46
+  },
+  "eb810d9798b94eaf": {
+    "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "category": "ai_models",
+    "score": 45
+  },
+  "401c54daa90b2433": {
+    "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+    "category": "ai_models",
+    "score": 23
+  },
+  "4c76f13dbc75e3c7": {
+    "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+    "category": "ai_models",
+    "score": 35
+  },
+  "ad01bb6648f95c22": {
+    "title": "Automated discovery of quantum-enhanced telescopes",
+    "category": "ai_models",
+    "score": 37
+  },
+  "77ae2ab5ff4e0b6f": {
+    "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+    "category": "ai_models",
+    "score": 44
+  },
+  "9efa4999f9c6a8dd": {
+    "title": "Unified Weakly Modular Function Guarantees",
+    "category": "ai_models",
+    "score": 33
+  },
+  "88924d10ae1eb444": {
+    "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+    "category": "ai_models",
+    "score": 37
+  },
+  "8b1b3bab39739235": {
+    "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+    "category": "ai_models",
+    "score": 48
+  },
+  "572e9e63b12352ae": {
+    "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+    "category": "ai_models",
+    "score": 31
+  },
+  "043f44bedf67452f": {
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "category": "ai_models",
+    "score": 43
+  },
+  "7331515345856a2d": {
+    "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+    "category": "ai_models",
+    "score": 39
+  },
+  "974ad9b2839a5e5f": {
+    "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+    "category": "ai_models",
+    "score": 13
+  },
+  "db0dc8bb8f489155": {
+    "title": "Meet Skydive",
+    "category": "ai_models",
+    "score": 8
+  },
+  "062ab09e0119b326": {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "category": "ai_models",
+    "score": 22
+  },
+  "07658956d3a44794": {
+    "title": "Is insurance the answer?",
+    "category": "ai_models",
+    "score": 20
+  },
+  "b44502b02b05cd45": {
+    "title": "Now\u2019s the Time to Apply to Speak at SaaStr AI 2027 (AgentFest): Who Last Took the Stage, and Who We Want Next",
+    "category": "ai_models",
+    "score": 25
+  },
+  "e719e468787fec3b": {
+    "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "category": "ai_models",
+    "score": 16
+  },
+  "b9a90148188fac14": {
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "category": "ai_models",
+    "score": 7
+  },
+  "49ed5ffadecc7592": {
+    "title": "Neuralwatt says it can double inference capacity without new power plants \u2014 here\u2019s how",
+    "category": "ai_models",
+    "score": 18
+  },
+  "c2212ada8cb53f00": {
+    "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
+    "category": "ai_models",
+    "score": 10
+  },
+  "e818a8ac823d6cfc": {
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "category": "ai_models",
+    "score": 9
+  },
+  "025a559b3b58a01e": {
+    "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+    "category": "ai_models",
+    "score": 15
+  },
+  "9659f4d373095724": {
+    "title": "Apple says Siri Recap and Live Rewind won\u2019t ship with its latest software update",
+    "category": "ai_models",
+    "score": 17
+  },
+  "b614dacc701a2053": {
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "category": "ai_models",
+    "score": 10
+  },
+  "80a2b5cc96e5bdfe": {
+    "title": "Melenchon\u2019s MP Lejeune: Lisnard \u2018Extremely Radical\u2019",
+    "category": "ai_models",
+    "score": 29
+  },
+  "4435afa39323027a": {
+    "title": "Bloomberg News Now",
+    "category": "ai_models",
+    "score": 30
+  },
+  "ae600ff1597fb28b": {
+    "title": "Brazil\u2019s Police Search Ex-Governor\u2019s Properties in Master Probe",
+    "category": "ai_models",
+    "score": 24
+  },
+  "ae30cc2186ffb7af": {
+    "title": "Investors Stick to \u2018America First\u2019 Trade as Global Stocks Rally",
+    "category": "ai_models",
+    "score": 16
+  },
+  "2b1158cc77db50f5": {
+    "title": "US Futures Bounce as Oracle Beat Eases AI Jitters: Markets Wrap",
+    "category": "ai_models",
+    "score": 27
+  },
+  "2a4a481b911c1e2d": {
+    "title": "US Stock Futures Today: AbSci, Cloudflare, Kestra, Oracle, Tesla",
+    "category": "ai_models",
+    "score": 27
+  },
+  "cbf84f9cedaa92e5": {
+    "title": "Birth Control Misinformation Is Spreading",
+    "category": "ai_models",
+    "score": 19
+  },
+  "14a7b228cfe30945": {
+    "title": "China\u2019s Record Dollar Receipts Signal Source of Yuan Support",
+    "category": "ai_models",
+    "score": 21
+  },
+  "a5ea156da0874e8b": {
+    "title": "US Stock Futures Rise as Oracle Boosts AI Trade Optimism",
+    "category": "ai_models",
+    "score": 26
+  },
+  "0781f3c074ba5255": {
+    "title": "Stocks Rise After Oracle Results; G-20 Summit Day 2",
+    "category": "ai_models",
+    "score": 48
+  },
+  "b65273b39092dabd": {
+    "title": "Latest Oil Market News and Analysis for Dec. 15",
+    "category": "ai_models",
+    "score": 25
+  },
+  "de7c62c9c4817bbe": {
+    "title": "BlackRock Says Nigeria Election Poses Risk to Credit Profile",
+    "category": "ai_models",
+    "score": 25
+  },
+  "f54b21b3012e42a5": {
+    "title": "Inflation Is Everywhere, Moving in the Wrong Direction, Says RBC Economist Donald",
+    "category": "ai_models",
+    "score": 34
+  },
+  "ba2850e9fd1d35a2": {
+    "title": "Bull Market Will Celebrate Fifth Anniversary in 2027: Mahn",
+    "category": "ai_models",
+    "score": 18
+  },
+  "1f10091654ff164b": {
+    "title": "Georgian Homebuilder Aims to Double Market Share With London IPO",
+    "category": "ai_models",
+    "score": 22
+  },
+  "fc9a00f5631c877f": {
+    "title": "De Cos Backed by European\u00a0Parliament to Become ECB President",
+    "category": "ai_models",
+    "score": 14
+  },
+  "5890f13cb25d34b9": {
+    "title": "Magyar Vows to Consult With Hungarian Banks on \u2018New Deal\u2019 Fund",
+    "category": "ai_models",
+    "score": 13
+  },
+  "0fd4d3a04eea4669": {
+    "title": "Trump Elevates Xi to G20 Spotlight, Bitcoin Falls Below $44K",
+    "category": "ai_models",
+    "score": 48
+  },
+  "20a4be02e0476720": {
+    "title": "Distressed Debt Funds Are Gearing Up for Once-in-Career Bonanza",
+    "category": "ai_models",
+    "score": 19
+  },
+  "6cea4c10259422ce": {
+    "title": "US-India Trade Deal Confronts Lingering Distrust",
+    "category": "ai_models",
+    "score": 23
+  },
+  "715f345bbefd34aa": {
+    "title": "Debugging Mobile Applications On Real Devices",
+    "category": "ai_models",
+    "score": 25
+  },
+  "42826bd4639970e7": {
+    "title": "We are all living in the MrBeast multiverse",
+    "category": "ai_models",
+    "score": 25
+  },
+  "e3967825c49f48cf": {
+    "title": "Meta allegedly planned to cut up millions of books for AI training",
+    "category": "ai_models",
+    "score": 32
+  },
+  "d67fd0ad85626ef5": {
+    "title": "The owner of Politico and Business Insider is incubating creator talent alongside its editorial brands",
+    "category": "ai_models",
+    "score": 44
+  },
+  "6fc96a73d74be034": {
+    "title": "Top 50 Most Subscribed YouTube Channels Worldwide \u2022 Week Of 12/13/2026",
+    "category": "ai_models",
+    "score": 30
+  },
+  "75ca83d185dd77dd": {
+    "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 12/13/2026",
+    "category": "ai_models",
+    "score": 30
   }
 }
