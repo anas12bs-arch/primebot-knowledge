@@ -92057,5 +92057,259 @@
     "title": "Will you be my valentine? Snapchat says February 14 was its busiest day of 2026 (and 2025)",
     "category": "ai_models",
     "score": 26
+  },
+  "6680f7de079840e5": {
+    "title": "Macrocosmos trains 30B-parameter model using only off-peak GPU capacity",
+    "category": "ai_models",
+    "score": 11
+  },
+  "d191a4c95ad1156c": {
+    "title": "States sue AI companies to block 'out-of-control' models",
+    "category": "ai_models",
+    "score": 10
+  },
+  "d7f8c0ea0bd69efc": {
+    "title": "Show HN: Pocket Models \u2013 Nostalgic Open-World AI Model Catching Game",
+    "category": "ai_models",
+    "score": 9
+  },
+  "ed31e642bebe07b1": {
+    "title": "Chinese Startup Builds AI Micro-Models for 2G Phones",
+    "category": "ai_models",
+    "score": 13
+  },
+  "ca5673029166bd5a": {
+    "title": "Easily run coding agents inside Apple Container VMs",
+    "category": "ai_models",
+    "score": 10
+  },
+  "ebba7d7b1d91adf3": {
+    "title": "Gemini Titanium",
+    "category": "ai_models",
+    "score": 4
+  },
+  "aaa6c19cded24313": {
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "category": "ai_models",
+    "score": 7
+  },
+  "948057ca7d3a6781": {
+    "title": "NoMind secures Nu 1M grant to build Bhutanese language AI models",
+    "category": "ai_models",
+    "score": 9
+  },
+  "95563f2f6fe6052e": {
+    "title": "States sue AI companies, seeking halt to new models",
+    "category": "ai_models",
+    "score": 9
+  },
+  "ee6ef9f2e4e3a262": {
+    "title": "Ask HN: Am I the only one addicted to LLM tokens?",
+    "category": "ai_models",
+    "score": 5
+  },
+  "276c02a08aa1f760": {
+    "title": "Show HN: Snowman- Local AI, running on wllama spreading through WebTorrent",
+    "category": "ai_models",
+    "score": 8
+  },
+  "eb6d855a7af53c91": {
+    "title": "Show HN: Drag the pitch of a text-to-speech voice",
+    "category": "ai_models",
+    "score": 7
+  },
+  "6c534f1fe56cf0ae": {
+    "title": "Show HN: An AI agent for iOS developers who struggle with app marketing",
+    "category": "ai_models",
+    "score": 9
+  },
+  "b9e09e746230010f": {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "category": "ai_models",
+    "score": 21
+  },
+  "620dd4cd8a62a45f": {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "category": "ai_models",
+    "score": 22
+  },
+  "fbfa48244af41fb0": {
+    "title": "It\u2019s Time for the Annual Contract to Die. It\u2019s the Age of Agents.",
+    "category": "ai_models",
+    "score": 37
+  },
+  "cad72d14eeb03062": {
+    "title": "Top 5 Learnings from the 100 Fastest-Growing AI Companies on Stripe: 378% Growth, 142 Countries, and 18 That Didn\u2019t Start in AI",
+    "category": "ai_models",
+    "score": 33
+  },
+  "3ad3c74e7b7d7122": {
+    "title": "Coke, Mercedes-Benz take Santa out for a spin in holiday ad collaboration",
+    "category": "ai_models",
+    "score": 15
+  },
+  "89990e05ac8ee817": {
+    "title": "Why Rocket created a podcast to meet the needs of consumers and LLMs",
+    "category": "ai_models",
+    "score": 24
+  },
+  "2d39301e2273bbd4": {
+    "title": "When brands think consumers don\u2019t have options, customer experience suffers",
+    "category": "ai_models",
+    "score": 30
+  },
+  "ad48de093dfc92f5": {
+    "title": "Why your brand is invisible in AI-generated answers",
+    "category": "ai_models",
+    "score": 22
+  },
+  "9a5bb6ae21c353d7": {
+    "title": "How to prioritize your AEO recommendations without guessing",
+    "category": "ai_models",
+    "score": 23
+  },
+  "6350fd662dfdc632": {
+    "title": "Custom AI agents: How to build, test, and deploy them",
+    "category": "ai_models",
+    "score": 22
+  },
+  "ea8eb6cc78eee082": {
+    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "category": "ai_models",
+    "score": 14
+  },
+  "1b15cdfebb47abed": {
+    "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
+    "category": "ai_models",
+    "score": 22
+  },
+  "d03961aee73e1cc7": {
+    "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "category": "ai_models",
+    "score": 17
+  },
+  "22171ce007e44ec9": {
+    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "category": "ai_models",
+    "score": 18
+  },
+  "9e4826a5c4214f2f": {
+    "title": "Oro argentino enviado a Londres se vuelve un lastre para Milei",
+    "category": "ai_models",
+    "score": 3
+  },
+  "e348b7a098cceedc": {
+    "title": "Chile Taps Chicago Boy Fontaine for Central Bank Governor",
+    "category": "ai_models",
+    "score": 22
+  },
+  "50e8e44233fa0959": {
+    "title": "Amex\u2019s Exclusive $5,000 Black Card to Get Enhanced Perks in 2027",
+    "category": "ai_models",
+    "score": 24
+  },
+  "e615465b7eff79d1": {
+    "title": "Soldier\u2019s $400,000 Maduro Bet Profit Dwarfed Others\u2019, US Says",
+    "category": "ai_models",
+    "score": 20
+  },
+  "2a7be67a97e63b40": {
+    "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
+    "category": "ai_models",
+    "score": 19
+  },
+  "1e9afbffc4018cb3": {
+    "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+    "category": "ai_models",
+    "score": 23
+  },
+  "ef41800adefd2dac": {
+    "title": "L\u2019Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani",
+    "category": "ai_models",
+    "score": 10
+  },
+  "7f0ce2d5f4ad2f85": {
+    "title": "Altria, Japan Tobacco Sweeten Imperial Bid to \u00a328.5 Billion",
+    "category": "ai_models",
+    "score": 14
+  },
+  "cd8a67cb383fe2ee": {
+    "title": "Avantor CEO Addresses Investor Concerns",
+    "category": "ai_models",
+    "score": 35
+  },
+  "58026d07ed8fcb11": {
+    "title": "The Biggest M&A Drivers for 2027",
+    "category": "ai_models",
+    "score": 30
+  },
+  "27ee972716050c91": {
+    "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
+    "category": "ai_models",
+    "score": 20
+  },
+  "6cd926d818f5eca1": {
+    "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
+    "category": "ai_models",
+    "score": 21
+  },
+  "2e2b72bcf85b1eb4": {
+    "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs",
+    "category": "ai_models",
+    "score": 17
+  },
+  "4cb942289d7d2860": {
+    "title": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul",
+    "category": "ai_models",
+    "score": 17
+  },
+  "7b6a2c98d4e9eded": {
+    "title": "Venezuela Creditors Holding $26 Billion in Bonds Seek Debt Talks",
+    "category": "ai_models",
+    "score": 27
+  },
+  "cfaee44f583d7266": {
+    "title": "Zara Owner Tops LVMH as Europe\u2019s Most Valuable Fashion Stock",
+    "category": "ai_models",
+    "score": 19
+  },
+  "ef89afe6f4f978ce": {
+    "title": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
+    "category": "ai_models",
+    "score": 27
+  },
+  "4b9c9c0b282332a3": {
+    "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+    "category": "ai_models",
+    "score": 15
+  },
+  "29b549249bc0df2c": {
+    "title": "Businessweek In January: The Year Ahead",
+    "category": "ai_models",
+    "score": 21
+  },
+  "94607fce92d0ae3e": {
+    "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
+    "category": "ai_models",
+    "score": 13
+  },
+  "badd34b190822c67": {
+    "title": "Remixable Scrollytelling With Animation Timelines",
+    "category": "ai_models",
+    "score": 20
+  },
+  "3a41bb69c9ae1e7b": {
+    "title": "What the Screen Remembers: Volvox Labs at OFFF Barcelona 2026",
+    "category": "ai_models",
+    "score": 14
+  },
+  "9f23966996ca5353": {
+    "title": "Keny Chan | Time",
+    "reason": "irrelevant"
+  },
+  "c37731df281ae217": {
+    "title": "YouTube Shorts campaign data shows that brands should strike while the iron is hot",
+    "category": "ai_models",
+    "score": 33
   }
 }
