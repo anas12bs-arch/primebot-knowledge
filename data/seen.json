@@ -91612,5 +91612,450 @@
     "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 12/13/2026",
     "category": "ai_models",
     "score": 30
+  },
+  "0d5a3ff5886081f9": {
+    "title": "Show HN: I vibesweighted an AI with GPT-6.3 Astra",
+    "category": "ai_models",
+    "score": 7
+  },
+  "6f3b304f1758c814": {
+    "title": "Jina-Decision-v1: A General Decision Model That Leads on Security",
+    "category": "ai_models",
+    "score": 8
+  },
+  "a3795a9c93aa2b9a": {
+    "title": "Ask HN: How do you organize your monorepo?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "186008b2d11dcc3e": {
+    "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+    "category": "ai_models",
+    "score": 10
+  },
+  "9c626afa46de0734": {
+    "title": "Gemini Decision 2",
+    "category": "ai_models",
+    "score": 5
+  },
+  "a6c2322c071c9ff6": {
+    "title": "Ask HN: Is anticipation of better AI delaying bug fixes?",
+    "category": "ai_models",
+    "score": 6
+  },
+  "0e4963d12852c5dd": {
+    "title": "Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)",
+    "category": "ai_models",
+    "score": 7
+  },
+  "466c526c585d8a83": {
+    "title": "DeepSeek-v4.1-Flash-1214: How to Run Locally",
+    "category": "ai_models",
+    "score": 7
+  },
+  "80998a93c84b47b6": {
+    "title": "Manifest \u2013 The company for eval-driven development",
+    "category": "ai_models",
+    "score": 7
+  },
+  "156a4f4a4095d6ff": {
+    "title": "Show HN: Terno \u2013 a local email client for Mac, Windows and Linux",
+    "category": "ai_models",
+    "score": 9
+  },
+  "72dfd4b61ccd1698": {
+    "title": "Impact of advanced AI models on cryptography",
+    "category": "ai_models",
+    "score": 11
+  },
+  "3cb788b6e5ed7156": {
+    "title": "Show HN: Isolyn a policy-driven execution engine for Wasmtime and gVisor",
+    "category": "ai_models",
+    "score": 8
+  },
+  "f485a14d89c27665": {
+    "title": "TRACE Act would require AI model platforms to collect IDs",
+    "category": "ai_models",
+    "score": 9
+  },
+  "b56d6877563cbbc3": {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "category": "ai_models",
+    "score": 9
+  },
+  "d479c9a88cf52121": {
+    "title": "Gemini 4 helps prove passive 3D quantum memory is possible, verified in Lean",
+    "category": "ai_models",
+    "score": 11
+  },
+  "a23cfb4ffc11c0d2": {
+    "title": "Diffusers.js: local image, video and music generation in the browser",
+    "category": "ai_models",
+    "score": 11
+  },
+  "bac888d872d3ff03": {
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "category": "ai_models",
+    "score": 49
+  },
+  "f502f8c8b3d6da84": {
+    "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+    "category": "ai_models",
+    "score": 42
+  },
+  "8c2c29cfbc0208ef": {
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "category": "ai_models",
+    "score": 46
+  },
+  "c48c1bf6b55dacd7": {
+    "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "category": "ai_models",
+    "score": 47
+  },
+  "c72d1ef5a6d32604": {
+    "title": "Tour the World Using Internet Photos",
+    "category": "ai_models",
+    "score": 43
+  },
+  "f754ebd89014cdc6": {
+    "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "category": "ai_models",
+    "score": 41
+  },
+  "9ebaa591525c27b7": {
+    "title": "SELFPro: Single Image to Editable Element-Level Facade Programs",
+    "category": "ai_models",
+    "score": 45
+  },
+  "41132643cfeb2315": {
+    "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+    "category": "ai_models",
+    "score": 24
+  },
+  "98815db9e5762baf": {
+    "title": "The Case for Machine Cognition",
+    "category": "ai_models",
+    "score": 39
+  },
+  "054ba0101c395208": {
+    "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+    "category": "ai_models",
+    "score": 48
+  },
+  "29f08431eabf7c93": {
+    "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
+    "category": "ai_models",
+    "score": 44
+  },
+  "42639e08d33bcaeb": {
+    "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+    "category": "ai_models",
+    "score": 37
+  },
+  "a0ea6abaf3dea6b5": {
+    "title": "Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation",
+    "category": "ai_models",
+    "score": 42
+  },
+  "fa1cea9a8981c8de": {
+    "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+    "category": "ai_models",
+    "score": 51
+  },
+  "758857dd83401006": {
+    "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+    "category": "ai_models",
+    "score": 54
+  },
+  "b925b7edf6e85717": {
+    "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+    "category": "ai_models",
+    "score": 36
+  },
+  "57b5b1fbb9188f23": {
+    "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "category": "ai_models",
+    "score": 56
+  },
+  "7db047c386804cfd": {
+    "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "ec58d05bcc8bdd47": {
+    "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+    "category": "ai_models",
+    "score": 36
+  },
+  "263f2f9dcc95e587": {
+    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+    "category": "ai_models",
+    "score": 52
+  },
+  "2a22f9bd67d27b0a": {
+    "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
+    "category": "ai_models",
+    "score": 46
+  },
+  "1cdeab53f8472b6e": {
+    "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+    "category": "ai_models",
+    "score": 44
+  },
+  "9276c3776caee9f3": {
+    "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+    "category": "ai_models",
+    "score": 39
+  },
+  "48cab8b5e56865bc": {
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "category": "ai_models",
+    "score": 44
+  },
+  "99671ec801194dda": {
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "category": "ai_models",
+    "score": 49
+  },
+  "4e15380ee7ce05b5": {
+    "title": "The judgement bubble",
+    "category": "ai_models",
+    "score": 12
+  },
+  "e86aae62215a24bc": {
+    "title": "Dynamic Weird Machine Programming",
+    "category": "ai_models",
+    "score": 15
+  },
+  "297804c941d40c1c": {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "category": "ai_models",
+    "score": 20
+  },
+  "4e8d7ac29fe69b03": {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "category": "ai_models",
+    "score": 15
+  },
+  "e53be6a91cb8ac09": {
+    "title": "SaaS May Be \u201cDead\u201d. But B2B Software Is On Fire.",
+    "category": "ai_models",
+    "score": 26
+  },
+  "b37b52762f67e874": {
+    "title": "General Mills names new CMO as lines between culture, commerce blur",
+    "category": "ai_models",
+    "score": 20
+  },
+  "0b0c02cdbfed565a": {
+    "title": "Corona boosts nonalcoholic brand with Dry January snail mail club",
+    "category": "ai_models",
+    "score": 14
+  },
+  "68bbb03b43ff29e1": {
+    "title": "Netflix taps Kieran Culkin to redefine what counts as a holiday film",
+    "category": "ai_models",
+    "score": 13
+  },
+  "f2c3954832207800": {
+    "title": "Why AEO requires a holistic marketing approach",
+    "category": "ai_models",
+    "score": 26
+  },
+  "eda238d9b22ecb46": {
+    "title": "LLM citation volatility: What it tells marketers",
+    "category": "ai_models",
+    "score": 21
+  },
+  "1f7db076d7269e2b": {
+    "title": "SMS marketing software compared: 9 tools for 2027",
+    "category": "ai_models",
+    "score": 22
+  },
+  "559b11a7864c0881": {
+    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+    "category": "ai_models",
+    "score": 8
+  },
+  "210921403214c304": {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "category": "ai_models",
+    "score": 26
+  },
+  "806193fe1593be87": {
+    "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+    "category": "ai_models",
+    "score": 17
+  },
+  "eecd25eb3c4af617": {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "category": "ai_models",
+    "score": 21
+  },
+  "efb8d0597200d895": {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "category": "ai_models",
+    "score": 14
+  },
+  "520da783f1f02bbd": {
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "category": "ai_models",
+    "score": 9
+  },
+  "e21ede455f0f09f1": {
+    "title": "AI agents are running into a busywork problem",
+    "category": "ai_models",
+    "score": 11
+  },
+  "6043eb3673f217d2": {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "category": "ai_models",
+    "score": 15
+  },
+  "8e3524aa5ac597c7": {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "category": "ai_models",
+    "score": 10
+  },
+  "8c3f9b29a6db726c": {
+    "title": "DP World's Potential Stake Sale in London Terminal",
+    "category": "ai_models",
+    "score": 31
+  },
+  "07ce5eae10a3de46": {
+    "title": "Tech Leads Rebound in Stocks as Treasuries Slip: Markets Wrap",
+    "category": "ai_models",
+    "score": 27
+  },
+  "f6830aa799126713": {
+    "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+    "category": "ai_models",
+    "score": 21
+  },
+  "038990922f3066a9": {
+    "title": "Putin Tells Aides He\u2019ll Take All of Ukraine\u2019s Donbas by June",
+    "category": "ai_models",
+    "score": 22
+  },
+  "4c5b241f634c5b6b": {
+    "title": "\u2018China Recession\u2019 Risk Is Back on BofA\u2019s Radar After Over Decade",
+    "category": "ai_models",
+    "score": 14
+  },
+  "3a61bc47a56b58dc": {
+    "title": "Trump Warns Against Pushing Nvidia\u2019s Huang to China",
+    "category": "ai_models",
+    "score": 37
+  },
+  "ea3108b6bbf0340f": {
+    "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+    "category": "ai_models",
+    "score": 23
+  },
+  "bd1a1de0bfae835d": {
+    "title": "Brussels' Latest Startup Lobby Wants One European Market",
+    "category": "ai_models",
+    "score": 31
+  },
+  "c99b615fe852a604": {
+    "title": "Poland\u2019s Stock Boom Set to Cool as Election Risk Clouds Outlook",
+    "category": "ai_models",
+    "score": 25
+  },
+  "6a9eca144816fa7b": {
+    "title": "India\u2019s Private Sector Activity Hits Seven-Month High, HSBC Says",
+    "category": "ai_models",
+    "score": 28
+  },
+  "951a8196af137bdb": {
+    "title": "Saudi Bank Dynasty Expands London Family Office in Global Revamp",
+    "category": "ai_models",
+    "score": 18
+  },
+  "94211a8163fb1645": {
+    "title": "Takaichi Gets 90-Second Chat With Xi",
+    "category": "ai_models",
+    "score": 30
+  },
+  "6811926141e744bd": {
+    "title": "Latest Oil Market News and Analysis for Dec. 16",
+    "category": "ai_models",
+    "score": 16
+  },
+  "05a39c1c7a75775b": {
+    "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
+    "category": "ai_models",
+    "score": 21
+  },
+  "d58792e39c9cce53": {
+    "title": "India Salary Review May Stall Fiscal Repair, Morgan Stanley Says",
+    "category": "ai_models",
+    "score": 24
+  },
+  "078e212d7baa44db": {
+    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan",
+    "category": "ai_models",
+    "score": 21
+  },
+  "013e3177521a0e42": {
+    "title": "AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner",
+    "category": "ai_models",
+    "score": 32
+  },
+  "3740137f578034fa": {
+    "title": "China\u2019s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+    "category": "ai_models",
+    "score": 20
+  },
+  "a38d1b105cb5b668": {
+    "title": "Hedge Funds Bet on Deeper Slide in Aussie From 16-Month Low",
+    "category": "ai_models",
+    "score": 19
+  },
+  "013a230a6652a984": {
+    "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+    "category": "ai_models",
+    "score": 17
+  },
+  "894e9bb66b8d4308": {
+    "title": "A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated",
+    "category": "ai_models",
+    "score": 10
+  },
+  "6f3df1a3e10ab95b": {
+    "title": "frame-sizing",
+    "category": "ai_models",
+    "score": 18
+  },
+  "f225081c3b0a7242": {
+    "title": "Oscars shortlists announced for the 99th Academy Awards",
+    "category": "ai_models",
+    "score": 8
+  },
+  "9c54911ceb899ba6": {
+    "title": "YouTube\u2019s latest ecom move: putting instant-buy product cards next to ads",
+    "category": "ai_models",
+    "score": 29
+  },
+  "fee8beaeb78f0401": {
+    "title": "YouTube adds video channel banners to help creators put their \u201cbest moments\u201d front and center",
+    "category": "ai_models",
+    "score": 33
+  },
+  "db2bcb4e7a4582aa": {
+    "title": "2026 was the year of adult Roblox players, branded dress-up, and pop culture highlights",
+    "category": "ai_models",
+    "score": 40
+  },
+  "a0df8796fdc1dcf5": {
+    "title": "Google is reshaping AI referrals by citing (a lot) of smaller creators",
+    "category": "ai_models",
+    "score": 41
+  },
+  "0deb71e8e28697b2": {
+    "title": "Will you be my valentine? Snapchat says February 14 was its busiest day of 2026 (and 2025)",
+    "category": "ai_models",
+    "score": 26
   }
 }
