@@ -92886,5 +92886,270 @@
     "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
     "category": "ai_models",
     "score": 20
+  },
+  "7f542a1bad197181": {
+    "title": "Mistral 5 Flash",
+    "category": "ai_models",
+    "score": 5
+  },
+  "d93dc40fe9e525e4": {
+    "title": "Salesforce's new decision model (Koa Decisions (Preview)) tops AA Decision Index",
+    "category": "ai_models",
+    "score": 12
+  },
+  "6162c70275a460ce": {
+    "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+    "category": "ai_models",
+    "score": 11
+  },
+  "3d7864abce5d8f36": {
+    "title": "Show HN: Sudoer \u2013 a Vim-first IDE built around agent CLIs and actor-driven flows",
+    "category": "ai_models",
+    "score": 11
+  },
+  "bdc2140bf00ba6ec": {
+    "title": "LoopMask: Frontier Agents Find a Better Algorithm for Circuit Discovery in LLMs",
+    "category": "ai_models",
+    "score": 13
+  },
+  "fc9c1f9976b644de": {
+    "title": "Show HN: New AI Security Model Google Titanium: What They Mean for AI Coders",
+    "category": "ai_models",
+    "score": 6
+  },
+  "352ed589f222e4a7": {
+    "title": "Where's the Moat in Decision Models?",
+    "category": "ai_models",
+    "score": 6
+  },
+  "bfd36d7dcca51459": {
+    "title": "SWE at a Decision Point",
+    "category": "ai_models",
+    "score": 4
+  },
+  "1868313c1684a18f": {
+    "title": "Mistral 5 Flash and Nano",
+    "category": "ai_models",
+    "score": 5
+  },
+  "a781a5b520c33ade": {
+    "title": "Show HN: Mailspring 2.0 \u2013 Sandboxed email plugins with local AI",
+    "category": "ai_models",
+    "score": 9
+  },
+  "a509df10eebcb95a": {
+    "title": "Show HN: profiler-md \u2013 Let your coding agent read performance profiles",
+    "category": "ai_models",
+    "score": 8
+  },
+  "501c4f3da91662e9": {
+    "title": "Do we still need optimizing compilers?",
+    "category": "ai_models",
+    "score": 6
+  },
+  "3ef15d347ea1c006": {
+    "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+    "category": "ai_models",
+    "score": 9
+  },
+  "3fed1cb1fb08842b": {
+    "title": "Show HN: Dockazor \u2013 a Mac app to run coding agents in parallel",
+    "category": "ai_models",
+    "score": 7
+  },
+  "c95e2a8f229cc005": {
+    "title": "Hardwired Chips Might Pause AI Training",
+    "category": "ai_models",
+    "score": 8
+  },
+  "2e5bd4661c52db8e": {
+    "title": "Claude Product Video Generator",
+    "category": "ai_models",
+    "score": 7
+  },
+  "ad9230cc2a5c490f": {
+    "title": "Show HN: 9lives \u2013 reuse E2E Playwright scenarios in native mobile with 2x speed",
+    "category": "ai_models",
+    "score": 11
+  },
+  "87588e29dd0215bb": {
+    "title": "Global post-election report",
+    "category": "ai_models",
+    "score": 23
+  },
+  "8493526111234476": {
+    "title": "20VC x SaaStr: Meta Locks Out Instinct, OpenAI Misses by 42%, and Why I Won\u2019t Invest in Human-Centric Software in 2027",
+    "category": "ai_models",
+    "score": 30
+  },
+  "29f4cbe6ad9d4ea6": {
+    "title": "5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap",
+    "category": "ai_models",
+    "score": 22
+  },
+  "cd2511d4548b6371": {
+    "title": "Criteo Is Selling for 0.7x Revenue and 3.7x EBITDA, With 16,700 Customers. That\u2019s the Price of Not Growing.",
+    "category": "ai_models",
+    "score": 28
+  },
+  "b8f7a5558031ab04": {
+    "title": "Sociable: TikTok adds AI-powered promotions agent",
+    "category": "ai_models",
+    "score": 19
+  },
+  "0cae39aca93e6a56": {
+    "title": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
+    "category": "ai_models",
+    "score": 18
+  },
+  "99ca947de32699e4": {
+    "title": "ChatGPT vies for a larger role in consumers\u2019 lives with brand campaign",
+    "category": "ai_models",
+    "score": 25
+  },
+  "2c535f96e49767d8": {
+    "title": "Walmart weds creator network, Connect to turn social content into ads",
+    "category": "ai_models",
+    "score": 18
+  },
+  "a00a0a03168ae703": {
+    "title": "How Disney\u2019s \u2018Avengers: Doomsday\u2019 assembled the world\u2019s mightiest brands",
+    "category": "ai_models",
+    "score": 23
+  },
+  "367d1faa6c10e4a2": {
+    "title": "How household cleaning brand Blueland is taking on Unilever, Clorox",
+    "category": "ai_models",
+    "score": 20
+  },
+  "cfdc080f1bca1e6a": {
+    "title": "The role of unique data and proprietary research in AEO",
+    "category": "ai_models",
+    "score": 15
+  },
+  "e5f0b4156fa3d4de": {
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "category": "ai_models",
+    "score": 16
+  },
+  "96e93181cf895db7": {
+    "title": "Meta\u2019s Muse wants to be the voice of your app",
+    "category": "ai_models",
+    "score": 11
+  },
+  "0cdb6ac63772f77f": {
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "category": "ai_models",
+    "score": 11
+  },
+  "aa3ea7c82288f40e": {
+    "title": "Nvidia\u2019s board told to testify publicly about chip smuggling next year",
+    "category": "ai_models",
+    "score": 14
+  },
+  "1469eee7245802b5": {
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "category": "ai_models",
+    "score": 17
+  },
+  "a12bc9dd0fdde736": {
+    "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
+    "category": "ai_models",
+    "score": 16
+  },
+  "e8802cddc07290ff": {
+    "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
+    "category": "ai_models",
+    "score": 17
+  },
+  "e509f4d8ae33be29": {
+    "title": "Oil Pipeline Firms Push to Overhaul Contracting Rules",
+    "category": "ai_models",
+    "score": 35
+  },
+  "bb8d5431e7084058": {
+    "title": "Ukraine Central Bank Faces Growing Exodus As Governor Quits",
+    "category": "ai_models",
+    "score": 18
+  },
+  "5fdf75526f1e4317": {
+    "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
+    "category": "ai_models",
+    "score": 18
+  },
+  "d939b4bb2e473877": {
+    "title": "La sequ\u00eda provocada por El Ni\u00f1o agrava la escasez de gas natural en Colombia",
+    "category": "ai_models",
+    "score": 6
+  },
+  "df8839f470589651": {
+    "title": "Looming $7.6 Trillion Options \u2018Witching\u2019 Is Largest in History",
+    "category": "ai_models",
+    "score": 17
+  },
+  "2a53f4f69f9fc27c": {
+    "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
+    "category": "ai_models",
+    "score": 30
+  },
+  "637c6e339592f710": {
+    "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB\u2019s Books",
+    "category": "ai_models",
+    "score": 16
+  },
+  "7bc0f5837f470f1c": {
+    "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
+    "category": "ai_models",
+    "score": 27
+  },
+  "c9bd8e69688353c8": {
+    "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
+    "category": "ai_models",
+    "score": 5
+  },
+  "806603d519e9ba5d": {
+    "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
+    "category": "ai_models",
+    "score": 17
+  },
+  "dd20ebbb1f7ed6bc": {
+    "title": "Bolivia Passes Investment Bill to Move Away From State-Led Model",
+    "category": "ai_models",
+    "score": 17
+  },
+  "50138e0cd56227b4": {
+    "title": "Buyout Bankers Limp Toward 2027 With LBO Forecasts Fading",
+    "category": "ai_models",
+    "score": 16
+  },
+  "8c7ec3f9e9e38970": {
+    "title": "Highland Spring Taps Bridge Lender as Owner\u2019s Debt Sours",
+    "category": "ai_models",
+    "score": 18
+  },
+  "08e3e6dd7a53780e": {
+    "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+    "category": "ai_models",
+    "score": 20
+  },
+  "846e677c8b119525": {
+    "title": "Congo Tells Ivanhoe, Zijin Copper Mine to Cancel Open Pit Tender",
+    "category": "ai_models",
+    "score": 25
+  },
+  "b18b55647e292b3f": {
+    "title": "Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent",
+    "category": "ai_models",
+    "score": 8
+  },
+  "4463153d15cd71a9": {
+    "title": "New on the Creative Web: Browser Games, Design References and Text That Catches Fire",
+    "category": "ai_models",
+    "score": 20
+  },
+  "e23446e783f68106": {
+    "title": "The Accessibility Debt Of Vibe Coding",
+    "category": "ai_models",
+    "score": 18
   }
 }
