@@ -92501,5 +92501,275 @@
     "title": "Podcasts like Rotten Mango and Kill Tony are taking YouTube\u2019s TV audience beyond live events",
     "category": "ai_models",
     "score": 35
+  },
+  "bd60e060132e1527": {
+    "title": "Ask HN: What's the new paradigm for AI-native Cloud Computing Infrastructure?",
+    "category": "ai_models",
+    "score": 12
+  },
+  "325408f7ee7fd54a": {
+    "title": "States Sue AI Developers over 'Increasingly Dangerous' Models",
+    "category": "ai_models",
+    "score": 12
+  },
+  "0f20ce5ab4285e89": {
+    "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+    "category": "ai_models",
+    "score": 8
+  },
+  "08d497553ba19b36": {
+    "title": "Researchers at a NeurIPS showed AI models struggle with biology",
+    "category": "ai_models",
+    "score": 11
+  },
+  "6ff01b97ddbe1192": {
+    "title": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark",
+    "category": "ai_models",
+    "score": 12
+  },
+  "1e8315f87ebad291": {
+    "title": "Diffusers.js: local image, video and music generation in browser",
+    "category": "ai_models",
+    "score": 11
+  },
+  "7be71b9f93e41b77": {
+    "title": "Show HN: I made Computer use feature that doesn't hijack your control.",
+    "category": "ai_models",
+    "score": 8
+  },
+  "76e4b629f7877c99": {
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "category": "ai_models",
+    "score": 44
+  },
+  "90676a90edc4bc03": {
+    "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+    "category": "ai_models",
+    "score": 38
+  },
+  "ee8e457e105ce65d": {
+    "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "category": "ai_models",
+    "score": 53
+  },
+  "ff099165e3816f9f": {
+    "title": "Sampling a Language Model by Perturbing Its Weights",
+    "category": "ai_models",
+    "score": 33
+  },
+  "7b3a47101965f855": {
+    "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+    "category": "ai_models",
+    "score": 36
+  },
+  "bcebf79040ed5eeb": {
+    "title": "NanoRelive: Interactive Video Replay in Real Time",
+    "category": "ai_models",
+    "score": 58
+  },
+  "6033475fa1d3206b": {
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "category": "ai_models",
+    "score": 32
+  },
+  "68ef641f16da102c": {
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "category": "ai_models",
+    "score": 60
+  },
+  "7c9f11b780a8c108": {
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "category": "ai_models",
+    "score": 41
+  },
+  "7266921d87e7fba5": {
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "category": "ai_models",
+    "score": 34
+  },
+  "d0068020553d6ec2": {
+    "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+    "category": "ai_models",
+    "score": 52
+  },
+  "17366e12275df531": {
+    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+    "category": "ai_models",
+    "score": 48
+  },
+  "b0b89f469fa2764f": {
+    "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+    "category": "ai_models",
+    "score": 45
+  },
+  "8bd7b2ad279f5d74": {
+    "title": "Perceptually Uniform Sliders for 3D Editing",
+    "category": "ai_models",
+    "score": 36
+  },
+  "5ce060a77da46e4b": {
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "category": "ai_models",
+    "score": 52
+  },
+  "6abc7703140b5352": {
+    "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+    "category": "ai_models",
+    "score": 48
+  },
+  "d416d1de9af214a9": {
+    "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "66bd0ef64a9fc0d4": {
+    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+    "category": "ai_models",
+    "score": 43
+  },
+  "1c2591109bbafab3": {
+    "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+    "category": "ai_models",
+    "score": 47
+  },
+  "c6189a954c78c6f4": {
+    "title": "Quantifying the Violin Channel of Minima to Assess Potential Length Reduction",
+    "category": "ai_models",
+    "score": 30
+  },
+  "e9ffa928600c7b8c": {
+    "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+    "category": "ai_models",
+    "score": 42
+  },
+  "2582fa4bd4e26bb7": {
+    "title": "Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration",
+    "category": "ai_models",
+    "score": 40
+  },
+  "00d335a75eb9a79d": {
+    "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+    "category": "ai_models",
+    "score": 55
+  },
+  "32baca0118df9269": {
+    "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+    "category": "ai_models",
+    "score": 39
+  },
+  "3e5fdfe834f2445d": {
+    "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+    "category": "ai_models",
+    "score": 57
+  },
+  "c15a5e33bf07a7d9": {
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "category": "ai_models",
+    "score": 24
+  },
+  "cde4124590239b2e": {
+    "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+    "category": "ai_models",
+    "score": 16
+  },
+  "7fbfe78b4ab79ceb": {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "category": "ai_models",
+    "score": 29
+  },
+  "80b1a1b8ba3c363e": {
+    "title": "India Tech Stocks\u2019 Lead Over Asian Peers Faces Accenture Earnings Test",
+    "category": "ai_models",
+    "score": 33
+  },
+  "5134e985aa7e7d7f": {
+    "title": "Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets",
+    "category": "ai_models",
+    "score": 20
+  },
+  "15080aa7b6730e6a": {
+    "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
+    "category": "ai_models",
+    "score": 34
+  },
+  "63750651b62bc89a": {
+    "title": "Former NATO Chief on War, Putin and Trump",
+    "category": "ai_models",
+    "score": 18
+  },
+  "4b41334aba256b0d": {
+    "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
+    "category": "ai_models",
+    "score": 16
+  },
+  "a81ddb38d809d6e3": {
+    "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+    "category": "ai_models",
+    "score": 30
+  },
+  "7a7d5a217bdf945b": {
+    "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+    "category": "ai_models",
+    "score": 22
+  },
+  "5498ef1ada081db8": {
+    "title": "PBOC Fixes Yuan Stronger Than Estimates, First Time Since March",
+    "category": "ai_models",
+    "score": 19
+  },
+  "8a7ba89a91e6736f": {
+    "title": "Japan\u2019s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+    "category": "ai_models",
+    "score": 20
+  },
+  "52366d6a04904c22": {
+    "title": "Thailand\u2019s Stocks on Brink of Fourth Year of Foreign Outflows",
+    "category": "ai_models",
+    "score": 15
+  },
+  "e862315c1c66bb98": {
+    "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+    "category": "ai_models",
+    "score": 30
+  },
+  "d5091a5076eea1b6": {
+    "title": "SHFE Steps in Again as Shanghai Fog Disrupts Copper Imports",
+    "category": "ai_models",
+    "score": 28
+  },
+  "907f913bdeca88c7": {
+    "title": "Australian Pension Funds on Track for Weakest Returns Since 2022",
+    "category": "ai_models",
+    "score": 17
+  },
+  "396ab0f760fc844f": {
+    "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+    "category": "ai_models",
+    "score": 16
+  },
+  "bb40141701e12b39": {
+    "title": "Drought Risks Hit India Bank Stocks as Nifty\u2019s Record Bid Stalls",
+    "category": "ai_models",
+    "score": 16
+  },
+  "63bc3881ceb80f37": {
+    "title": "Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US",
+    "category": "ai_models",
+    "score": 14
+  },
+  "f2790e272fcc300f": {
+    "title": "BlackRock Asia Private Credit Fund Seals No Deals Amid Extension",
+    "category": "ai_models",
+    "score": 30
+  },
+  "da723e8d49cf9520": {
+    "title": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
+    "category": "ai_models",
+    "score": 24
+  },
+  "4c6c121a86452b75": {
+    "title": "With \u201cCreators Call,\u201d Apple gets some FaceTime with rising artists (and teaches them a thing or two)",
+    "category": "ai_models",
+    "score": 35
   }
 }
