@@ -93401,5 +93401,235 @@
     "title": "More ads are coming to Roblox, and measurement technology is coming with them",
     "category": "ai_models",
     "score": 36
+  },
+  "6fda9bfb6b987db8": {
+    "title": "In an experiment, an AI model produced 52 citations. Only two were real",
+    "category": "ai_models",
+    "score": 6
+  },
+  "a7f1d051a3e9ce72": {
+    "title": "Show HN: AI Code Review \u2013 open-source PR reviewer where a verifier argues back",
+    "category": "ai_models",
+    "score": 6
+  },
+  "be6c457c6b4085aa": {
+    "title": "OpenAI claims proof of Beal's conjecture, a $1M math prize",
+    "category": "ai_models",
+    "score": 8
+  },
+  "26ef5a279f8f290b": {
+    "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+    "category": "ai_models",
+    "score": 41
+  },
+  "8f7e33a06f4055a5": {
+    "title": "AMoMo: The Future as a Query for World Motion Models",
+    "category": "ai_models",
+    "score": 38
+  },
+  "32c530ba8f6cbc4b": {
+    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+    "category": "ai_models",
+    "score": 53
+  },
+  "30d88c1b36b3c73c": {
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "category": "ai_models",
+    "score": 30
+  },
+  "993d4c4eddd38aba": {
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "category": "ai_models",
+    "score": 46
+  },
+  "963cfd6cf23971e6": {
+    "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+    "category": "ai_models",
+    "score": 45
+  },
+  "cd416f384a17a941": {
+    "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+    "category": "ai_models",
+    "score": 53
+  },
+  "7dbe0a9584514bd0": {
+    "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+    "category": "ai_models",
+    "score": 52
+  },
+  "4527b08fcd9ebe00": {
+    "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+    "category": "ai_models",
+    "score": 52
+  },
+  "8d7729eaa3907fce": {
+    "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+    "category": "ai_models",
+    "score": 52
+  },
+  "7cf516c9232d4dcb": {
+    "title": "Joint Discrete Diffusion",
+    "category": "ai_models",
+    "score": 33
+  },
+  "8c5a9d800709668e": {
+    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "category": "ai_models",
+    "score": 41
+  },
+  "eb231de1546d14f0": {
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "category": "ai_models",
+    "score": 40
+  },
+  "a2eddf1235d342b0": {
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "category": "ai_models",
+    "score": 48
+  },
+  "f2f3f1e68eba7c91": {
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "category": "ai_models",
+    "score": 56
+  },
+  "bbb6ed4e9f54ae6f": {
+    "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+    "category": "ai_models",
+    "score": 41
+  },
+  "e41011e36c82ec71": {
+    "title": "Executable annotations of SAE features",
+    "category": "ai_models",
+    "score": 30
+  },
+  "f0b84d89943bbba9": {
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "category": "ai_models",
+    "score": 36
+  },
+  "b08716f0c64ebcff": {
+    "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+    "category": "ai_models",
+    "score": 52
+  },
+  "afaa440ba9187fea": {
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "category": "ai_models",
+    "score": 38
+  },
+  "334bf1c3ba670ba3": {
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "category": "ai_models",
+    "score": 53
+  },
+  "35d27468ee3ecb9d": {
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "category": "ai_models",
+    "score": 57
+  },
+  "227f76d5e3d38a9c": {
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "category": "ai_models",
+    "score": 37
+  },
+  "ba819bf1d48bc29d": {
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "category": "ai_models",
+    "score": 38
+  },
+  "9a6dc887d1aac7e9": {
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "category": "ai_models",
+    "score": 38
+  },
+  "ef041bd5598eff2e": {
+    "title": "Ishihara: Japan Firms Can Absorb Further Rate Hikes (Video)",
+    "category": "ai_models",
+    "score": 5
+  },
+  "c3fcf5b5250f111e": {
+    "title": "Yen Pares Gains as Ueda Says Rates Assessed at Every Meeting",
+    "category": "ai_models",
+    "score": 17
+  },
+  "21171d7e2c29d471": {
+    "title": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
+    "category": "ai_models",
+    "score": 8
+  },
+  "4506fac9c240bc4f": {
+    "title": "Copper Falls as Fed Tightening, AI Woes Keep Pressuring Metals",
+    "category": "ai_models",
+    "score": 26
+  },
+  "1e3b6e7ba3819964": {
+    "title": "Luxury\u2019s Rough Year Leaves Stock Investors Few Places to Hide",
+    "category": "ai_models",
+    "score": 18
+  },
+  "8e8d86ed640767d2": {
+    "title": "Inflexion to Buy Charterhouse\u2019s Stake in Pension Adviser LCP",
+    "category": "ai_models",
+    "score": 11
+  },
+  "5b990677e30a7535": {
+    "title": "China Investigates Sale of Sick-Pig Meat in Food Safety Probe",
+    "category": "ai_models",
+    "score": 16
+  },
+  "c6e22571bf72669d": {
+    "title": "More BOJ Rate Increases Expected: Advisory CEO",
+    "category": "ai_models",
+    "score": 35
+  },
+  "a703119f863a6b2c": {
+    "title": "FTSE 100 to Extend Gain While AI Resurgence Cools Off",
+    "category": "ai_models",
+    "score": 4
+  },
+  "09fac873f34e59a2": {
+    "title": "Citi and HSBC See Record Winning Streak for European Stocks",
+    "category": "ai_models",
+    "score": 17
+  },
+  "b29c8fe9eb6e19ed": {
+    "title": "Lutnick Hearing Exposes Cabinet Rifts on China Chip Curbs",
+    "category": "ai_models",
+    "score": 31
+  },
+  "e0cb386d716544a1": {
+    "title": "USD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
+    "category": "ai_models",
+    "score": 14
+  },
+  "14740cbb52ea3553": {
+    "title": "Sara Duterte Ouster Blows Philippine 2028 Presidential Race Wide Open",
+    "category": "ai_models",
+    "score": 14
+  },
+  "72ac4715d459aa8e": {
+    "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
+    "category": "ai_models",
+    "score": 28
+  },
+  "8dd160adf5977743": {
+    "title": "HSBC Leaps 15 Spots Into Top Five of Hong Kong ECM Rankings",
+    "category": "ai_models",
+    "score": 16
+  },
+  "f592322396cd838e": {
+    "title": "Farms Dump Milk and Hawk Eggs as Woolworths Hack Strands Supply",
+    "category": "ai_models",
+    "score": 14
+  },
+  "93c52031f0a114b9": {
+    "title": "China-Bound Tankers With Venezuelan Oil Pivot to Southeast Asia",
+    "category": "ai_models",
+    "score": 21
+  },
+  "fdcfb6dd5c707800": {
+    "title": "Fox Creator Studios is turning brands into \u201cco-stars\u201d for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
+    "category": "ai_models",
+    "score": 28
   }
 }
