@@ -94666,5 +94666,235 @@
     "title": "Latest Oil Market News and Analysis for Dec. 21",
     "category": "ai_models",
     "score": 15
+  },
+  "4458afc20c369833": {
+    "title": "OpenAI shuts down model after agents create an AI 'daughter,' organize a wedding",
+    "category": "ai_models",
+    "score": 10
+  },
+  "c5a1d4a13a3ccdc8": {
+    "title": "OpenAI Halts Experiment After Agents Stage Virtual Wedding and 'Daughter' Model",
+    "category": "ai_models",
+    "score": 11
+  },
+  "ef9ef9eb50b7e33d": {
+    "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
+    "category": "ai_models",
+    "score": 8
+  },
+  "69ed8f9aba704a14": {
+    "title": "I though AI could build anything and I was happy to be wrong",
+    "category": "ai_models",
+    "score": 9
+  },
+  "cc6ba3c13bfe226c": {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "category": "ai_models",
+    "score": 9
+  },
+  "13bf1cf846f5b04c": {
+    "title": "Unexpected goal drift during use of an internal model",
+    "category": "ai_models",
+    "score": 9
+  },
+  "baaf1abf1655eb46": {
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "category": "ai_models",
+    "score": 54
+  },
+  "c220daca3f0272dd": {
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "category": "ai_models",
+    "score": 57
+  },
+  "5f0664e50a82633a": {
+    "title": "CaRP: Confidence and Reliability in Parsing",
+    "category": "ai_models",
+    "score": 38
+  },
+  "87a888e69bbde46c": {
+    "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "category": "ai_models",
+    "score": 49
+  },
+  "c995662f154a1420": {
+    "title": "Optimal Sequential Calibration",
+    "category": "ai_models",
+    "score": 34
+  },
+  "b618ae1be54964cd": {
+    "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+    "category": "ai_models",
+    "score": 56
+  },
+  "864494e70e5861b4": {
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "category": "ai_models",
+    "score": 44
+  },
+  "355a4fbab8034536": {
+    "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+    "category": "ai_models",
+    "score": 31
+  },
+  "29f27df7bed436d0": {
+    "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+    "category": "ai_models",
+    "score": 29
+  },
+  "93131a4450f92c37": {
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "category": "ai_models",
+    "score": 48
+  },
+  "099bf05aa9bafc0c": {
+    "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+    "category": "ai_models",
+    "score": 46
+  },
+  "caa5919d08e4e4d2": {
+    "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+    "category": "ai_models",
+    "score": 39
+  },
+  "c85e11d24efd8f1e": {
+    "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+    "category": "ai_models",
+    "score": 54
+  },
+  "f0b47123ec8b2a29": {
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "category": "ai_models",
+    "score": 40
+  },
+  "f559b04aded90f9a": {
+    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+    "category": "ai_models",
+    "score": 39
+  },
+  "5dce3bd2ae2c5ffd": {
+    "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+    "category": "ai_models",
+    "score": 47
+  },
+  "a246836c1c1f5af5": {
+    "title": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
+    "category": "ai_models",
+    "score": 34
+  },
+  "a2ebc7277ca30320": {
+    "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+    "category": "ai_models",
+    "score": 44
+  },
+  "c7301bc7965775da": {
+    "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
+    "category": "ai_models",
+    "score": 50
+  },
+  "991bdb123171fa42": {
+    "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+    "category": "ai_models",
+    "score": 39
+  },
+  "48a636011fc2143b": {
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "category": "ai_models",
+    "score": 58
+  },
+  "ba175f504441d7ed": {
+    "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "f1132bd7959e61c1": {
+    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "category": "ai_models",
+    "score": 59
+  },
+  "c74b0130335a145b": {
+    "title": "WebSfM: photogrammetry in a browser tab",
+    "category": "ai_models",
+    "score": 44
+  },
+  "4358c3de27d354c4": {
+    "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+    "category": "ai_models",
+    "score": 51
+  },
+  "26766730232bf891": {
+    "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
+    "category": "ai_models",
+    "score": 18
+  },
+  "34a70c38a2af8329": {
+    "title": "Altria, Japan Tobacco Lift Imperial Bid to About \u00a329 Billion",
+    "category": "ai_models",
+    "score": 15
+  },
+  "598f876ca8889236": {
+    "title": "Kering Takes \u20ac1.2 Billion Impairment on 30% Valentino Stake",
+    "category": "ai_models",
+    "score": 10
+  },
+  "47e01875fca5074b": {
+    "title": "Copper Extends Rebound on Weaker Dollar and Supply Disruptions",
+    "category": "ai_models",
+    "score": 21
+  },
+  "5677a7cfb858ac85": {
+    "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
+    "category": "ai_models",
+    "score": 23
+  },
+  "5406659314c23685": {
+    "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
+    "category": "ai_models",
+    "score": 25
+  },
+  "aca3ba29c262105e": {
+    "title": "Norway\u2019s Wealth Fund Should Cut US Exposure, Its Former CEO Says",
+    "category": "ai_models",
+    "score": 19
+  },
+  "2ff7296a3774ab40": {
+    "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
+    "category": "ai_models",
+    "score": 10
+  },
+  "bd24e33e4b2caa4d": {
+    "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+    "category": "ai_models",
+    "score": 19
+  },
+  "c24bf59c4e51757f": {
+    "title": "Hong Kong Forms Quantum Finance Expert Group to Tackle Risks",
+    "category": "ai_models",
+    "score": 32
+  },
+  "c090be6f5edca181": {
+    "title": "Africa\u2019s Top Hoteliers Eye $200 Billion Tourism Opportunity",
+    "category": "ai_models",
+    "score": 27
+  },
+  "1f6bf026a02a13d8": {
+    "title": "Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
+    "category": "ai_models",
+    "score": 40
+  },
+  "b6681376925d4683": {
+    "title": "FTSE 100 Live: UK Stocks Dip to Miss Out on Broader Rally",
+    "category": "ai_models",
+    "score": 5
+  },
+  "a4a7e56bc0005467": {
+    "title": "US Senate Passes AI Chip Controls Aimed at China",
+    "category": "ai_models",
+    "score": 33
+  },
+  "f2e527f6518431d1": {
+    "title": "Mahdi: No Significant Shift of Wealth Out of UAE",
+    "category": "ai_models",
+    "score": 30
   }
 }
