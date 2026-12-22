@@ -95591,5 +95591,295 @@
     "title": "Albanese Faces Mounting Cybersecurity Concerns in Australia",
     "category": "ai_models",
     "score": 56
+  },
+  "10572976e106e312": {
+    "title": "Show HN: Inferazo \u2013 Open-source AI bots for your office, on your own models",
+    "category": "ai_models",
+    "score": 8
+  },
+  "2996033150526b0f": {
+    "title": "Show HN: DigitalWorker ships 4\u20136\u00d7 faster day one, pulls away as code stays clean",
+    "category": "ai_models",
+    "score": 10
+  },
+  "077168c3e6821e07": {
+    "title": "How the AI business model is evolving",
+    "category": "ai_models",
+    "score": 6
+  },
+  "f374f4b3cc7ab385": {
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "category": "ai_models",
+    "score": 11
+  },
+  "dedb81598ca01cc3": {
+    "title": "Claude won't convert cm to inches for me",
+    "category": "ai_models",
+    "score": 5
+  },
+  "36e03846b562290e": {
+    "title": "AI models are worse at reading analog clocks than humans",
+    "category": "ai_models",
+    "score": 11
+  },
+  "f989c99e65db4044": {
+    "title": "Show HN: Hyvector \u2013 a modern SVG editor, released at the worst possible time",
+    "category": "ai_models",
+    "score": 10
+  },
+  "f5b0b6a412266398": {
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+    "category": "ai_models",
+    "score": 47
+  },
+  "3e57df0c2cb89e2b": {
+    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+    "category": "ai_models",
+    "score": 42
+  },
+  "dba07c38de9fabaf": {
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "category": "ai_models",
+    "score": 58
+  },
+  "3a213d4779f265dc": {
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "category": "ai_models",
+    "score": 42
+  },
+  "c3ed542517850699": {
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+    "category": "ai_models",
+    "score": 63
+  },
+  "c2fc001fe7198dbd": {
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "category": "ai_models",
+    "score": 50
+  },
+  "fe063d05bed90543": {
+    "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+    "category": "ai_models",
+    "score": 51
+  },
+  "1b2d70380c03baba": {
+    "title": "Signals and Limits of Black-Box Text Watermark Detection",
+    "category": "ai_models",
+    "score": 51
+  },
+  "5587b34fdf24f12f": {
+    "title": "What Matters in Query-Agnostic Visual Token Compression",
+    "category": "ai_models",
+    "score": 48
+  },
+  "2cc4bbd6a0b8cf6a": {
+    "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+    "category": "ai_models",
+    "score": 51
+  },
+  "1db67be34c28f14c": {
+    "title": "GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+    "category": "ai_models",
+    "score": 54
+  },
+  "697d55a6b835206b": {
+    "title": "One Object, Many Forms: Equivariant Object Representations in Vision Foundation Models via Post-Training",
+    "category": "ai_models",
+    "score": 59
+  },
+  "198842552284049e": {
+    "title": "LLM Agents Can Beat Commercial EDA Tool from Scratch",
+    "category": "ai_models",
+    "score": 39
+  },
+  "0c6b75b644d86b60": {
+    "title": "$R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver",
+    "category": "ai_models",
+    "score": 35
+  },
+  "3aba35879259fa1f": {
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+    "category": "ai_models",
+    "score": 56
+  },
+  "f2d2087b3eaed9d8": {
+    "title": "SyncStream: Implicit Two-View Video Streaming",
+    "category": "ai_models",
+    "score": 35
+  },
+  "4a3b0cf28f6e4df1": {
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "category": "ai_models",
+    "score": 55
+  },
+  "30e2bee0fb89f314": {
+    "title": "scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python",
+    "category": "ai_models",
+    "score": 28
+  },
+  "83b6f1f533aa3844": {
+    "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+    "category": "ai_models",
+    "score": 41
+  },
+  "2adac0803d9de91d": {
+    "title": "LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection",
+    "category": "ai_models",
+    "score": 44
+  },
+  "418e34727895c58f": {
+    "title": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+    "category": "ai_models",
+    "score": 50
+  },
+  "f874f5310bc58eb9": {
+    "title": "NutriMind: Personalized Dietary Analysis via Multimodal LLMs Grounded by Quantitative Nutrition Estimates",
+    "category": "ai_models",
+    "score": 50
+  },
+  "8ba703445e863a8d": {
+    "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
+    "category": "ai_models",
+    "score": 37
+  },
+  "1d96c5e1fa030dff": {
+    "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
+    "category": "ai_models",
+    "score": 32
+  },
+  "97e4460823cfb2f6": {
+    "title": "The Law in Force, Not Yet Online: A Staged Evaluation of German Legislative Consolidation",
+    "category": "ai_models",
+    "score": 32
+  },
+  "f0d10c2831494cc6": {
+    "title": "Opening an OpenAI Office in Canada",
+    "category": "ai_models",
+    "score": 15
+  },
+  "99300aecd015a014": {
+    "title": "20VC x SaaStr: The 2026 Startup Awards. Karp vs. Dario, Snowflake\u2019s Comeback, and Why the Best B2B Agent We Used Is One We Built",
+    "category": "ai_models",
+    "score": 24
+  },
+  "75ad40258572f5dc": {
+    "title": "We Graded 1,436 B2B Apps With 5 AI Agents. Most Are Not Built for the Buyer That Is Coming.",
+    "category": "ai_models",
+    "score": 31
+  },
+  "434cf346cad42875": {
+    "title": "4 shifts social-savvy brands are making in their marketing",
+    "category": "ai_models",
+    "score": 21
+  },
+  "6b57fc01cded3e12": {
+    "title": "How P&G\u2019s new brand operating system scales marketing with agentic AI",
+    "category": "ai_models",
+    "score": 25
+  },
+  "b6095022cb24b152": {
+    "title": "AI agents for CRM: What they do and how to use them",
+    "category": "ai_models",
+    "score": 24
+  },
+  "9b477168eaddfa08": {
+    "title": "Are we in the middle of the next crypto war?",
+    "category": "ai_models",
+    "score": 21
+  },
+  "fd11a2c641581e40": {
+    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+    "category": "ai_models",
+    "score": 18
+  },
+  "9c086ecd1832ab7a": {
+    "title": "US Consumer Confidence Drops, Reversing Post-Election Gains",
+    "category": "ai_models",
+    "score": 22
+  },
+  "7cb12840f4d60388": {
+    "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
+    "category": "ai_models",
+    "score": 24
+  },
+  "bbc9ade1ac442fd2": {
+    "title": "S&P 500 Set to Snap Four-Day Advance on Stricter Chip Rules",
+    "category": "ai_models",
+    "score": 21
+  },
+  "d8dd037297a743e0": {
+    "title": "Lloyds Named \u2018Irrevocable\u2019 Partner for Giant PNG Copper Mine",
+    "category": "ai_models",
+    "score": 20
+  },
+  "d4e8222bb7bd6be4": {
+    "title": "Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs",
+    "category": "ai_models",
+    "score": 23
+  },
+  "20d8976e1a356506": {
+    "title": "AI Shopping Goes Mainstream, With a Catch",
+    "category": "ai_models",
+    "score": 42
+  },
+  "67d97e2da27305d7": {
+    "title": "UK Grid Operator Faces \u00a3500 Million Funding Gap as Costs Soar",
+    "category": "ai_models",
+    "score": 14
+  },
+  "f69e2e215422675c": {
+    "title": "UK Data Strengthens Benign End to Year",
+    "category": "ai_models",
+    "score": 13
+  },
+  "9a53366223e1e1ee": {
+    "title": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears",
+    "category": "ai_models",
+    "score": 17
+  },
+  "23350d13ca280c3c": {
+    "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
+    "category": "ai_models",
+    "score": 27
+  },
+  "79a677da4b7032a8": {
+    "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+    "category": "ai_models",
+    "score": 31
+  },
+  "a59a7f6f9d1694ac": {
+    "title": "India Drops Rule Making Global Funds Reveal Ultimate Owners",
+    "category": "ai_models",
+    "score": 30
+  },
+  "4f840e1f35fcd3a0": {
+    "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
+    "category": "ai_models",
+    "score": 23
+  },
+  "3154908cb4f5f655": {
+    "title": "Italy\u2019s \u20ac2 Billion Ukraine Defense Package Includes Eurofighters",
+    "category": "ai_models",
+    "score": 16
+  },
+  "76844fd193d853f2": {
+    "title": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
+    "category": "ai_models",
+    "score": 21
+  },
+  "38f34b035fd20662": {
+    "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+    "category": "ai_models",
+    "score": 21
+  },
+  "98f1e22b39d0c726": {
+    "title": "More Australians Selling Homes at Loss as Property Prices Tumble",
+    "category": "ai_models",
+    "score": 15
+  },
+  "f32893ccbbd346b2": {
+    "title": "What\u2019s !important Newsletter #24",
+    "category": "ai_models",
+    "score": 19
   }
 }
