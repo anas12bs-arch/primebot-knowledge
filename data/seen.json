@@ -95351,5 +95351,245 @@
     "title": "YouTube is making collaborations more visible on channels that don\u2019t belong to the video owner",
     "category": "ai_models",
     "score": 33
+  },
+  "aefdf39ec320a016": {
+    "title": "Ask HN: Has anyone found a decent way of immortalising 'chats' alongside code?",
+    "category": "ai_models",
+    "score": 8
+  },
+  "aaeb30176eec6668": {
+    "title": "PRC introduces export controls for open-weight models",
+    "category": "ai_models",
+    "score": 13
+  },
+  "ce831454d877ddef": {
+    "title": "Kimi K3.2 Flash Scores 43 on Artificial Analysis",
+    "category": "ai_models",
+    "score": 8
+  },
+  "f3265594f15fdbf3": {
+    "title": "Show HN: A token Exchange Rate board for AI models",
+    "category": "ai_models",
+    "score": 9
+  },
+  "be72eaf8e9791278": {
+    "title": "Show HN: Ursa Agent \u2013 a free task scheduler for Windows",
+    "category": "ai_models",
+    "score": 7
+  },
+  "52f2f8e42c5e968c": {
+    "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+    "category": "ai_models",
+    "score": 41
+  },
+  "0cda3e8b432f6f1e": {
+    "title": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
+    "category": "ai_models",
+    "score": 48
+  },
+  "e843cb163e5131db": {
+    "title": "Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning",
+    "category": "ai_models",
+    "score": 38
+  },
+  "70109c99572ee539": {
+    "title": "ARTS: Autoregressive Reconstruction of Hidden Trees in Particle Physics and Beyond",
+    "category": "ai_models",
+    "score": 44
+  },
+  "88d8b91948d12667": {
+    "title": "SuperStream: Incremental Superquadric Decomposition from Egocentric Videos",
+    "category": "ai_models",
+    "score": 56
+  },
+  "714d0f67504d07a7": {
+    "title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+    "category": "ai_models",
+    "score": 49
+  },
+  "532821252623edac": {
+    "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+    "category": "ai_models",
+    "score": 51
+  },
+  "89aff019c84bf9bf": {
+    "title": "TopoRadar: Learning Persistent Topological Structure for Multi-View Radar Semantic Segmentation",
+    "category": "ai_models",
+    "score": 49
+  },
+  "df1d1080a2957182": {
+    "title": "SPORE: Semantic-Aware Global Post-Training for Reusable Single-Cell Representations",
+    "category": "ai_models",
+    "score": 46
+  },
+  "9d6b8aab03ef87b0": {
+    "title": "Plug-and-Compress with Frozen-model Inversion via per-eXAmple overfitted Token Embeddings",
+    "category": "ai_models",
+    "score": 58
+  },
+  "6f0f14cd5e0f6eaf": {
+    "title": "On the Interaction of Tokens in a Dynamic Field",
+    "category": "ai_models",
+    "score": 50
+  },
+  "69ba41cca303def1": {
+    "title": "Learning Distance for Short and Long Contexts: Shared Token Coordinates and Query-Key Caps",
+    "category": "ai_models",
+    "score": 46
+  },
+  "efb1d5a1643db44f": {
+    "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+    "category": "ai_models",
+    "score": 38
+  },
+  "8fafa76471d0b567": {
+    "title": "Evaluating Failure Modes in Automated Vestibular Schwannoma Segmentation",
+    "category": "ai_models",
+    "score": 32
+  },
+  "705ba1a3a9c90d55": {
+    "title": "Safe Policy Improvement From Abstracted Observations: Reliable Offline Reinforcement Learning at Scale",
+    "category": "ai_models",
+    "score": 33
+  },
+  "e46a27548a400a7f": {
+    "title": "Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings",
+    "category": "ai_models",
+    "score": 50
+  },
+  "1bcf04e275a7c7e1": {
+    "title": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+    "category": "ai_models",
+    "score": 52
+  },
+  "a0f5ce31b24cdeab": {
+    "title": "Filling Long Gaps in Wind and Irradiance Records with a Global Temporal Fusion Transformer",
+    "category": "ai_models",
+    "score": 35
+  },
+  "05ecb21ea781ce22": {
+    "title": "Formal Theorem Proving with Lean World Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "74f25a51216fab8c": {
+    "title": "Behavioral Change Supervision for Sequential Decision Making",
+    "category": "ai_models",
+    "score": 39
+  },
+  "673a5d1d045dd278": {
+    "title": "VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering",
+    "category": "ai_models",
+    "score": 45
+  },
+  "50e3dccfe5ad81b7": {
+    "title": "Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model",
+    "category": "ai_models",
+    "score": 42
+  },
+  "4203c3fc63107bf2": {
+    "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
+    "category": "ai_models",
+    "score": 46
+  },
+  "453492914b3e0d37": {
+    "title": "Beyond Source Agreement: Tracing Facts in Multimodal Telephone Games",
+    "category": "ai_models",
+    "score": 57
+  },
+  "99772ec22309512e": {
+    "title": "Simulator-to-Simulator Gap of Learned Quadrotor Swarms",
+    "category": "ai_models",
+    "score": 31
+  },
+  "8d12fe1fc95325c9": {
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "category": "ai_models",
+    "score": 14
+  },
+  "31c79dab7bc7d6f6": {
+    "title": "Australian Miner PLS Eyes More Lithium Sales in Spot Market",
+    "category": "ai_models",
+    "score": 22
+  },
+  "5c84c981bad9ff62": {
+    "title": "Reckitt Trims Revenue Outlook on Falling Demand in China",
+    "category": "ai_models",
+    "score": 18
+  },
+  "1b2c6c421f6407fe": {
+    "title": "CITIC Securities Unit Debuts GIFT City Stock Futures",
+    "category": "ai_models",
+    "score": 19
+  },
+  "fff58e2a765e5379": {
+    "title": "Radiant World Founder on Fraud Allegations",
+    "category": "ai_models",
+    "score": 34
+  },
+  "84ee24dda6845f9f": {
+    "title": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
+    "category": "ai_models",
+    "score": 20
+  },
+  "ccf633b392a0ec25": {
+    "title": "Eisenkot To Meet Trump on Iran, US Congress Passes China Chip Curbs",
+    "category": "ai_models",
+    "score": 37
+  },
+  "9351d1c6728a7387": {
+    "title": "UK Government Borrowed Less Than Forecast in November",
+    "category": "ai_models",
+    "score": 12
+  },
+  "58feffd8cd38f0eb": {
+    "title": "Israel\u2019s Eisenkot to Meet Trump Later Tuesday",
+    "category": "ai_models",
+    "score": 21
+  },
+  "14f806a3ac6d1ccd": {
+    "title": "FTSE 100 Live: UK GDP Revised Lower in Third Quarter as Housebuilding Drags",
+    "category": "ai_models",
+    "score": 7
+  },
+  "1ee61b82feff5f5a": {
+    "title": "Investors Bet on European Diversified Mining Stocks After Slump",
+    "category": "ai_models",
+    "score": 29
+  },
+  "8131e12ff67d81e8": {
+    "title": "Best and Worst UK Stocks of 2026: AI Winners, Battered Builders",
+    "category": "ai_models",
+    "score": 20
+  },
+  "0d18a8acdd05fa7e": {
+    "title": "Top Polish Arms Producer PGZ Eyes Takeovers on NATO\u2019s Eastern Flank",
+    "category": "ai_models",
+    "score": 17
+  },
+  "4a5dd6096bcb5c36": {
+    "title": "US Passes Sweeping Chip Curbs Aimed at China",
+    "category": "ai_models",
+    "score": 31
+  },
+  "37076ff2d3e128c4": {
+    "title": "US Chip Curb Bill Heads to Trump After House Passage",
+    "category": "ai_models",
+    "score": 31
+  },
+  "1136b985fb99fb37": {
+    "title": "Copper Wavers Near $12,000 a Ton as Traders Weigh Supply Risks",
+    "category": "ai_models",
+    "score": 18
+  },
+  "4e590576f744aaab": {
+    "title": "Hungary\u2019s Sizzling Shares Head Into 2027 With Gains Seen Slowing",
+    "category": "ai_models",
+    "score": 30
+  },
+  "d8bcd427503ff9d2": {
+    "title": "Albanese Faces Mounting Cybersecurity Concerns in Australia",
+    "category": "ai_models",
+    "score": 56
   }
 }
