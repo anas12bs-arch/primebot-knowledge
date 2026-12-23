@@ -96126,5 +96126,245 @@
     "title": "Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why",
     "category": "ai_models",
     "score": 43
+  },
+  "65f433e1a3f8c51d": {
+    "title": "AI models don't predict markets, they remember them",
+    "category": "ai_models",
+    "score": 11
+  },
+  "59e4b68837782654": {
+    "title": "Ask HN: What would happen if AI was blocked in your environment?",
+    "category": "ai_models",
+    "score": 7
+  },
+  "7381691c334dbd7d": {
+    "title": "Don't run your agent loop in the code sandbox",
+    "category": "ai_models",
+    "score": 5
+  },
+  "99aea0a7509766fb": {
+    "title": "Show HN: PCB/DC \u2013 Python-to-KiCad PCB compiler with automatic placement, routing",
+    "category": "ai_models",
+    "score": 9
+  },
+  "a33b667f5aa6d371": {
+    "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+    "category": "ai_models",
+    "score": 41
+  },
+  "353ce40a1ce53e51": {
+    "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+    "category": "ai_models",
+    "score": 42
+  },
+  "1c95c2a9cf728050": {
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "category": "ai_models",
+    "score": 42
+  },
+  "8fa3eb19cadd91d3": {
+    "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+    "category": "ai_models",
+    "score": 41
+  },
+  "d0b16de04ed73cc3": {
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "category": "ai_models",
+    "score": 54
+  },
+  "14c92ee051538245": {
+    "title": "VOVR: Effective Vision-Only Video Restoration",
+    "category": "ai_models",
+    "score": 43
+  },
+  "4c72112d6f64fdd5": {
+    "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+    "category": "ai_models",
+    "score": 49
+  },
+  "7fe8975bc634efee": {
+    "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+    "category": "ai_models",
+    "score": 54
+  },
+  "d31855cf6e2cf081": {
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "category": "ai_models",
+    "score": 55
+  },
+  "0aff3f5cc476b33e": {
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+    "category": "ai_models",
+    "score": 50
+  },
+  "33350c47223d6185": {
+    "title": "CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps",
+    "category": "ai_models",
+    "score": 55
+  },
+  "a4c01c3348a8cb44": {
+    "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+    "category": "ai_models",
+    "score": 45
+  },
+  "ca916b4806d5780a": {
+    "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+    "category": "ai_models",
+    "score": 51
+  },
+  "6581cb2517cee8d6": {
+    "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+    "category": "ai_models",
+    "score": 43
+  },
+  "3da1fcd707b0efbb": {
+    "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+    "category": "ai_models",
+    "score": 46
+  },
+  "60c3ff5546568cbb": {
+    "title": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
+    "category": "ai_models",
+    "score": 55
+  },
+  "08975d93c1ac95bd": {
+    "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
+    "category": "ai_models",
+    "score": 47
+  },
+  "1183a401b9de7e19": {
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "category": "ai_models",
+    "score": 52
+  },
+  "482a7701cd403143": {
+    "title": "Frontier Models are Strong Closed-Loop Drivers",
+    "category": "ai_models",
+    "score": 51
+  },
+  "5a37c05cabadc0dd": {
+    "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+    "category": "ai_models",
+    "score": 41
+  },
+  "47d93693813ab13a": {
+    "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+    "category": "ai_models",
+    "score": 43
+  },
+  "f822b40890838517": {
+    "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+    "category": "ai_models",
+    "score": 35
+  },
+  "f4cbd3cbaceb4349": {
+    "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+    "category": "ai_models",
+    "score": 38
+  },
+  "15ad631fc74f9892": {
+    "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+    "category": "ai_models",
+    "score": 59
+  },
+  "62f3b99476aa9ae7": {
+    "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+    "category": "ai_models",
+    "score": 45
+  },
+  "062a1bb3f563b84b": {
+    "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+    "category": "ai_models",
+    "score": 16
+  },
+  "ff0cd30b1584e34f": {
+    "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+    "category": "ai_models",
+    "score": 22
+  },
+  "c29ef830cff7191b": {
+    "title": "British Tin Can Fights for Its Own Survival",
+    "category": "ai_models",
+    "score": 15
+  },
+  "8b202d0ea34e3918": {
+    "title": "European Gas Fluctuates",
+    "category": "ai_models",
+    "score": 26
+  },
+  "66a4ed5622e46ae0": {
+    "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
+    "category": "ai_models",
+    "score": 16
+  },
+  "4e957d24026e173e": {
+    "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+    "category": "ai_models",
+    "score": 38
+  },
+  "8726cb8a56cf4df4": {
+    "title": "World Bank Approves $400 Million Budget Support for Senegal",
+    "category": "ai_models",
+    "score": 24
+  },
+  "dc8206015bb95e6a": {
+    "title": "UK\u2019s FTSE 100 Offers a Haven from Tech Stock Turmoil",
+    "category": "ai_models",
+    "score": 10
+  },
+  "97e2133c5d3bc171": {
+    "title": "Trump and Xi in 2026: Four Summits, Few Breakthroughs",
+    "category": "ai_models",
+    "score": 26
+  },
+  "20205f29054bf75e": {
+    "title": "What's Behind Louis Vuitton's Weakness in China?",
+    "category": "ai_models",
+    "score": 29
+  },
+  "cecff9f0986429a6": {
+    "title": "Bathla Founders Mount Bid to Regain Control of Failed Developer",
+    "category": "ai_models",
+    "score": 18
+  },
+  "a17c70ab94463aba": {
+    "title": "Industrial Metals Fall as Risk Appetite Sags in Wider Markets",
+    "category": "ai_models",
+    "score": 19
+  },
+  "19b3df7dc2a25d46": {
+    "title": "Trump Signals Reservation on China Chip Curbs",
+    "category": "ai_models",
+    "score": 31
+  },
+  "598738b413d2af43": {
+    "title": "Trump Boxed In on New US Chip Curbs as Allies Raise Concerns",
+    "category": "ai_models",
+    "score": 33
+  },
+  "9de3c393d0529075": {
+    "title": "FTSE 100 Joins Broad European Stocks Rally - Live Updates",
+    "category": "ai_models",
+    "score": 10
+  },
+  "e13b35850603e276": {
+    "title": "Efron: Eisenkot Has Opportunity to Reset US-Israel Ties",
+    "category": "ai_models",
+    "score": 35
+  },
+  "6bd7c32d7e210030": {
+    "title": "Dubai Developer Azizi Said to Explore $900M Financing",
+    "category": "ai_models",
+    "score": 31
+  },
+  "e726ad07d201888e": {
+    "title": "Seychelles Central Bank Holds Key Interest Rate at 1.75% for 1Q",
+    "category": "ai_models",
+    "score": 15
+  },
+  "3212c3adb287046c": {
+    "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
+    "category": "ai_models",
+    "score": 13
   }
 }
