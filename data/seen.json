@@ -96756,5 +96756,240 @@
     "title": "Walmart is putting creators to work for major retail brands",
     "category": "ai_models",
     "score": 43
+  },
+  "cce3a03eeec48e4a": {
+    "title": "Kilatis \u2013 Agentic OSINT for deep, source-linked people research",
+    "category": "ai_models",
+    "score": 10
+  },
+  "32e2e7526282fa04": {
+    "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
+    "category": "ai_models",
+    "score": 9
+  },
+  "4608e266a540b5bb": {
+    "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+    "category": "ai_models",
+    "score": 38
+  },
+  "ad94cb38fa10d42e": {
+    "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+    "category": "ai_models",
+    "score": 54
+  },
+  "b488cb3f4164b852": {
+    "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+    "category": "ai_models",
+    "score": 45
+  },
+  "4d044ecda83ddfc4": {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "category": "ai_models",
+    "score": 44
+  },
+  "06f0008ab193ec6e": {
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+    "category": "ai_models",
+    "score": 42
+  },
+  "d2cf893812f6d712": {
+    "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+    "category": "ai_models",
+    "score": 43
+  },
+  "bf640562e3145200": {
+    "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+    "category": "ai_models",
+    "score": 41
+  },
+  "3f3a5ad2b272a031": {
+    "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+    "category": "ai_models",
+    "score": 38
+  },
+  "38a69bae7803df2f": {
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "category": "ai_models",
+    "score": 52
+  },
+  "c97fa6b4b61802b5": {
+    "title": "ALBUM: Asset Localization By Unified Matching",
+    "category": "ai_models",
+    "score": 50
+  },
+  "a2ab5a1474659b91": {
+    "title": "The Harness: One Agent Harness for Anything that Acts",
+    "category": "ai_models",
+    "score": 37
+  },
+  "33ebb7215bb5af30": {
+    "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+    "category": "ai_models",
+    "score": 46
+  },
+  "219ab7a0ad731d16": {
+    "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+    "category": "ai_models",
+    "score": 49
+  },
+  "16bd0bb29ea613b3": {
+    "title": "A harness for evaluating coding agents that build surrogate models",
+    "category": "ai_models",
+    "score": 52
+  },
+  "13e49a70425f537e": {
+    "title": "Axisymmetry-informed Neural Operators",
+    "category": "ai_models",
+    "score": 42
+  },
+  "ac3ab2855667c023": {
+    "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+    "category": "ai_models",
+    "score": 53
+  },
+  "f8a558149dafc8c7": {
+    "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+    "category": "ai_models",
+    "score": 37
+  },
+  "c3e8ea3b6cf2d29c": {
+    "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+    "category": "ai_models",
+    "score": 36
+  },
+  "182864c417f6c0d3": {
+    "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+    "category": "ai_models",
+    "score": 47
+  },
+  "82f39acf1ef8677f": {
+    "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+    "category": "ai_models",
+    "score": 38
+  },
+  "44db430605cca4cd": {
+    "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+    "category": "ai_models",
+    "score": 54
+  },
+  "aba933fee96ae845": {
+    "title": "What Does Domain Knowledge Add to a Small Protein Language Model?",
+    "category": "ai_models",
+    "score": 40
+  },
+  "24dee59c41bb2b6b": {
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "category": "ai_models",
+    "score": 46
+  },
+  "b7078b14b4f1f41d": {
+    "title": "Gradient Descent is Optimal for Nonconvex Optimization when $d \\geq 7$",
+    "category": "ai_models",
+    "score": 38
+  },
+  "63084063eea8eaeb": {
+    "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+    "category": "ai_models",
+    "score": 31
+  },
+  "4fab33da78714cc2": {
+    "title": "A Sonnet for Another Machine",
+    "category": "ai_models",
+    "score": 21
+  },
+  "1cc0345fc45a9f5e": {
+    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+    "category": "ai_models",
+    "score": 15
+  },
+  "dab7c7ab0f4b3bf6": {
+    "title": "Stocks Aren't Egregiously Overvalued: Market Analysis",
+    "category": "ai_models",
+    "score": 17
+  },
+  "acd20c47afe87abf": {
+    "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
+    "category": "ai_models",
+    "score": 29
+  },
+  "7b423a9038c8c962": {
+    "title": "Zimbabwe Considers Lithium Export Permits for Certain Miners",
+    "category": "ai_models",
+    "score": 17
+  },
+  "f851be38e0f10780": {
+    "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+    "category": "ai_models",
+    "score": 23
+  },
+  "edfc6af8d60353cb": {
+    "title": "\u00a330 Billion Imperial Brands Bid Brings FTSE 100\u2019s Biggest Deal Since 2018 Closer",
+    "category": "ai_models",
+    "score": 14
+  },
+  "da56ee7b03226510": {
+    "title": "US and China Play Truce or Dare With Chips and Rare Earths",
+    "category": "ai_models",
+    "score": 32
+  },
+  "951201a0e0af8bb2": {
+    "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+    "category": "ai_models",
+    "score": 41
+  },
+  "8df478e964746652": {
+    "title": "FTSE 100 Extends Festive Rally as Imperial Brands Bounces - Live Updates",
+    "category": "ai_models",
+    "score": 11
+  },
+  "a24935f1e31d55a8": {
+    "title": "Diverging Outlooks for European Equities in 2027",
+    "category": "ai_models",
+    "score": 33
+  },
+  "7e083d56f31cf04e": {
+    "title": "Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties",
+    "category": "ai_models",
+    "score": 29
+  },
+  "543bc11036c7f5be": {
+    "title": "Grounded SpiceJet Faces Loss of All Its Boeing Jets Within Weeks",
+    "category": "ai_models",
+    "score": 23
+  },
+  "66a4ede8e3c6745f": {
+    "title": "Botswana's Diamond Dilemma: What Comes Next?",
+    "category": "ai_models",
+    "score": 46
+  },
+  "cc92861220182bfc": {
+    "title": "Edward Enninful on Leaving Vogue and the \u201890s",
+    "category": "ai_models",
+    "score": 13
+  },
+  "7b27b040c7136f35": {
+    "title": "India's Bank Reforms Hinge on Investor Confidence",
+    "category": "ai_models",
+    "score": 34
+  },
+  "a46a33c95b59fb26": {
+    "title": "Can JSW Become India's Next Car Giant?",
+    "category": "ai_models",
+    "score": 25
+  },
+  "44cd29eb1954b9eb": {
+    "title": "US Says China Trade Truce Extended for Six Months",
+    "category": "ai_models",
+    "score": 33
+  },
+  "2b2b081da2a21ab3": {
+    "title": "Corn Edges Higher on Strong US Export Sales and Ethanol Output",
+    "category": "ai_models",
+    "score": 22
+  },
+  "66af57e49ac43261": {
+    "title": "Nissan Jumps on Reports of Honda Merger Talk",
+    "category": "ai_models",
+    "score": 24
   }
 }
