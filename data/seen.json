@@ -97181,5 +97181,160 @@
     "title": "Mexico\u2019s Utility Grants Approval To 46 Renewable Energy Projects",
     "category": "ai_models",
     "score": 26
+  },
+  "c2c685847bd79dd1": {
+    "title": "Show HN: Transcript Generator \u2013 Zero-storage audio/video and URL to text",
+    "category": "ai_models",
+    "score": 8
+  },
+  "d9d5592f30024844": {
+    "title": "Ask HN: Folks who post on Show HN, how do you handle spam?",
+    "category": "ai_models",
+    "score": 4
+  },
+  "34f86ead7f44edaf": {
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+    "category": "ai_models",
+    "score": 54
+  },
+  "7c3022ae4a560e15": {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "category": "ai_models",
+    "score": 43
+  },
+  "4a5df7a8652c5122": {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "category": "ai_models",
+    "score": 53
+  },
+  "069067158b6c6cff": {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "category": "ai_models",
+    "score": 34
+  },
+  "faadee1b597daca6": {
+    "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+    "category": "ai_models",
+    "score": 47
+  },
+  "0b000f85d4ea6552": {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "category": "ai_models",
+    "score": 44
+  },
+  "578d280ba96f9bec": {
+    "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+    "category": "ai_models",
+    "score": 43
+  },
+  "fde48c65bd321c73": {
+    "title": "Strongly Language-Centric Causal World Models",
+    "category": "ai_models",
+    "score": 37
+  },
+  "8482e921980c3ff9": {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "category": "ai_models",
+    "score": 38
+  },
+  "2dd1960717702ba6": {
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "category": "ai_models",
+    "score": 52
+  },
+  "ecf23ce3c6ca4c2e": {
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "category": "ai_models",
+    "score": 47
+  },
+  "67437041ba2463b0": {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "category": "ai_models",
+    "score": 54
+  },
+  "6bee473bee37275e": {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "category": "ai_models",
+    "score": 34
+  },
+  "46c7cc2a346a8b7b": {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "category": "ai_models",
+    "score": 37
+  },
+  "7df801d5b4e96020": {
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "category": "ai_models",
+    "score": 36
+  },
+  "f2d3beb8f80b4ce6": {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "category": "ai_models",
+    "score": 40
+  },
+  "1c3f3c7a3e46f021": {
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "category": "ai_models",
+    "score": 56
+  },
+  "62d1c4863bf685b9": {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "category": "ai_models",
+    "score": 50
+  },
+  "0cfb3f26a7f1620f": {
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "category": "ai_models",
+    "score": 13
+  },
+  "2a4b981de9d58a74": {
+    "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+    "category": "ai_models",
+    "score": 46
+  },
+  "d839fd52c169fcfa": {
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "category": "ai_models",
+    "score": 45
+  },
+  "9a8965797623c133": {
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+    "category": "ai_models",
+    "score": 54
+  },
+  "a3b0e67adbc6cb6e": {
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "category": "ai_models",
+    "score": 20
+  },
+  "d48c05d215a6e186": {
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "category": "ai_models",
+    "score": 37
+  },
+  "cd765837b31c77ae": {
+    "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+    "category": "ai_models",
+    "score": 38
+  },
+  "f4fe72f8797ae5b3": {
+    "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+    "category": "ai_models",
+    "score": 18
+  },
+  "21ab86c08295ece4": {
+    "title": "China Stocks Erase Rally Sparked by Authorities\u2019 Rare Midday Vow",
+    "category": "ai_models",
+    "score": 26
+  },
+  "44b3f8fe55560883": {
+    "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+    "category": "ai_models",
+    "score": 24
+  },
+  "e10e8df58524fa4e": {
+    "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+    "category": "ai_models",
+    "score": 16
   }
 }
