@@ -98236,5 +98236,255 @@
     "title": "Night just scored its first major athlete client",
     "category": "ai_models",
     "score": 38
+  },
+  "ed9098a7bc84453f": {
+    "title": "Show HN: Trapman \u2013 Endless honeypot maze for AI attack agents like ARTEX",
+    "category": "ai_models",
+    "score": 7
+  },
+  "5f7be6b405c87c77": {
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "category": "ai_models",
+    "score": 13
+  },
+  "9bc45cc833e1933f": {
+    "title": "Show HN: NeuroLens \u2013 A hook-free mechanistic interpretability toolkit",
+    "category": "ai_models",
+    "score": 6
+  },
+  "2c26144cb807bbfc": {
+    "title": "What if the problem with generative AI isnt Model Size",
+    "category": "ai_models",
+    "score": 6
+  },
+  "4473641c78c06291": {
+    "title": "Show HN: Relay - Route each AI agent task to the right model",
+    "category": "ai_models",
+    "score": 7
+  },
+  "505dd6e50643f69f": {
+    "title": "Show HN: Japan AI List, an Automatic Tracker and Directory of Japan's AI Market",
+    "category": "ai_models",
+    "score": 10
+  },
+  "eb78dec69a478d94": {
+    "title": "Can America beat China in open AI models?",
+    "category": "ai_models",
+    "score": 7
+  },
+  "fb2ca86952ecfeb0": {
+    "title": "Show HN: Efimera \u2013 I wrote an OS to run Python",
+    "category": "ai_models",
+    "score": 5
+  },
+  "58c0bacd0676b532": {
+    "title": "Show HN: Distributed AI Inference",
+    "category": "ai_models",
+    "score": 5
+  },
+  "04dbfed9b92dd2c8": {
+    "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+    "category": "ai_models",
+    "score": 60
+  },
+  "14f11aea906426d7": {
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "category": "ai_models",
+    "score": 46
+  },
+  "7dfecd6a52f2039d": {
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "category": "ai_models",
+    "score": 57
+  },
+  "db8d670f3e931245": {
+    "title": "Beyond Invariance: Learning Typed Multiview Representations",
+    "category": "ai_models",
+    "score": 48
+  },
+  "5e39d6c0467262f8": {
+    "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
+    "category": "ai_models",
+    "score": 51
+  },
+  "399358e88b5c2702": {
+    "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+    "category": "ai_models",
+    "score": 49
+  },
+  "0c07fe0402a57acd": {
+    "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+    "category": "ai_models",
+    "score": 41
+  },
+  "138fd9190d938872": {
+    "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+    "category": "ai_models",
+    "score": 41
+  },
+  "643af2c2111e8f20": {
+    "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+    "category": "ai_models",
+    "score": 41
+  },
+  "c6eb423196c560ad": {
+    "title": "Inferring Purpose from Visual Gaze",
+    "category": "ai_models",
+    "score": 32
+  },
+  "2be130c344a90d47": {
+    "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+    "category": "ai_models",
+    "score": 48
+  },
+  "c7ad254146c61cd0": {
+    "title": "A predictive framework for non-stationary change-point detection",
+    "category": "ai_models",
+    "score": 37
+  },
+  "63350110c243c56d": {
+    "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+    "category": "ai_models",
+    "score": 40
+  },
+  "e26ba66c86db034b": {
+    "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+    "category": "ai_models",
+    "score": 53
+  },
+  "09706bd102e47b2b": {
+    "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+    "category": "ai_models",
+    "score": 49
+  },
+  "713d5d18e61b15f6": {
+    "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+    "category": "ai_models",
+    "score": 39
+  },
+  "118f7ff0be94d9a1": {
+    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+    "category": "ai_models",
+    "score": 45
+  },
+  "69e2804a26676a4e": {
+    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "category": "ai_models",
+    "score": 44
+  },
+  "d6ad65f47a04230c": {
+    "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+    "category": "ai_models",
+    "score": 53
+  },
+  "7b179f3228d8f3bd": {
+    "title": "VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos",
+    "category": "ai_models",
+    "score": 40
+  },
+  "1074c84653f3c9a1": {
+    "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+    "category": "ai_models",
+    "score": 37
+  },
+  "37250cd4df62e1bf": {
+    "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+    "category": "ai_models",
+    "score": 45
+  },
+  "278fb08f6dc65a08": {
+    "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+    "category": "ai_models",
+    "score": 40
+  },
+  "4bbfa7c6e9c29c47": {
+    "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+    "category": "ai_models",
+    "score": 38
+  },
+  "3f598545083891f5": {
+    "title": "CoDiet: What went wrong? A methodological retrospective",
+    "category": "ai_models",
+    "score": 46
+  },
+  "c77d1e904f8239aa": {
+    "title": "Banxico Loses Its Biggest Hawk as Credibility Concerns Mount",
+    "category": "ai_models",
+    "score": 22
+  },
+  "e3a9b31d4b54b4f1": {
+    "title": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
+    "category": "ai_models",
+    "score": 17
+  },
+  "f0a799bef4c59bc1": {
+    "title": "Oil\u2019s Slide Pushes Some Russian Crude Prices Below $50 a Barrel",
+    "category": "ai_models",
+    "score": 28
+  },
+  "f090f5c5d6a2dc6c": {
+    "title": "Fortress-Owned Poundstretcher Insolvency Filing Risks UK Jobs",
+    "category": "ai_models",
+    "score": 16
+  },
+  "eb0800dfba2a5a78": {
+    "title": "Subway, Wendy\u2019s, Outback Steakhouse Franchisees File for Bankruptcy in 2026",
+    "category": "ai_models",
+    "score": 15
+  },
+  "59c474ebf1c64d46": {
+    "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
+    "category": "ai_models",
+    "score": 16
+  },
+  "7ed3c8d4760bac89": {
+    "title": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
+    "category": "ai_models",
+    "score": 11
+  },
+  "1d55ae4b4a6655f6": {
+    "title": "European Stocks Pare Gains in Thin Trade as Oil Prices Climb",
+    "category": "ai_models",
+    "score": 21
+  },
+  "23ee48c55f0994ad": {
+    "title": "Treasuries Fall as Cuba Attack Fuels Fiscal, Inflation Fears",
+    "category": "ai_models",
+    "score": 15
+  },
+  "4a75a390741afb55": {
+    "title": "South Africa\u2019s Rand Hits Record Correlation With Gold Prices",
+    "category": "ai_models",
+    "score": 9
+  },
+  "5342bec50d5b4aed": {
+    "title": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades",
+    "category": "ai_models",
+    "score": 21
+  },
+  "79ba2a38ba985be8": {
+    "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
+    "category": "ai_models",
+    "score": 22
+  },
+  "7b027cf1127bd08e": {
+    "title": "China\u2019s Economic Support to Cuba Faces Test After US Strikes",
+    "category": "ai_models",
+    "score": 14
+  },
+  "fbef5c8c59371ece": {
+    "title": "Trump\u2019s Cuba Strikes Test US Primacy",
+    "category": "ai_models",
+    "score": 28
+  },
+  "198f926ec63f39bc": {
+    "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+    "category": "ai_models",
+    "score": 25
+  },
+  "1f3ea8443e24b1ce": {
+    "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+    "category": "ai_models",
+    "score": 28
   }
 }
