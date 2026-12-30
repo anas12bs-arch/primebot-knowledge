@@ -98736,5 +98736,245 @@
     "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
     "category": "ai_models",
     "score": 35
+  },
+  "660588b7f2aead60": {
+    "title": "Google warned top AI model, now raided by hackers, could cause 'harm at scale'",
+    "category": "ai_models",
+    "score": 10
+  },
+  "5bb4d518b30d48d2": {
+    "title": "Meta's Billion-Dollar Push to Gobble Up the Books",
+    "category": "ai_models",
+    "score": 7
+  },
+  "c2b8faef6c761ed5": {
+    "title": "Show HN: Fincept \u2013 open-source finance terminal operated by AI agents",
+    "category": "ai_models",
+    "score": 11
+  },
+  "40b87de179e1776d": {
+    "title": "Show HN: Wikis.ai \u2013 Ask once and compare answers from leading AI models",
+    "category": "ai_models",
+    "score": 9
+  },
+  "3910e8e752376366": {
+    "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
+    "category": "ai_models",
+    "score": 11
+  },
+  "f0abd71ad619b159": {
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "category": "ai_models",
+    "score": 53
+  },
+  "a6f3b118ba39f596": {
+    "title": "Imagine a World with an Evolving Panoramic Memory",
+    "category": "ai_models",
+    "score": 46
+  },
+  "1f7673e992b7a7be": {
+    "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+    "category": "ai_models",
+    "score": 47
+  },
+  "d201fcadab0e0808": {
+    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+    "category": "ai_models",
+    "score": 53
+  },
+  "07ec2fd3820bcb61": {
+    "title": "Toner: Improving Muon and AdamW with Input Geometry",
+    "category": "ai_models",
+    "score": 46
+  },
+  "f9d14b508a6b7a6e": {
+    "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+    "category": "ai_models",
+    "score": 48
+  },
+  "4f86d0fa6f156f3b": {
+    "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+    "category": "ai_models",
+    "score": 31
+  },
+  "df2b0830df85203f": {
+    "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+    "category": "ai_models",
+    "score": 59
+  },
+  "6430a185d2948d5e": {
+    "title": "Poisson Limits of Bernoulli Bandits",
+    "category": "ai_models",
+    "score": 33
+  },
+  "aaaef4b1aea8f099": {
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "category": "ai_models",
+    "score": 52
+  },
+  "7ffc01a0f8804e13": {
+    "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+    "category": "ai_models",
+    "score": 48
+  },
+  "7917f86fd15ae8b5": {
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "category": "ai_models",
+    "score": 44
+  },
+  "ccbddfb49452597b": {
+    "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+    "category": "ai_models",
+    "score": 44
+  },
+  "accbef8218230b9f": {
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "category": "ai_models",
+    "score": 52
+  },
+  "20f7e02d3c642e0c": {
+    "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+    "category": "ai_models",
+    "score": 63
+  },
+  "564c9e309dcef9b3": {
+    "title": "Grounding Video Understanding in 4D Motion Evidence",
+    "category": "ai_models",
+    "score": 52
+  },
+  "ea9f2a6be402abe5": {
+    "title": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
+    "category": "ai_models",
+    "score": 44
+  },
+  "80637f8511dfe445": {
+    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+    "category": "ai_models",
+    "score": 51
+  },
+  "bfcb9b7d589455f7": {
+    "title": "Neural networks in contact geometry",
+    "category": "ai_models",
+    "score": 32
+  },
+  "d6051b390eb40278": {
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "category": "ai_models",
+    "score": 50
+  },
+  "d87900492703d83f": {
+    "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+    "category": "ai_models",
+    "score": 58
+  },
+  "4bb02baad9d9e48e": {
+    "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+    "category": "ai_models",
+    "score": 46
+  },
+  "8cc368fda1c98094": {
+    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+    "category": "ai_models",
+    "score": 53
+  },
+  "be9b70695953c1c5": {
+    "title": "Extraction of Adverse Drug Events Using Knowledge-enhanced Transformer-based Models",
+    "category": "ai_models",
+    "score": 53
+  },
+  "2be6d21d46f55b27": {
+    "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+    "category": "ai_models",
+    "score": 35
+  },
+  "c09dc9b5b975768f": {
+    "title": "Rupee Eyes Worst Run in 25 Years as Refiners Resume Dollar Buys",
+    "category": "ai_models",
+    "score": 23
+  },
+  "97c176ba2dd8e228": {
+    "title": "Vietnam Allows Local Cryptocurrency Trading After Tough Year for Digital Assets",
+    "category": "ai_models",
+    "score": 23
+  },
+  "2dd3269b2d277408": {
+    "title": "Reckitt Settles Most Baby Formula Claims for Up to $425 Million",
+    "category": "ai_models",
+    "score": 15
+  },
+  "ab6dfda9443e05e3": {
+    "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
+    "category": "ai_models",
+    "score": 25
+  },
+  "697db9a716371f3f": {
+    "title": "Why Japan Is on Investors\u2019 Radar for 2027",
+    "category": "ai_models",
+    "score": 14
+  },
+  "2ad5bfb58d248518": {
+    "title": "South Africa Needs Another $715 Million for Student Funding",
+    "category": "ai_models",
+    "score": 14
+  },
+  "e6691fc4622b18ba": {
+    "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+    "category": "ai_models",
+    "score": 29
+  },
+  "f4fedc7bd18b052f": {
+    "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
+    "category": "ai_models",
+    "score": 22
+  },
+  "e771ac09438cdf77": {
+    "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
+    "category": "ai_models",
+    "score": 20
+  },
+  "998d7729c8c69357": {
+    "title": "Yen\u2019s Sudden Spike Puts Traders on Alert for Intervention",
+    "category": "ai_models",
+    "score": 27
+  },
+  "f37cc54f9bca3e15": {
+    "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+    "category": "ai_models",
+    "score": 19
+  },
+  "55726af8c4cbc982": {
+    "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+    "category": "ai_models",
+    "score": 13
+  },
+  "66add4cfcfab91e2": {
+    "title": "China Curbs \u2018Cash-for-Clunkers\u2019 Subsidy, Showing Stimulus Limits",
+    "category": "ai_models",
+    "score": 20
+  },
+  "f68082cf3543a927": {
+    "title": "Panama President Pushes Back on Trump's Canal Remark",
+    "category": "ai_models",
+    "score": 19
+  },
+  "b8a4ab97a0fe5d81": {
+    "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+    "category": "ai_models",
+    "score": 18
+  },
+  "34a99235509633d6": {
+    "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
+    "category": "ai_models",
+    "score": 24
+  },
+  "84025f26f31b9c72": {
+    "title": "Tonami Komuro \u201926: A Portfolio You Enter Through a Wall",
+    "category": "ai_models",
+    "score": 6
+  },
+  "be55f9447ad366f5": {
+    "title": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?",
+    "category": "ai_models",
+    "score": 37
   }
 }
