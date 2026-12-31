@@ -99406,5 +99406,230 @@
     "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 12/27/2026",
     "category": "ai_models",
     "score": 33
+  },
+  "1f5133343d7fca69": {
+    "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+    "category": "ai_models",
+    "score": 11
+  },
+  "2c538050095f5408": {
+    "title": "The state of Rust LLM inference",
+    "category": "ai_models",
+    "score": 5
+  },
+  "f9c642ba3118ea17": {
+    "title": "Running local AI models on my M1 MacBook Air",
+    "category": "ai_models",
+    "score": 7
+  },
+  "c9f659bdb59ae41f": {
+    "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+    "category": "ai_models",
+    "score": 41
+  },
+  "bcf6472083d8b13d": {
+    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+    "category": "ai_models",
+    "score": 53
+  },
+  "66faf4d954bcf4a2": {
+    "title": "Threat Protection Configuration for AI-Assisted Programming",
+    "category": "ai_models",
+    "score": 40
+  },
+  "869dbe17da09f5c3": {
+    "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+    "category": "ai_models",
+    "score": 54
+  },
+  "876e066e249edf0f": {
+    "title": "Steering and certified editing with nearest prototypes",
+    "category": "ai_models",
+    "score": 31
+  },
+  "b93c76506da953df": {
+    "title": "Loocas: a skillful small looped neural network for global weather forecasting",
+    "category": "ai_models",
+    "score": 55
+  },
+  "5db7dd24921948b4": {
+    "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+    "category": "ai_models",
+    "score": 65
+  },
+  "9d6fc4ceec9fdbb6": {
+    "title": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
+    "category": "ai_models",
+    "score": 43
+  },
+  "eb9e6369895e7982": {
+    "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+    "category": "ai_models",
+    "score": 34
+  },
+  "187ef7f3cf710695": {
+    "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+    "category": "ai_models",
+    "score": 38
+  },
+  "534ec586af17d3e4": {
+    "title": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+    "category": "ai_models",
+    "score": 28
+  },
+  "e11e9bd5a50961f3": {
+    "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
+    "category": "ai_models",
+    "score": 49
+  },
+  "51c65f9d108b6db5": {
+    "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+    "category": "ai_models",
+    "score": 49
+  },
+  "060d65232f3c5c50": {
+    "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+    "category": "ai_models",
+    "score": 39
+  },
+  "671316205d08174c": {
+    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+    "category": "ai_models",
+    "score": 46
+  },
+  "a3dfea8308bdc36c": {
+    "title": "Learning When to Forget at Long Contexts",
+    "category": "ai_models",
+    "score": 40
+  },
+  "6656becb948eb210": {
+    "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
+    "category": "ai_models",
+    "score": 27
+  },
+  "3351f2652d8c9dc7": {
+    "title": "Multiscale Label Manifolds for Label Distribution Learning",
+    "category": "ai_models",
+    "score": 31
+  },
+  "e692d1ab9a7be63c": {
+    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+    "category": "ai_models",
+    "score": 52
+  },
+  "e5878244af87a881": {
+    "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+    "category": "ai_models",
+    "score": 48
+  },
+  "a8742a8ba87e4b49": {
+    "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+    "category": "ai_models",
+    "score": 35
+  },
+  "e93e18fc6db59311": {
+    "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+    "category": "ai_models",
+    "score": 40
+  },
+  "18c4947045e05cc4": {
+    "title": "A Unified 3D Generation Model for the Agent Era",
+    "category": "ai_models",
+    "score": 50
+  },
+  "f897b7b3dad7e86a": {
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "category": "ai_models",
+    "score": 50
+  },
+  "2798ef1740f50d8f": {
+    "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+    "category": "ai_models",
+    "score": 51
+  },
+  "612fd2aeef3227a8": {
+    "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+    "category": "ai_models",
+    "score": 20
+  },
+  "a3490167aaec5348": {
+    "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+    "category": "ai_models",
+    "score": 27
+  },
+  "31928cf0bafbde14": {
+    "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+    "category": "ai_models",
+    "score": 8
+  },
+  "185f52bf113db2b5": {
+    "title": "Europe Is Importing LNG at Record Levels to Ease Supply Concerns",
+    "category": "ai_models",
+    "score": 23
+  },
+  "f0554eae615911fe": {
+    "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+    "category": "ai_models",
+    "score": 19
+  },
+  "5fe92290912da270": {
+    "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
+    "category": "ai_models",
+    "score": 22
+  },
+  "3bd4107a75309a07": {
+    "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+    "category": "ai_models",
+    "score": 7
+  },
+  "e51bb863f7a9d602": {
+    "title": "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
+    "category": "ai_models",
+    "score": 33
+  },
+  "24841e01cc9081ca": {
+    "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+    "category": "ai_models",
+    "score": 19
+  },
+  "46435f0fb110d1f9": {
+    "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
+    "category": "ai_models",
+    "score": 25
+  },
+  "21bbd0cffcfdec98": {
+    "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
+    "category": "ai_models",
+    "score": 35
+  },
+  "ed6ae1b6311c2164": {
+    "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
+    "category": "ai_models",
+    "score": 28
+  },
+  "8bc7a00a26cfc9ef": {
+    "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
+    "category": "ai_models",
+    "score": 21
+  },
+  "eb30871bf56db436": {
+    "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+    "category": "ai_models",
+    "score": 25
+  },
+  "1f112b4df6280f01": {
+    "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+    "category": "ai_models",
+    "score": 25
+  },
+  "758adb68bedcece0": {
+    "title": "Yes Bank Shares Fall After SMFG\u2019s $5.7 Billion Control Deal",
+    "category": "ai_models",
+    "score": 28
+  },
+  "6e080f45b54dab33": {
+    "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+    "category": "ai_models",
+    "score": 17
   }
 }
