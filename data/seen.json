@@ -99216,5 +99216,195 @@
     "title": "Uscreen wants to take a personal role in helping creators grow their careers. Meet the coaches making it happen.",
     "category": "ai_models",
     "score": 40
+  },
+  "30f34d0e3a79dbd3": {
+    "title": "Ask HN: Has your AI missed things People spotted easily?",
+    "category": "ai_models",
+    "score": 8
+  },
+  "92f14232c5cea8eb": {
+    "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+    "category": "ai_models",
+    "score": 53
+  },
+  "2dada35a06de2bbd": {
+    "title": "TCGSB: Tooth Contour-Guided Schr\u00f6dinger Bridge for Anatomy-Preserving Motion Artifact Correction in Oral CBCT",
+    "category": "ai_models",
+    "score": 40
+  },
+  "b09dba124b4ff4a0": {
+    "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+    "category": "ai_models",
+    "score": 44
+  },
+  "001a80a49eeb616b": {
+    "title": "Teaching Video Agents When and Where to Look with Counterfactual Information Gain",
+    "category": "ai_models",
+    "score": 50
+  },
+  "51f9fbee1ccd1212": {
+    "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+    "category": "ai_models",
+    "score": 70
+  },
+  "a8958528f99457ef": {
+    "title": "ChemScientistBench: can AI agents work as computational chemists?",
+    "category": "ai_models",
+    "score": 36
+  },
+  "796857a7e2bd71af": {
+    "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+    "category": "ai_models",
+    "score": 40
+  },
+  "dac7b3eb75e46ae9": {
+    "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+    "category": "ai_models",
+    "score": 43
+  },
+  "e95195545e49c540": {
+    "title": "Kill Matching: learning to generate structured data with killed Markov chains",
+    "category": "ai_models",
+    "score": 41
+  },
+  "15a43ae47ea6d8d9": {
+    "title": "Bus travel time prediction in mixed traffic: a multisource big data approach with multiple modelling strategies",
+    "category": "ai_models",
+    "score": 48
+  },
+  "c84ecd9dc175ff9e": {
+    "title": "Zero-Shot Generalization across Team Sizes and Agent Capabilities in Cooperative Multi-Agent Reinforcement Learning",
+    "category": "ai_models",
+    "score": 55
+  },
+  "c57bed70f78015ed": {
+    "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+    "category": "ai_models",
+    "score": 52
+  },
+  "891ef93a7b42bbbe": {
+    "title": "HyPhAICC v1.0: A Hybrid Physics-AI approach for probability fields advection, application to cloud cover nowcasting",
+    "category": "ai_models",
+    "score": 49
+  },
+  "b292f503640622f2": {
+    "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+    "category": "ai_models",
+    "score": 58
+  },
+  "bf7ca65e78e245c0": {
+    "title": "Automating Planning Research with AI Agents",
+    "category": "ai_models",
+    "score": 44
+  },
+  "d962b2957c8d9671": {
+    "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+    "category": "ai_models",
+    "score": 43
+  },
+  "d12adab8c80077a3": {
+    "title": "Not Every Loop Needs Every Bit: Adaptive Low-Bit Reuse for Looped Language Models",
+    "category": "ai_models",
+    "score": 43
+  },
+  "ca3b27af60bc71db": {
+    "title": "Physical-Prior-Guided Camera-Sonar Fusion for Underwater Metric Depth Estimation",
+    "category": "ai_models",
+    "score": 44
+  },
+  "9bbc2a528e04e8ca": {
+    "title": "What Heuristic Learning Leaves Behind",
+    "category": "ai_models",
+    "score": 44
+  },
+  "8bc6d167dc4d2c77": {
+    "title": "Adversarially Robust Failure Monitoring for Vision--Language--Action Policies",
+    "category": "ai_models",
+    "score": 50
+  },
+  "0bf1c2abcf396430": {
+    "title": "vCRIS: Cross-Layer Residual Signals for Runtime Safety Control in Large Language Models",
+    "category": "ai_models",
+    "score": 48
+  },
+  "cf046d1d0a7bd62f": {
+    "title": "Infographics as a Visual Language: Learning through Context and Reconstruction",
+    "category": "ai_models",
+    "score": 55
+  },
+  "a70075a61d55f5fa": {
+    "title": "Online Fair Division of Mixed Manna with Predictions",
+    "category": "ai_models",
+    "score": 27
+  },
+  "7b2edf56a9cb7f92": {
+    "title": "The Price of Batching in Top-k Selection",
+    "category": "ai_models",
+    "score": 28
+  },
+  "88a5edb838291063": {
+    "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
+    "category": "ai_models",
+    "score": 40
+  },
+  "4e6d42684b81482b": {
+    "title": "\u2018Dune: Part Three\u2019 Opens in China Despite Dalai Lama Costume Row",
+    "category": "ai_models",
+    "score": 14
+  },
+  "75f0235cd55f11df": {
+    "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+    "category": "ai_models",
+    "score": 13
+  },
+  "1ab1ee62e37a79f9": {
+    "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+    "category": "ai_models",
+    "score": 25
+  },
+  "de41aaf8f400dc0f": {
+    "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
+    "category": "ai_models",
+    "score": 16
+  },
+  "bdf6c2a8d09adc75": {
+    "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+    "category": "ai_models",
+    "score": 22
+  },
+  "f7f796abbcf38a58": {
+    "title": "China\u2019s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+    "category": "ai_models",
+    "score": 20
+  },
+  "f3e7572e16e22ab8": {
+    "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+    "category": "ai_models",
+    "score": 17
+  },
+  "f7853a7c698ad70c": {
+    "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+    "category": "ai_models",
+    "score": 18
+  },
+  "c80cb7b4da5bf66a": {
+    "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering\u00a0Lapses",
+    "category": "ai_models",
+    "score": 15
+  },
+  "e9b4ec982070faf1": {
+    "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+    "category": "ai_models",
+    "score": 26
+  },
+  "87c7262a9117863b": {
+    "title": "Top 50 Most Subscribed YouTube Channels Worldwide \u2022 Week Of 12/27/2026",
+    "category": "ai_models",
+    "score": 32
+  },
+  "f06fa32977210bc5": {
+    "title": "Top 50 Most Viewed YouTube Channels Worldwide \u2022 Week Of 12/27/2026",
+    "category": "ai_models",
+    "score": 33
   }
 }
