@@ -99801,5 +99801,185 @@
     "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
     "category": "ai_models",
     "score": 32
+  },
+  "98d36c247c7587b1": {
+    "title": "Apodex Flash \u2013 AI Foundation Model for Scientific Discovery",
+    "category": "ai_models",
+    "score": 11
+  },
+  "4c7fec7ac7e0cb77": {
+    "title": "AI Model FLOPs Utilization (MFU) Calculator",
+    "category": "ai_models",
+    "score": 4
+  },
+  "16c477528a287fec": {
+    "title": "Show HN: Pipolia \u2013 Your own little city that grows every day",
+    "category": "ai_models",
+    "score": 6
+  },
+  "d838278ca38c6350": {
+    "title": "Ostaurus \u2013 AI intake, 50/50 checkout, and client OS for custom automations",
+    "category": "ai_models",
+    "score": 9
+  },
+  "4635ccb57bb0a149": {
+    "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+    "category": "ai_models",
+    "score": 10
+  },
+  "dc989eb0b0f774ac": {
+    "title": "Show HN: WireOS \u2013 An X11 Homage in 2027",
+    "category": "ai_models",
+    "score": 3
+  },
+  "59e53b5a16dadd01": {
+    "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
+    "category": "ai_models",
+    "score": 6
+  },
+  "7a57d94fe1d50ce1": {
+    "title": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
+    "category": "ai_models",
+    "score": 9
+  },
+  "47f26fa2739fbfe5": {
+    "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+    "category": "ai_models",
+    "score": 51
+  },
+  "d5f0169f1eecafdf": {
+    "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+    "category": "ai_models",
+    "score": 50
+  },
+  "e4d03e45ef5b007f": {
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "category": "ai_models",
+    "score": 52
+  },
+  "44295dc8cead9f64": {
+    "title": "Clio: Long Video Generation with Memory Caching",
+    "category": "ai_models",
+    "score": 60
+  },
+  "d13c576016a7e25b": {
+    "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+    "category": "ai_models",
+    "score": 37
+  },
+  "43e43c293d47010b": {
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "category": "ai_models",
+    "score": 43
+  },
+  "23f9251392c906cc": {
+    "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+    "category": "ai_models",
+    "score": 42
+  },
+  "dde405ad1d82508d": {
+    "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+    "category": "ai_models",
+    "score": 35
+  },
+  "09c33e64ba8a5a9f": {
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "category": "ai_models",
+    "score": 54
+  },
+  "2731d3490af5e379": {
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "category": "ai_models",
+    "score": 41
+  },
+  "858fda9de5778746": {
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "category": "ai_models",
+    "score": 37
+  },
+  "cbba2f927473cd11": {
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "category": "ai_models",
+    "score": 40
+  },
+  "23aa2e6d35d86d90": {
+    "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "category": "ai_models",
+    "score": 42
+  },
+  "3c40c1d5be6ac8d2": {
+    "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+    "category": "ai_models",
+    "score": 42
+  },
+  "66ca2bff0f9d357a": {
+    "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+    "category": "ai_models",
+    "score": 63
+  },
+  "418117d7d517a6c0": {
+    "title": "Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+    "category": "ai_models",
+    "score": 59
+  },
+  "fbbf4ad31e52743f": {
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "category": "ai_models",
+    "score": 57
+  },
+  "aec83d532f2ddb6f": {
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "category": "ai_models",
+    "score": 43
+  },
+  "d0abe98f94c3ddfa": {
+    "title": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+    "category": "ai_models",
+    "score": 43
+  },
+  "26d99b9440cd9638": {
+    "title": "When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+    "category": "ai_models",
+    "score": 48
+  },
+  "178926eacc9c4fe8": {
+    "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+    "category": "ai_models",
+    "score": 44
+  },
+  "572f95d19d282986": {
+    "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+    "category": "ai_models",
+    "score": 43
+  },
+  "768f4e84f90c594e": {
+    "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+    "category": "ai_models",
+    "score": 43
+  },
+  "e8e813078126f449": {
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "category": "ai_models",
+    "score": 45
+  },
+  "58436d5ee5f2aebf": {
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "category": "ai_models",
+    "score": 44
+  },
+  "c8630a6913f54bd6": {
+    "title": "The Odd Lots 2026 AMA Episode",
+    "category": "ai_models",
+    "score": 4
+  },
+  "d4303144df7aebfb": {
+    "title": "Wall Street\u2019s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+    "category": "ai_models",
+    "score": 16
+  },
+  "ffa27dd901843eb3": {
+    "title": "Chinese Court Declares Evergrande\u2019s Main Onshore Unit Bankrupt",
+    "category": "ai_models",
+    "score": 19
   }
 }
