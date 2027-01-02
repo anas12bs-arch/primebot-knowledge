@@ -100091,5 +100091,45 @@
     "title": "Odd Lots: The Story of the Year That Was Overblown",
     "category": "ai_models",
     "score": 11
+  },
+  "ada4f1c280566388": {
+    "title": "The model ran out of tokens before its first word",
+    "category": "ai_models",
+    "score": 7
+  },
+  "4d16ad154ffc7a60": {
+    "title": "AI Has Dehumanized Me",
+    "category": "ai_models",
+    "score": 4
+  },
+  "f95c27d3864091cd": {
+    "title": "A Brief History of Modern AI Systems",
+    "category": "ai_models",
+    "score": 9
+  },
+  "01155a235fef3e66": {
+    "title": "A modest proposal: Leave the AI out of email",
+    "category": "ai_models",
+    "score": 8
+  },
+  "f735d4b585f2b502": {
+    "title": "US, Israel Reignite Iran Conflict: What We Know So Far (Video)",
+    "category": "ai_models",
+    "score": 3
+  },
+  "6dd620847c99193f": {
+    "title": "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts",
+    "category": "ai_models",
+    "score": 24
+  },
+  "d92a0b880583c1b1": {
+    "title": "Indian Airlines Face Disruptions as Iran Conflict Flares Up",
+    "category": "ai_models",
+    "score": 28
+  },
+  "26b293f442570873": {
+    "title": "US and Israel Reignite Iran Conflict",
+    "category": "ai_models",
+    "score": 18
   }
 }
